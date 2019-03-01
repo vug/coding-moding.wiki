@@ -7,7 +7,7 @@
 
 ## String manipulation
 
-- Slices on strings returns strings. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+- Slices on strings return strings, not lists. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
 
 # Resources
 
@@ -38,10 +38,13 @@ Computer Science
   - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
 - [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
+- https://www.udemy.com/11-essential-coding-interview-questions/
 
 ## Problem Repositories
 
 * https://www.firecode.io/
 * https://leetcode.com/
   * https://leetcode.com/problemset/all/?search=facebook
+* https://www.algoexpert.io/techlead
+* https://www.dailycodingproblem.com/?ref=csdojo
 * https://www.hackerrank.com/
