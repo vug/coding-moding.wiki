@@ -3,6 +3,12 @@
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
 
+# Python Tricks
+
+## String manipulation
+
+- Slices on strings returns strings. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+
 # Resources
 
 ## Books, Courses
@@ -31,3 +37,10 @@ Computer Science
 - [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
   - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
+
+## Problem Repositories
+
+* https://www.firecode.io/
+* https://leetcode.com/
+  * https://leetcode.com/problemset/all/?search=facebook
+* https://www.hackerrank.com/
