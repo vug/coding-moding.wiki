@@ -18,6 +18,7 @@ Problems, Programming
   - [adnanaziz/EPIJudge: EPI Judge \- Preview Release](https://github.com/adnanaziz/EPIJudge) (problems and solutions)
 - [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
 - Classic: "Cracking the Coding Interview"
+- [50\+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
 
 Computer Science
 - Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
@@ -27,7 +28,9 @@ Computer Science
 - [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Algorithms: Sanjoy Dasgupta Algorithms, Christos H\. Papadimitriou Algorithms, Umesh Vazirani Algorithms: 9780073523408: Amazon\.com: Books](https://www.amazon.com/Algorithms-Sanjoy-Dasgupta/dp/0073523402)
   - http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf
-- Classic: Corman
+- "Introduction to Algorithms" by Thomas H. Corman
+- "Algorithms" by Robert Sedgewick
+- "The Algorithm Design Manual" by Steve S. Skiena
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
 
 ## Videos
@@ -39,7 +42,10 @@ Computer Science
 - [Tech Lead - YouTube](https://youtu.be/2JXhdlAJGe4)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
 - [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
-- https://www.udemy.com/11-essential-coding-interview-questions/
+- Paid
+  - [Intro To Dynamic Programming \- Coding Interview Preparation \| Udemy](https://www.udemy.com/dynamic-programming/)
+  - [Python for Data Structures, Algorithms, and Interviews! | Udemy](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
+  - [11 Essential Coding Interview Questions \+ Coding Exercises\! \| Udemy](https://www.udemy.com/11-essential-coding-interview-questions/)
 
 ## Problem Repositories
 
