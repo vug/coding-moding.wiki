@@ -5,7 +5,7 @@
 
 # Resources
 
-## Books
+## Books, Courses
 Problems, Programming
 - [Elements of Programming Interviews in Python: The Insiders' Guide: Adnan Aziz, Tsung\-Hsien Lee, Amit Prakash: 9781537713946: Amazon\.com: Books](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
   - https://elementsofprogramminginterviews.com
@@ -23,3 +23,11 @@ Computer Science
   - http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf
 - Classic: Corman
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
+
+## Videos
+
+- [Gaurav Sen \- YouTube](https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw)
+  - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
+- [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
+  - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
+- [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
