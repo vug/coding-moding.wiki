@@ -1,4 +1,5 @@
-* Simple problem
+* Difficulty: Simple
+* Source: Adnan Aziz Book Preface
 * Question "Given an array of numbers find the largest difference between any pair where smaller one has smaller index". `max(a_j - a_i)` where `i < j`.
 * O(1) is not possible, no condition on array, we have to see each element at least once.
 
