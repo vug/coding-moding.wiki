@@ -37,6 +37,7 @@ Computer Science
 - [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
   - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
+- [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
 
 ## Problem Repositories
 
