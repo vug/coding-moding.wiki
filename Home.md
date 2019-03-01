@@ -11,6 +11,7 @@ Problems, Programming
   - https://elementsofprogramminginterviews.com
   - [adnanaziz/EPIJudge: EPI Judge \- Preview Release](https://github.com/adnanaziz/EPIJudge) (problems and solutions)
 - [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
+- Classic: "Cracking the Coding Interview"
 
 Computer Science
 - Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
@@ -20,3 +21,5 @@ Computer Science
 - [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Algorithms: Sanjoy Dasgupta Algorithms, Christos H\. Papadimitriou Algorithms, Umesh Vazirani Algorithms: 9780073523408: Amazon\.com: Books](https://www.amazon.com/Algorithms-Sanjoy-Dasgupta/dp/0073523402)
   - http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf
+- Classic: Corman
+- [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
