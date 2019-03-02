@@ -7,15 +7,6 @@ I believe that knowing details of how to implement data structures and algorithm
 - **Binary representation**: `bin(an_int)`  returns `'0b101'`
 - **Floor division**: Can use `7 // 3` instead of `int(7 / 3)` to ignore digits after decimal point.
 
-## Arrays
-
-- **Reverse (in-place)**: `a.reverse()`
-- **Reverse (shallow copy)**: `a[::-1]`
-- **Sort (in-place)**: `a.sort(reverse=a_bool)` 
-  - if array items do not have suitable comparison methods (e.g. `__lt__()`) defined, a temporary comparison methodology can be introduced via `a.sort(key=lambda x: func(x))` where `func()` is expected to return something that has natural, defined ordering.
-- **Sort (shallow copy)**: `sorted(a, reverse=a_bool)`
-- **Swap**: `a[i], a[j] = a[j], a[i]` does in-place swapping. (`a[i]` can be another array too)
-
 ## Collections
 
 - **Histogram**: `c = Counter(a_list)`  returns a `dict`-like object.
@@ -38,6 +29,17 @@ class Range(object):
     def __eq__(self, other): return self.lower_bound == other.lower_bound
     def __lt__(self, other): return self.lower_bound < other.lower_bound
 ```
+
+## Lists
+
+- **Reverse (in-place)**: `a.reverse()`
+- **Reverse (shallow copy)**: `a[::-1]`
+- **Sort (in-place)**: `a.sort(reverse=a_bool)` 
+  - if `list` items do not have suitable comparison methods (e.g. `__lt__()`) defined, a temporary comparison methodology can be introduced via `a.sort(key=lambda x: func(x))` where `func()` is expected to return something that has natural, defined ordering.
+- **Sort (shallow copy)**: `sorted(a, reverse=a_bool)`
+- **Swap**: `a[i], a[j] = a[j], a[i]` does in-place swapping. (`a[i]` can be another array too)
+- **Transpose 2D list (shallow copy)**: Grids of numbers, matrices etc. can be represented using a list of lists. Transpose operation can be implemented using `zip()`, which usually is used to loop over multiple iterables synchronously. In Python 2 `zip(*a)` was enough. But in Py3 either use `list(zip(*a))` which returns a list of tuples, or use [list(r) for r in zip(*a)] which returns a list of lists.
+  - Of course, if numpy is allowed, it is a breeze `np.transpose(a)` (given `a[i][j]` are numpy compatible objects) which returns a numpy array.
 
 ## Memoization
 
