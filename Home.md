@@ -5,9 +5,71 @@
 
 # Python Tricks
 
-## String manipulation
+## Arithmetic, Numbers
 
-- Slices on strings return strings, not lists. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+- **Binary representation**: `bin(an_int)`  returns `'0b101'`
+- **Floor division**: Can use `7 // 3` instead of `int(7 / 3)` to ignore digits after decimal point.
+
+## Arrays
+
+- **Reverse (in-place)**: `a.reverse()`
+- **Reverse (shallow copy)**: `a[::-1]`
+- **Sort (in-place)**: `a.sort(reverse=a_bool)` if array items do not have suitable `__cmp__()` methods defined, a temporary comparison methodology can be introduced via `a.sort(key=lambda x: func(x))` where `func()` is expected to return something that has natural, defined ordering.
+- **Sort (shallow copy)**: `sorted(a, reverse=a_bool)`
+- **Swap**: `a[i], a[j] = a[j], a[i]` does in-place swapping. (`a[i]` can be another array too)
+
+## Collections
+
+- **Histogram**: `c = Counter(a_list)`  returns a `dict`-like object.
+
+## Classes
+
+- **Adding methods**: Say I've a `Circle` class with only a `radius` attribute given in the problem. If it is OK to augment the class, then `Circle.area = lambda self: math.pi * self.radius ** 2` will give all existing `Circle` objects an `area()` method.
+  - if Class manipulation is not allowed, it is also possible to add methods to existing objects without changing the class. `from types import MethodType; circle1.area = MethodType(circle1, lambda self: math.pi * self.radius ** 2)` but don't think that this will be necessary.
+- **Comparison in Python3**: Python 3 does not have `__cmp__` and it needs implementation of all variants of `__eq__` (ne, lt, le, gt, ge). There is `from functools import total_ordering` decorator for lazy people. Just implement `__eq__` and `__le__` methods and it fills the rest (via tricks such as `def __ne__(): return not self.__eq__()`). Example: comparing ranges just by their lower bounds:
+
+```python
+from functools import total_ordering
+
+@total_ordering
+class Range(object):   
+    def __init__(self,lower_bound,upper_bound):
+        self.lower_bound = lower_bound
+        self.upper_bound = upper_bound
+    def __eq__(self, other): return self.lower_bound == other.lower_bound
+    def __lt__(self, other): return self.lower_bound < other.lower_bound
+```
+
+## Memoization
+
+Can be implemented using decorators, which are functions that take and return functions, and while doing that they can introduce closure.
+
+```python
+def memoize(f):
+    results = {}
+    def lookup_or_compute(x):
+        if x not in results:
+            results[x] = f(x)
+        return results[x]
+    return lookup_or_compute
+
+@memoize
+def fib(n):
+    if n == 0: return 0
+    if n == 1: return 1
+    return fib(n - 1) + fib(n - 2)
+```
+
+## Sets
+
+- **Set difference**: `s.difference(t)`
+- **Get an element**: Sets do not support getting elements via indices. To get the element of a set of one item use `s.pop()`
+
+## Strings
+
+- **Slices on strings** return strings, not lists. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+
+
 
 # Resources
 
