@@ -1,5 +1,7 @@
 # Python Tricks
 
+I believe that knowing details of how to implement data structures and algorithms in the choice of programming language,  how to use advanced language features and standard library structures is essential for developing solutions fast and getting not side-tracked on trivial parts. It also makes the code less error prone.
+
 ## Arithmetic, Numbers
 
 - **Binary representation**: `bin(an_int)`  returns `'0b101'`
