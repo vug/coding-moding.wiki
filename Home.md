@@ -14,7 +14,8 @@
 
 - **Reverse (in-place)**: `a.reverse()`
 - **Reverse (shallow copy)**: `a[::-1]`
-- **Sort (in-place)**: `a.sort(reverse=a_bool)` if array items do not have suitable `__cmp__()` methods defined, a temporary comparison methodology can be introduced via `a.sort(key=lambda x: func(x))` where `func()` is expected to return something that has natural, defined ordering.
+- **Sort (in-place)**: `a.sort(reverse=a_bool)` 
+  - if array items do not have suitable comparison methods (e.g. `__lt__()`) defined, a temporary comparison methodology can be introduced via `a.sort(key=lambda x: func(x))` where `func()` is expected to return something that has natural, defined ordering.
 - **Sort (shallow copy)**: `sorted(a, reverse=a_bool)`
 - **Swap**: `a[i], a[j] = a[j], a[i]` does in-place swapping. (`a[i]` can be another array too)
 
@@ -26,7 +27,8 @@
 
 - **Adding methods**: Say I've a `Circle` class with only a `radius` attribute given in the problem. If it is OK to augment the class, then `Circle.area = lambda self: math.pi * self.radius ** 2` will give all existing `Circle` objects an `area()` method.
   - if Class manipulation is not allowed, it is also possible to add methods to existing objects without changing the class. `from types import MethodType; circle1.area = MethodType(circle1, lambda self: math.pi * self.radius ** 2)` but don't think that this will be necessary.
-- **Comparison in Python3**: Python 3 does not have `__cmp__` and it needs implementation of all variants of `__eq__` (ne, lt, le, gt, ge). There is `from functools import total_ordering` decorator for lazy people. Just implement `__eq__` and `__le__` methods and it fills the rest (via tricks such as `def __ne__(): return not self.__eq__()`). Example: comparing ranges just by their lower bounds:
+- **Comparison in Python 3**: Python 3 does not have `__cmp__` (unlike Python 2) and it needs implementation of all variants of `__eq__` (i.e. ne, lt, le, gt, ge). There is `from functools import total_ordering` decorator for lazy people. Just implement `__eq__` and `__le__` methods and it fills the rest (via tricks such as `def __ne__(): return not self.__eq__()`). 
+  - Example: comparing ranges just by their lower bounds:
 
 ```python
 from functools import total_ordering
