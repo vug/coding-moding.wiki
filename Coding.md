@@ -13,6 +13,7 @@ Problems, Programming
 - [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
 - Classic: "Cracking the Coding Interview"
 - [50\+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
+* https://github.com/krishabhishek/test/blob/master/Dynamic_Programming_for_Interviews.pdf
 
 Computer Science
 - Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
@@ -53,3 +54,13 @@ Computer Science
 * https://www.algoexpert.io/techlead
 * https://www.dailycodingproblem.com/?ref=csdojo
 * https://www.hackerrank.com/
+* https://practice.geeksforgeeks.org/
+  * https://practice.geeksforgeeks.org/explore/?company%5B%5D=Facebook&page=1&sortBy=accuracy
+* https://www.byte-by-byte.com/coding-interview-questions/
+
+## Mock Interview
+
+* https://interviewing.io/
+  * [Watch technical mock interviews with engineers from Google, LinkedIn, and more \| free anonymous technical interview practice \| interviewing\.io](https://interviewing.io/recordings/)
+* https://www.pramp.com "Practice live interviews with peers", Free
+* https://careercup.com/interview
