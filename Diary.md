@@ -1,5 +1,6 @@
 # 2019-03-23
 
+- [numpy\.sort — NumPy v1\.10 Manual](https://docs.scipy.org/doc/numpy-1.10.1/reference/generated/numpy.sort.html) kind : {‘quicksort’, ‘mergesort’, ‘heapsort’}, optional
 - [How to pipe input to python line by line from linux program? \- Stack Overflow](https://stackoverflow.com/questions/17658512/how-to-pipe-input-to-python-line-by-line-from-linux-program)
 ```
 import sys
