@@ -3,3 +3,4 @@
 * [[Python Knowledge]]
 * [[System Design]]
 * [[Environment]] (editors, compilers, libraries, etc.)
+* [[Diary]]
