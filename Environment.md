@@ -4,6 +4,7 @@
 * Introduction
   * [Visual Studio Code Introductory Videos](https://code.visualstudio.com/docs/getstarted/introvideos)
   * [Get Started Tutorial for Python in Visual Studio Code](https://code.visualstudio.com/docs/python/python-tutorial)
+  * [C++ programming with Visual Studio Code](https://code.visualstudio.com/docs/languages/cpp)
 * [Settings Reference for Python](https://code.visualstudio.com/docs/python/settings-reference)
 * Extensions
   * [Python - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
