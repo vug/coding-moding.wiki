@@ -1,5 +1,11 @@
 # 2019-03-22
 
+- [scanf \- C\+\+ Reference](http://www.cplusplus.com/reference/cstdio/scanf/) "On success, the function returns the number of items of the argument list successfully filled. This count can match the expected number of items or be less (even zero) due to a matching failure, a reading error, or the reach of the end-of-file. ..."
+- [Using boolean values in C \- Stack Overflow](https://stackoverflow.com/questions/1921539/using-boolean-values-in-c)
+- [Indian Hill C Style and Coding Standards as amended for U of T Zoology UNIX†](http://www.literateprogramming.com/indhill-annot.pdf)
+- [C\+\+ programming with Visual Studio Code](https://code.visualstudio.com/docs/languages/cpp)
+- [PEP 515: Underscores in Numeric Literals](https://docs.python.org/3.6/whatsnew/3.6.html#whatsnew36-pep515) `123_456_789 == 123456789`
+- [Megabyte \- Wikipedia](https://en.wikipedia.org/wiki/Megabyte)
 - [Comparator function of qsort\(\) in C \- GeeksforGeeks](https://www.geeksforgeeks.org/comparator-function-of-qsort-in-c/) `void qsort (void* base, size_t num, size_t size, int (*comparator)(const void*,const void*));` from `stdlib.h`.
 - [Array initialization \- cppreference\.com](https://en.cppreference.com/w/c/language/array_initialization) Ex: `int a[] = {5, 7, 3};`
 - [Use the MSVC toolset from the command line \- Visual Studio \| Microsoft Docs](https://docs.microsoft.com/en-us/cpp/build/building-on-the-command-line?view=vs-2017) `cl` is the command-line compiler of Microsoft
