@@ -1,5 +1,12 @@
 # 2019-03-23
 
+- [Returning string from C function \- Stack Overflow](https://stackoverflow.com/questions/25798977/returning-string-from-c-function) 
+  - if `char s[length]` is used in a function and returned, then it won't work. O_o. Because that is "allocating your string on the stack". Either,
+  - 1) Allocate memory for string variable in caller function. Or,
+  - 2) Use malloc for allocation in the called function. But don't forget to `free` it in the caller function after done.
+- [Format of printing bits in C \- Stack Overflow](https://stackoverflow.com/questions/31694349/format-of-printing-bits-in-c)
+- [Division \(mathematics\) \- Wikipedia](https://en.wikipedia.org/wiki/Division_(mathematics)) "The division with remainder or Euclidean division of two natural numbers provides a quotient, which is the number of times the second one is contained in the first one, and a remainder..."
+- [Local, Global and Static variables in C \- OverIQ\.com](https://overiq.com/c-programming-101/local-global-and-static-variables-in-c/)
 - [numpy\.sort — NumPy v1\.10 Manual](https://docs.scipy.org/doc/numpy-1.10.1/reference/generated/numpy.sort.html) kind : {‘quicksort’, ‘mergesort’, ‘heapsort’}, optional
 - [How to pipe input to python line by line from linux program? \- Stack Overflow](https://stackoverflow.com/questions/17658512/how-to-pipe-input-to-python-line-by-line-from-linux-program)
 ```
