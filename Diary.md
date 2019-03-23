@@ -1,3 +1,18 @@
+# 2019-03-23
+
+- [How to pipe input to python line by line from linux program? \- Stack Overflow](https://stackoverflow.com/questions/17658512/how-to-pipe-input-to-python-line-by-line-from-linux-program)
+```
+import sys
+for line in sys.stdin:
+    sys.stdout.write(line)
+```
+- [python \- How to read user input until EOF? \- Stack Overflow](https://stackoverflow.com/questions/21235855/how-to-read-user-input-until-eof)
+```
+from sys import stdin
+for line in stdin:
+  print(line)
+```
+
 # 2019-03-22
 
 - [scanf \- C\+\+ Reference](http://www.cplusplus.com/reference/cstdio/scanf/) "On success, the function returns the number of items of the argument list successfully filled. This count can match the expected number of items or be less (even zero) due to a matching failure, a reading error, or the reach of the end-of-file. ..."
