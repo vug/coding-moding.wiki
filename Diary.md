@@ -1,3 +1,13 @@
+# 2019-03-24
+
+- [unix \- What do 'real', 'user' and 'sys' mean in the output of time\(1\)? \- Stack Overflow](https://stackoverflow.com/questions/556405/what-do-real-user-and-sys-mean-in-the-output-of-time1)
+- [Bash commands like ls and cat not working\. · Issue \#1410 · cmderdev/cmder](https://github.com/cmderdev/cmder/issues/1410)
+  - This taught me that there are different CLI options in `Cmder` in Windows. I can start a `cmd`, `bash` or `powershell` tab. Bash tab comes with time ^_^
+- [7 Ways to Measure Time Taken to Complete a Batch File or Command Line Execution • Raymond\.CC](https://www.raymond.cc/blog/measure-time-taken-to-complete-a-batch-file-or-command-line-execution/)
+  - [Windows equivalent to UNIX "time" command \- Super User](https://superuser.com/questions/228056/windows-equivalent-to-unix-time-command)
+  - TimeMem, [Google Code Archive \- Long\-term storage for Google Code Project Hosting\.](https://code.google.com/archive/p/time-windows/), looked good but it didn't play well together with piping inputs and outputs
+  - `Measure-Command { .\io.exe }` looked good, but I wasn't able to find the distinction between Wall/CPU times in the output, or in online search.
+
 # 2019-03-23
 
 - `array.array` vs `numpy.array`
