@@ -55,7 +55,67 @@ So, in a range that covers 250K numbers, we can at most have 250K numbers. ^_^
 
 ## Efficient solution (one-pass, in-memory)
 
-... Use bitmap / bit vector representation ...
+When we are interested in sorting a set of items, where each of them appears at most once (or some finite amount of times) bit-vectors (bit-arrays, bit-maps) give ultimate compression.
+
+Say we are going to sort integers in [0, 4], say {3, 1, 0}.
+Instead of loading all of them into memory. And sorting them in-memory.
+We can use only 5-bit of memory to store whether any number in the range is in the set or not.
+bit-vector 01011 stores this information. 
+
+Luckily, after storing the existence information in the bit-vector, it is naturally sorted.
+Looping over the bits from right to left, and checking whether the bit is 1, gives are the sorted list of numbers.
+
+Implementation of a bit-vector data structure in a language involves sub-byte level bit manipulation.
+It should have the ability of setting n-th bit to 0 or 1 and reading the value of n-th bit.
+Programming Perls calls these methods `clr`, `set` and `test`. 
+- setting to 0 (`clr`) is done by bit-wise "and" n-th bit with 0
+- setting to 1 (`set`) is done by bit-wise "or" n-th bit with 1
+- getting the value (`test`) is done by bit-wise "and" of n-th bit with 1
+
+In programming languages, the quantum of memory is usually a byte, which is 8-bits.
+The space taken by other primitives are integer multiples of a byte. 
+Say a `char` is 1 byte, an `int` is 2 or 4 bytes etc.
+So, we only can have an array of primitives, say 2-bit integers.
+We need to manipulate that array to have access to bit-level.
+
+Say want to set bit 20 to 1, using a 2 int array (`int a[2]` in C, `array.array('i', [0, 0])` in Python (actually `i` is 4-bytes in Python)), which is 4 bytes.
+- each int is a square bracket, and made of 2 bytes.
+- `[0000_0000|0000_0000][0000_0000|0000_0000]`
+- first figure out int_no from bit_no.
+- `20 // 16 -> 1`. `int_ix = bit_array_ix // bits_per_word`
+  - so we are going to manipulate `a[1]`.
+- `20 % 16 -> 4`. `bit_unit_ix = bit_array_ix % bits_per_word`.
+  - We want to set 5th bit (indices start from 0) in the unit to 1
+- `1 << bit_unit_ix -> [0000_0000|0001_0000]`
+- `a[int_ix] |= 1 << bit_unit_ix`
+- `[0000_0000|0001_0000][0000_0000|0000_0000]`
+- Similarly, setting 0 can be done via an AND with `[1111_1111|1110_111]`
+- And getting the value is just ANDing `a[int_ix]` with `1 << bit_unit_ix` and checking whether the result is 0 or not
+- See `column_01` folder for C and Python implementations.
+
+## Study solutions
+
+I implemented solution to this problem using both library sort functions and manually crafted bit-vector sorting technique, both in C and Python.
+
+sorting 10M numbers took
+- in Python via bit-vector: ~20 sec
+- in Python via list.sort(): ~18 sec :-)
+- in C via bit-vector: ~5 sec
+- in C via qsort: ~7 sec
+
+Looks like in Python most of the time is spent in the IO operations. When I used `time` a typical result was
+
+```
+real    0m19.737s
+user    0m0.015s
+sys     0m0.046s
+```
+
+(Note to self: Hmm... But I don't trust this time measurement for now. I should do a fibonacci computation or something, without IO to see whether user/sys values ever increase.)
+
+The bit-level operations are too much for a high-level language such as Python, hence regular sort is faster than bit-vector sort. (Note to self: I should measure durations for multiple input sizes to see their trends. I'd expect `list.sort()` solution to be O(N Log(N)) and bit-vector solution to be O(N). Maybe with bigger input sizes bit-vector solution will win.
+
+Because is a lower level language, bit manipulations feel more natural and bit-vector solution had a clear advantage. Though the gain was 20% for 10M input.
 
 ## My experience
 
