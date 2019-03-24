@@ -1,5 +1,21 @@
 # 2019-03-23
 
+- `array.array` vs `numpy.array`
+  - [Numpy arrays vs Python arrays \- Stack Overflow](https://stackoverflow.com/questions/51290791/numpy-arrays-vs-python-arrays)
+  - [python\.array versus numpy\.array \- Stack Overflow](https://stackoverflow.com/questions/111983/python-array-versus-numpy-array)
+- [Python memory usage of numpy arrays \- Stack Overflow](https://stackoverflow.com/questions/11784329/python-memory-usage-of-numpy-arrays) `array.nbytes` for numpy arrays
+- [Array creation routines — NumPy v1\.13 Manual](https://docs.scipy.org/doc/numpy-1.13.0/reference/routines.array-creation.html)
+- [Data type objects \(dtype\) — NumPy v1\.16 Manual](https://docs.scipy.org/doc/numpy/reference/arrays.dtypes.html)
+  - [numpy\.dtype\.itemsize — NumPy v1\.16 Manual](https://docs.scipy.org/doc/numpy/reference/generated/numpy.dtype.itemsize.html#numpy.dtype.itemsize) (in bytes)
+- bitarray, bitvector in Python
+  - [BitVector\-3\.4\.8\.html](https://engineering.purdue.edu/kak/dist/)
+  - [bitarray · PyPI](https://pypi.org/project/bitarray/)
+  - [Features — bitstring documentation](https://pythonhosted.org/bitstring/)
+  - [numpy\.packbits — NumPy v1\.14 Manual](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.packbits.html)
+    - [python \- numpy boolean array with 1 bit entries \- Stack Overflow](https://stackoverflow.com/questions/5602155/numpy-boolean-array-with-1-bit-entries/44962805#44962805)
+- [numpy\.invert — NumPy v1\.16 Manual](https://docs.scipy.org/doc/numpy/reference/generated/numpy.invert.html) `np.bitwise_not()`
+- [How do I do a bitwise Not operation in Python? \- Stack Overflow](https://stackoverflow.com/questions/31151107/how-do-i-do-a-bitwise-not-operation-in-python) "For 4 bit logic, you should just subtract from 0b1111"
+- [array — Efficient arrays of numeric values — Python 3\.7\.3rc1 documentation](https://docs.python.org/3.7/library/array.html)
 - [Returning string from C function \- Stack Overflow](https://stackoverflow.com/questions/25798977/returning-string-from-c-function) 
   - if `char s[length]` is used in a function and returned, then it won't work. O_o. Because that is "allocating your string on the stack". Either,
   - 1) Allocate memory for string variable in caller function. Or,
