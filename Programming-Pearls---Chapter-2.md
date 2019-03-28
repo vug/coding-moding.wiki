@@ -1,3 +1,20 @@
+# Binary Search
+
+## Newton's Method
+
+- from computational physics. This is continuous. try different `x` values, at each iteration compute `f(x)`. Goal is to compute roots of `f(x)` i.e find `x*` where `f(x*) == 0`.
+
+((visualization here))
+
+- Search without any assumptions is O(n) operation, i.e. each element has to be touched. 
+- To make it faster, we need to have some known structure about the search space.
+- For binary search the special feature of search space is that the number are monotonously increasing (or decreasing)
+- Binary search is discrete version of newton's method with a monotonous function. 
+- When the domain of x is continuous the goal is to get as close as possible to 0. there is no expectation of finding exact `x*`.
+  - However, binary search is a discrete problem, where x can be thought as the index of an array. then there is a chance of hitting exact sought value.
+
+## Binary Search Algorithm
+
 4 Cases that can be encountered at a binary search
 <p align="center"><img src="https://www.dropbox.com/s/zo9bgv0v68fseg7/Binary%20Search%20-%2001%20-%20cases.jpeg?raw=1" alt="tree"></p>
 
@@ -8,5 +25,9 @@ When mid point is calculated as `mid = (low + high) // 2` then it either hits ac
 
 <p align="center"><img src="https://www.dropbox.com/s/k1zrjp386ym3lsk/Binary%20Search%20-%2003%20-%20symmetry.jpeg?raw=1" alt="tree"></p>
 
+# Generalizations
 
+- 2D plane that is increasing monotonously in a direction (?) -> it'll be degenerate (multiple values of x will correspond to y)
+- trienary search -> split the region into 3, have two "mid" points. 
+  - n-ary search
 
