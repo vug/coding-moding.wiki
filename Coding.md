@@ -1,5 +1,6 @@
 # Coding Problems
 
+- [[Programming Pearls - Chapter 2]] - Binary search, moving text in an editor, hash sets
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
