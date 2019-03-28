@@ -11,7 +11,8 @@
 - For binary search the special feature of search space is that the number are monotonously increasing (or decreasing)
 - Binary search is discrete version of newton's method with a monotonous function. 
 - When the domain of x is continuous the goal is to get as close as possible to 0. there is no expectation of finding exact `x*`.
-  - However, binary search is a discrete problem, where x can be thought as the index of an array. then there is a chance of hitting exact sought value.
+- However, binary search is a discrete problem, where x can be thought as the index of an array. then there is a chance of hitting exact sought value.
+- Discrete problems are harder, because we don't have assumptions of continuity, and don't have concepts such as derivative.
 
 ## Binary Search Algorithm
 
