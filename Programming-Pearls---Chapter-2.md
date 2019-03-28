@@ -1,0 +1,12 @@
+4 Cases that can be encountered at a binary search
+<p align="center"><img src="https://www.dropbox.com/s/zo9bgv0v68fseg7/Binary%20Search%20-%2001%20-%20cases.jpeg?raw=1" alt="tree"></p>
+
+Proper handling of indices, how to setting up next `low` and `high` values, is very important. To understand how binary search behaves went it is close to the terminating case, let's study short inputs `N = 4`.
+<p align="center"><img src="https://www.dropbox.com/s/rinkfal3511l6s9/Binary%20Search%20-%2002%20-%20short%20input.jpeg?raw=1" alt="tree"></p>
+
+When mid point is calculated as `mid = (low + high) // 2` then it either hits actual mid-point (when `N` is odd) with equal lower and higher portions, or lower portions has one less item (when `N` is even). In order to get the symmetric case, where higher portion has one less item when `N` is even, compute `mid = (low + high) // 2 + 1`. Basically they correspond to `math.floor(mean(low, high))` and `math.ceil(mean(low, high))`.
+
+<p align="center"><img src="https://www.dropbox.com/s/k1zrjp386ym3lsk/Binary%20Search%20-%2003%20-%20symmetry.jpeg?raw=1" alt="tree"></p>
+
+
+
