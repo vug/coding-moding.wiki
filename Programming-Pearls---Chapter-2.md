@@ -37,7 +37,7 @@ When mid point is calculated as `mid = (low + high) // 2` then it either hits ac
 
 Approaches where at each step we got rid off half of the search space, but it is not necessarily a search of an item in a sorted sequence.
 
-- Finding errorounes line. Run from start to line-n where n is mid point initially. Then jump it up or down according whether the output is garbage or not. `eval_lines(mi)`, until it returns garbage of `min and valid output for `mi - 1`.
+- Finding errorounes line. Run from start to line-n where n is mid point initially. Then jump it up or down according whether the output is garbage or not. `eval_lines(mi)`, until it returns garbage for `mi` and valid output for `mi - 1`.
 - finding missing integer in an non-sorted array (question A)
 - root finding of one variable equation (bisection)
 - Search in binary tree
