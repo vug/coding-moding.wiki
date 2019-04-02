@@ -50,6 +50,9 @@ Computer Science
 * https://www.firecode.io/
 * https://leetcode.com/
   * https://leetcode.com/problemset/all/?search=facebook
+  * Easy
+    * [Flipping an Image \- LeetCode](https://leetcode.com/problems/flipping-an-image/) `reversed` returns generator
+    * [Peak Index in a Mountain Array \- LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) binary search to find peak instead of a search value.
 * https://www.interviewcake.com
   * [Facebook Interview Questions \| Interview Cake](https://www.interviewcake.com/facebook-interview-questions)
 * https://www.interviewbit.com
