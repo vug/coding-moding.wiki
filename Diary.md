@@ -1,3 +1,10 @@
+# 2019-04-01
+
+- [timeit — Measure execution time of small code snippets — Python 3\.7\.3 documentation](https://docs.python.org/3.7/library/timeit.html)
+- [How much should I care about leetcode's "your runtime beat x% of submissions"? : cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/49er0i/how_much_should_i_care_about_leetcodes_your/) "You don't need to worry about it too much. If your solution was accepted in the first place it means that you likely met the asymptotic runtime requirements, which is what matters."
+- [python \- Difference in Running Time on Leet Code \- Stack Overflow](https://stackoverflow.com/questions/51131257/difference-in-running-time-on-leet-code) "40ms difference is way too low to take seriously. The python runtime takes about that long to fire up." 
+
+
 # 2019-03-28
 
 - [markdown \- github README\.md center image \- Stack Overflow](https://stackoverflow.com/questions/12090472/github-readme-md-center-image)
