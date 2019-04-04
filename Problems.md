@@ -20,6 +20,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 
 ## Problem Bank
 
+- [[Range Minimum Query]] - minimum of sub-array
 - [[Programming Pearls - Chapter 2]] - Binary search, moving text in an editor, hash sets
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
