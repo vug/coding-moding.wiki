@@ -18,17 +18,19 @@ According to Wikipedia, factorization is a search problem.
 > `R = {(4, 2), (6, 2), (6, 3), (8, 2), (9, 3), (10, 2), (10, 5)...}`
 which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime factor of `n`.
 
-## Problem Bank
+## Building Block Problems
 
 - WIP [[All Nearest Smaller Values]] - https://en.wikipedia.org/wiki/All_nearest_smaller_values
+- WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
+
+## Problem Bank
+
 - WIP [[Largest Rectangle in Skyline (or Histogram)]] - stack to keep state so far, and minimize array lookups.
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
 - [[Programming Pearls - Chapter 2]] - Binary search, moving text in an editor, hash sets
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
-- WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
 - WIP [[Trapping Rain Water]] - array pre-processing
 - .
 - Hard problems: traveling salesmen, knapsack. 
-
 
