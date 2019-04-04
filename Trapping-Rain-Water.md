@@ -1,4 +1,4 @@
-Imagine smaller problems. 
+Imagine simpler problems. Simple problem: additional assumptions on problem input to work on special, with which it is easier to deal, search/problem/combinatorial landscape.
 
 - Only increasing, and only decreasing cases can't hold water
 - Only one hill: can't hold water
