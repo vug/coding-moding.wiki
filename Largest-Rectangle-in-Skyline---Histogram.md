@@ -54,3 +54,8 @@ def largest_rectangle(a):
 So, it is possible to solve this problem in O(N). Which is very hard for me to come up myself. The idea, while iterating `i`, to keep a state that'll help us to pull all necessary information about past heights and indices needed to find the largest rectangle so far.
 
 The water trapping problem is a similar problem, where we iterate over the array 3 times. Once from left to right and store a cache for backwards information. Once from right to left to store forward information. And once to combine them to get local best values. I'd be OK with that type of having O(N) time preparations too.
+
+- stateful iteration: when travelling in combinatorial space, when we want to reduce computations, we can choose smarter paths, and keep a state on the way that'll prevent extra computation. i.e., brute-force solution was "finding all valid combinations". O(N^2) solution: scan a subset of all dimensions (or another non-dimension property) again do some computation, but less. O(N) solution is keep a computationally O(N) state that is going to be updated depending on the path followed in combination space, i.e. for a given iteration property the state cannot be computed by itself, it is path dependent!
+- caching: computing some path dependent states/quantities once by iterating over the property, that are computationally O(N) and storing them. except the stored items to be simple structures (integer etc.)
+- the input defines a search/combination/energy landscape
+- "min/max of slice" problem.
