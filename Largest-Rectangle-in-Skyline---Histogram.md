@@ -7,7 +7,7 @@ A rectangle can be defined by its left side, right side and height properties (k
 - Or a tighter definition is whether `h <= min(a[k:l+1])`.
 - Then a simple `max` optimization among the set of all valid rectangles, where their area is `h * (l - k)` gives us the largest rectangle.
 
-## Brute-force:
+## Brute-force
 
 For a chosen `(k, l)` pair, the valid rectangle definition tells us that among valid ones, the largest one is the one where `h = min(a[k:l+1])`.
 
@@ -26,7 +26,7 @@ or in one-line `lambda a: max([min(a[k:l+1]) * (l - k)  for k in range(len(a)) f
 
 Computation of `min(a[k:l+1])` is O(N) and looping over `(k, l)` is O(N^2), hence this brute-force solution is O(N^3)`.
 
-## O(N^2) solution.
+## Shrink search space: O(N^2)
 
 How can we eliminate more of search space without touching them? Observe that, for a fixed `k` and `h` increasing `l` will give a valid/optimal triangle only if a[l+1] >= a[l], namely if `a[l+1]` is less then `a[l]`, then there is no need for iterating further. And similarly, for fixed `l` and `h` iterating `k` towards left is futile when `a[k-1]` less then `a[k]`.
 
@@ -49,7 +49,7 @@ def largest_rectangle(a):
 
 `i` iterates over all array, O(N). and for each i, we might have to iterate over whole array again O(N), hence complexity is O(N^2). A flat histogram/skyline is the worst-case scenario for this problem.
 
-# O(N) solution
+## Stateful search: O(N) solution
 
 So, it is possible to solve this problem in O(N). Which is very hard for me to come up myself. The idea, while iterating `i`, to keep a state that'll help us to pull all necessary information about past heights and indices needed to find the largest rectangle so far.
 
