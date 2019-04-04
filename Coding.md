@@ -1,4 +1,24 @@
-# Coding Problems
+# Computational Problems
+
+## Problem Categories
+
+According to Stanford University "Computational Complexity" [CS254 course](https://cs.stanford.edu/people/trevisan/cs254-10/lecture02.pdf) following are general categories of computational problems, and last category is mentioned in [Wikipedia - Computational Problem](https://en.wikipedia.org/wiki/Computational_problem) article:
+
+- [decision problems](https://en.wikipedia.org/wiki/Decision_problem): given an input, return true or false.
+- search problems: given an input, find an output that satisfies certain properties in relation to x, if it exists.
+- [optimization problems](https://en.wikipedia.org/wiki/Optimization_problem): find best solution among all possible solutions to a search problem. They can be continuous (minimizing/maximizing objective/error/energy function) or [combinatorial](https://en.wikipedia.org/wiki/Combinatorial_optimization) ().
+- [counting problems](https://en.wikipedia.org/wiki/Counting_problem_(complexity)): number of solutions given a search problem.
+- [function problems](https://en.wikipedia.org/wiki/Function_problem): a decision problem where the output is more complex.
+
+Decision problem example: "Is N prime?"
+
+According to Wikipedia, factorization is a search problem. 
+
+> A search problem is represented as a relation consisting of all the instance-solution pairs, called a *search relation*. For example, factoring can be represented as the relation
+> `R = {(4, 2), (6, 2), (6, 3), (8, 2), (9, 3), (10, 2), (10, 5)...}`
+which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime factor of `n`.
+
+## Problem Bank
 
 - [[Programming Pearls - Chapter 2]] - Binary search, moving text in an editor, hash sets
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
@@ -6,67 +26,3 @@
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
 - Hard problems: traveling salesmen, knapsack. 
 
-# Resources
-
-## Books, Courses
-Problems, Programming
-- [Elements of Programming Interviews in Python: The Insiders' Guide: Adnan Aziz, Tsung\-Hsien Lee, Amit Prakash: 9781537713946: Amazon\.com: Books](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
-  - https://elementsofprogramminginterviews.com
-  - [adnanaziz/EPIJudge: EPI Judge \- Preview Release](https://github.com/adnanaziz/EPIJudge) (problems and solutions)
-- [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
-- Classic: "Cracking the Coding Interview"
-- [50\+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
-* https://github.com/krishabhishek/test/blob/master/Dynamic_Programming_for_Interviews.pdf
-
-Computer Science
-- Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
-  - MIT OpenCourseWare 2005 - [Structure and Interpretation of Computer Programs \| Electrical Engineering and Computer Science \| MIT OpenCourseWare](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
-  - [CS61A: The Structure and Interpretation of Computer Programs, Berkeley](http://inst.eecs.berkeley.edu/~cs61a/archives.html) (Python)
-  - https://composingprograms.com/ (Python) "In the tradition of SICP, this text focuses on methods for abstraction, programming paradigms, and techniques for managing the complexity of large programs."
-- [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
-- [Algorithms: Sanjoy Dasgupta Algorithms, Christos H\. Papadimitriou Algorithms, Umesh Vazirani Algorithms: 9780073523408: Amazon\.com: Books](https://www.amazon.com/Algorithms-Sanjoy-Dasgupta/dp/0073523402)
-  - http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf
-- "Introduction to Algorithms" by Thomas H. Corman
-- "Algorithms" by Robert Sedgewick
-- "The Algorithm Design Manual" by Steve S. Skiena
-- [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
-
-## Videos
-
-- [Gaurav Sen \- YouTube](https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw)
-  - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
-- [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
-  - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
-- [Tech Lead - YouTube](https://youtu.be/2JXhdlAJGe4)
-- [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
-- [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
-- Paid
-  - [Intro To Dynamic Programming \- Coding Interview Preparation \| Udemy](https://www.udemy.com/dynamic-programming/)
-  - [Python for Data Structures, Algorithms, and Interviews! | Udemy](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
-  - [11 Essential Coding Interview Questions \+ Coding Exercises\! \| Udemy](https://www.udemy.com/11-essential-coding-interview-questions/)
-
-## Problem Repositories
-
-* https://www.firecode.io/
-* https://leetcode.com/
-  * https://leetcode.com/problemset/all/?search=facebook
-  * Easy
-    * [Flipping an Image \- LeetCode](https://leetcode.com/problems/flipping-an-image/) `reversed` returns generator
-    * [Peak Index in a Mountain Array \- LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) binary search to find peak instead of a search value.
-* https://www.interviewcake.com
-  * [Facebook Interview Questions \| Interview Cake](https://www.interviewcake.com/facebook-interview-questions)
-* https://www.interviewbit.com
-  * [Facebook Interview Questions \- InterviewBit](https://www.interviewbit.com/facebook-interview-questions/)
-* https://www.algoexpert.io/techlead
-* https://www.dailycodingproblem.com/?ref=csdojo
-* https://www.hackerrank.com/
-* https://practice.geeksforgeeks.org/
-  * https://practice.geeksforgeeks.org/explore/?company%5B%5D=Facebook&page=1&sortBy=accuracy
-* https://www.byte-by-byte.com/coding-interview-questions/
-
-## Mock Interview
-
-* https://interviewing.io/
-  * [Watch technical mock interviews with engineers from Google, LinkedIn, and more \| free anonymous technical interview practice \| interviewing\.io](https://interviewing.io/recordings/)
-* https://www.pramp.com "Practice live interviews with peers", Free
-* https://careercup.com/interview
