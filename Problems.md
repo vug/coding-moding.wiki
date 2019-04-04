@@ -20,6 +20,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 
 ## Problem Bank
 
+- WIP [[All Nearest Smaller Values]] - https://en.wikipedia.org/wiki/All_nearest_smaller_values
 - WIP [[Largest Rectangle in Skyline (or Histogram)]] - stack to keep state so far, and minimize array lookups.
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
