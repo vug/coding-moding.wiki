@@ -6,4 +6,4 @@
   - http://web.stanford.edu/class/archive/cs/cs166/cs166.1146/lectures/00/Extra00.pdf
   - http://web.stanford.edu/class/archive/cs/cs166/cs166.1146/lectures/01/Slides01.pdf
   - [Index of /class/archive/cs/cs166/cs166\.1146/lectures](http://web.stanford.edu/class/archive/cs/cs166/cs166.1146/lectures/)
-- [Community \- Competitive Programming \- Competitive Programming Tutorials \- Range Minimum Query and Lowest Common Ancestor](https://www.topcoder.com/community/competitive-programming/tutorials/range-minimum-query-and-lowest-common-ancestor/#Another%20easy%20solution%20in%20O(N%20logN,%20O(logN))
+- [Community \- Competitive Programming \- Competitive Programming Tutorials \- Range Minimum Query and Lowest Common Ancestor](https://www.topcoder.com/community/competitive-programming/tutorials/range-minimum-query-and-lowest-common-ancestor/)
