@@ -1,0 +1,56 @@
+Given an array of integers, interpret them as the bars of a histogram or the silhouette of a skyline, and find the largest rectangle that can fit in it.
+
+**Problem categorization**: It says "largest" hence it is an optimization problem. Items (rectangles) are discrete, hence combinatorial optimization.
+A rectangle can be defined by its left side, right side and height properties (k, l, h). Natural borders for them are: `0 <= k, l <= len(a)` and `0 <= h <= max(a)`.
+
+- First a "decision problem" can tell us whether a chosen `(k, l, h)` is a valid rectangle. 3 indices to play with, hence in `N^2 * H` steps we can get all valid rectangles. The validness condition is whether all blocks of the rectangle are part of the histogram or not. 
+- Or a tighter definition is whether `h <= min(a[k:l+1])`.
+- Then a simple `max` optimization among the set of all valid rectangles, where their area is `h * (l - k)` gives us the largest rectangle.
+
+## Brute-force:
+
+For a chosen `(k, l)` pair, the valid rectangle definition tells us that among valid ones, the largest one is the one where `h = min(a[k:l+1])`.
+
+```python
+def largest_rectangle(a):
+    areas = []
+    for k in range(len(a)):
+        for l in range(k, len(a)):
+            h = min(a[k:l])
+            area = h * (l - k)
+            areas.append(area)
+    return max(areas)
+```
+
+or in one-line `lambda a: max([min(a[k:l+1]) * (l - k)  for k in range(len(a)) for l in range(k, len(a))])`
+
+Computation of `min(a[k:l+1])` is O(N) and looping over `(k, l)` is O(N^2), hence this brute-force solution is O(N^3)`.
+
+## O(N^2) solution.
+
+How can we eliminate more of search space without touching them? Observe that, for a fixed `k` and `h` increasing `l` will give a valid/optimal triangle only if a[l+1] >= a[l], namely if `a[l+1]` is less then `a[l]`, then there is no need for iterating further. And similarly, for fixed `l` and `h` iterating `k` towards left is futile when `a[k-1]` less then `a[k]`.
+
+To incorporate this observation into our search, lets have only one index, `i`, to iterate over the array, for each `i` find optimal `k` and `l` by setting `h = a[i]`. optimal `k` and `l` are found by going further away from `i` as much as we can while the bar/building heights does not decrease.
+
+```python
+def largest_rectangle(a):
+   areas = []
+   for i, h in enumerate(a):
+       k = i
+       while k > 1 and a[k - 1] >= a[k]:
+           k -= 1
+       l = i
+       while l < len(a) - 1 and a[l + 1] >= a[l]:
+           l += 1
+       area = h * (l - k)
+       areas.append(area)
+    return max(areas)
+```
+
+`i` iterates over all array, O(N). and for each i, we might have to iterate over whole array again O(N), hence complexity is O(N^2). A flat histogram/skyline is the worst-case scenario for this problem.
+
+# O(N) solution
+
+So, it is possible to solve this problem in O(N). Which is very hard for me to come up myself. The idea, while iterating `i`, to keep a state that'll help us to pull all necessary information about past heights and indices needed to find the largest rectangle so far.
+
+The water trapping problem is a similar problem, where we iterate over the array 3 times. Once from left to right and store a cache for backwards information. Once from right to left to store forward information. And once to combine them to get local best values. I'd be OK with that type of having O(N) time preparations too.
