@@ -24,5 +24,6 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
+- [[Largest Rectangle in Skyline / Histogram]] - stack to keep state so far, and minimize array lookups.
 - Hard problems: traveling salesmen, knapsack. 
 
