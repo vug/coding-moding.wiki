@@ -1,6 +1,4 @@
-# Resources
-
-## Books, Courses
+# Books, Courses
 Problems, Programming
 - [Elements of Programming Interviews in Python: The Insiders' Guide: Adnan Aziz, Tsung\-Hsien Lee, Amit Prakash: 9781537713946: Amazon\.com: Books](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
   - https://elementsofprogramminginterviews.com
@@ -23,7 +21,7 @@ Computer Science
 - "The Algorithm Design Manual" by Steve S. Skiena
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
 
-## Videos
+# Videos
 
 - [Gaurav Sen \- YouTube](https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw)
   - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
@@ -56,7 +54,7 @@ Computer Science
   * https://practice.geeksforgeeks.org/explore/?company%5B%5D=Facebook&page=1&sortBy=accuracy
 * https://www.byte-by-byte.com/coding-interview-questions/
 
-## Mock Interview
+# Mock Interview
 
 * https://interviewing.io/
   * [Watch technical mock interviews with engineers from Google, LinkedIn, and more \| free anonymous technical interview practice \| interviewing\.io](https://interviewing.io/recordings/)
