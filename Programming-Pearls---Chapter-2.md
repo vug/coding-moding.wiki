@@ -42,3 +42,9 @@ Approaches where at each step we got rid off half of the search space, but it is
 - root finding of one variable equation (bisection)
 - Search in binary tree
 
+# References
+- [reading programming pearls](http://kejia.github.io/blog/2015/06/18/reading-programming-pearls/)
+- [\[Programming Pearls\] Column 2 – Find Missing Number \| Overskill\.\.\.](https://liar.pangwa.com/2013/11/15/programming-pearls-problem-a-find-missing-number/)
+- [\[Programming Pearls\] Column 2 – Binary Search \| Overskill\.\.\.](https://liar.pangwa.com/2013/11/15/programming-pearls-column-2-binary-search/)
+- [algorithm \- Finding the missing number \- from Programming Pearls 2nd Edition \- Stack Overflow](https://stackoverflow.com/questions/14067687/finding-the-missing-number-from-programming-pearls-2nd-edition)
+- [ppearls/part\-1/column\-2 at master · alxn/ppearls](https://github.com/alxn/ppearls/tree/master/part-1/column-2)
