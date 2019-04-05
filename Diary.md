@@ -1,6 +1,7 @@
 # 2019-04-04
 
-- [Type hints cheat sheet \(Python 3\) — Mypy 0\.710\+dev\.1c0226a50b9ad7db0d4c02b187a6625102031bfc\.dirty documentation](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html)
+- [bisect — Array bisection algorithm — Python 3\.7\.3 documentation](https://docs.python.org/3.7/library/bisect.html)
+- [Type hints cheat sheet \(Python 3\) — Mypy 0\.710\+dev\.1c0226a50b9ad7db0d4c02b187a6625102031bfc\.dirty documentation](https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html) -> maybe not now
 - [typing — Support for type hints — Python 3\.7\.3 documentation](https://docs.python.org/3/library/typing.html)
 
 # 2019-04-01
