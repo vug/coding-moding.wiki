@@ -13,5 +13,6 @@
 - [Data Structures \(COMP201P1\)](http://www.cs.ukzn.ac.za/~hughm/ds/) - "Algorithm Types"
 
 # Searches
+- [Category:Search algorithms \- Wikipedia](https://en.wikipedia.org/wiki/Category:Search_algorithms)
 - Binary Search
   - [[Programming Pearls - Chapter 2]]
