@@ -1,0 +1,7 @@
+- [Cartesian tree \- Wikipedia](https://en.wikipedia.org/wiki/Cartesian_tree)
+  - [Cartesian Tree \- GeeksforGeeks](https://www.geeksforgeeks.org/cartesian-tree/)
+- [Segment tree \- Wikipedia](https://en.wikipedia.org/wiki/Segment_tree)
+  - [Segment Tree \| Set 1 \(Sum of given range\) \- GeeksforGeeks](https://www.geeksforgeeks.org/segment-tree-set-1-sum-of-given-range/)
+
+# References
+- https://www.geeksforgeeks.org/data-structures/
