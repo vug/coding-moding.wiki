@@ -1,11 +1,5 @@
 # Binary Search
 
-## Newton's Method
-
-- from computational physics. This is continuous. try different `x` values, at each iteration compute `f(x)`. Goal is to compute roots of `f(x)` i.e find `x*` where `f(x*) == 0`.
-
-((visualization here))
-
 - Search without any assumptions is O(n) operation, i.e. each element has to be touched. 
 - To make it faster, we need to have some known structure about the search space.
 - For binary search the special feature of search space is that the number are monotonously increasing (or decreasing)
@@ -13,6 +7,12 @@
 - When the domain of x is continuous the goal is to get as close as possible to 0. there is no expectation of finding exact `x*`.
 - However, binary search is a discrete problem, where x can be thought as the index of an array. then there is a chance of hitting exact sought value.
 - Discrete problems are harder, because we don't have assumptions of continuity, and don't have concepts such as derivative.
+
+## Newton's Method
+
+- from computational physics. This is continuous. try different `x` values, at each iteration compute `f(x)`. Goal is to compute roots of `f(x)` i.e find `x*` where `f(x*) == 0`.
+
+((visualization here))
 
 ## Binary Search Algorithm
 
