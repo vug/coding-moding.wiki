@@ -1,3 +1,9 @@
+# 2019-04-06
+- http://flake8.pycqa.org/en/latest/user/options.html#cmdoption-flake8-max-line-length
+- https://github.com/ambv/black#line-length "Black defaults to 88 characters per line, which happens to be 10% over 80. This number was found to produce significantly shorter files than sticking with 80 (the most popular), or even 79 (used by the standard library)"
+- [Consider switching line\-length default to 79 chars, per PEP8 · Issue \#498 · ambv/black](https://github.com/ambv/black/issues/498)
+- [python \- Why does PEP\-8 specify a maximum line length of 79 characters? \- Stack Overflow](https://stackoverflow.com/questions/88942/why-does-pep-8-specify-a-maximum-line-length-of-79-characters) -> no satisfactory answer
+
 # 2019-04-04
 
 - [bisect — Array bisection algorithm — Python 3\.7\.3 documentation](https://docs.python.org/3.7/library/bisect.html)
