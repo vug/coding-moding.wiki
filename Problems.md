@@ -34,3 +34,10 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 - .
 - Hard problems: traveling salesmen, knapsack. 
 
+## My Problems
+Problems with which I came up while doing my studies.
+
+- Do some pre-processing to compute minimum/maximum of sub-arrays faster. -> This turned out to be the [[Range Minimum Query]] problem!
+  - variation: median?
+- how many different ways can the items of an array of length `N` be ranked? 1 for N=1 [1]. 3 for N=2. [1, 1], [1, 2], [2, 1]. 13 for N=3 etc.
+
