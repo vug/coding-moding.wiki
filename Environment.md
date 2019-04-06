@@ -15,6 +15,54 @@
   * [Git History \- Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
   * [Vim \- Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=vscodevim.vim)
   * [One Dark Pro \- Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme) (Atom's Theme)
+## Settings
+
+settings.json
+
+```json
+{
+    "python.pythonPath": "C:\\Users\\veliu\\Anaconda3\\python.exe",
+    "python.linting.flake8Enabled": true,
+    "python.linting.flake8Args": ["--max-line-length=88"],
+    "python.linting.pylintEnabled": false,
+    "python.linting.enabled": true,
+    "python.formatting.provider": "black",
+    "python.formatting.blackArgs": ["--line-length", "88"]
+}
+```
+
+(88 is the default value of Black.)
+
+tasks.json for `C` compilation
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "gcc.exe build active file",
+            "command": "C:\\MinGW\\bin\\gcc.exe",
+            "args": [
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "C:\\MinGW\\bin"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
+```
 
 # Code Formatter
 
