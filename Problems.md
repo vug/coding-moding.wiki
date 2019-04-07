@@ -20,7 +20,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 
 ## Building Block Problems
 
-- WIP [[All Nearest Smaller Values]] - https://en.wikipedia.org/wiki/All_nearest_smaller_values
+- [[All Nearest Smaller Values]]
 - WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
 
 ## Problem Bank
