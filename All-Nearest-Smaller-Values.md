@@ -59,3 +59,19 @@ def all_nearest_smaller_values(a):
         s.push((ix, x))
      return r
 ```
+
+# Ref
+
+- https://en.wikipedia.org/wiki/All_nearest_smaller_values
+
+```
+S = new empty stack data structure
+for x in the input sequence:
+    while S is nonempty and the top element of S is greater than or equal to x:
+        pop S
+    if S is empty:
+        x has no preceding smaller value
+    else:
+        the nearest smaller value to x is the top element of S
+    push x onto S
+```
