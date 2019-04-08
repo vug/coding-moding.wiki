@@ -23,6 +23,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 - [[All Nearest Smaller Values]]
 - WIP [[Cartesian Product]] (Implement `cartesian_product(*arrays)`)
 - WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
+- WIP [[Binary Search]]
 
 ## Problem Bank
 
