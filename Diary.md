@@ -1,5 +1,15 @@
 # 2019-04-07
 
+- general
+  - [Career: Employment gap \- Blind](https://www.teamblind.com/article/Employment-gap-amt8GbNe) "I left Facebook thinking it wouldn’t be that difficult to find a job again but I am starting to think I might not be able to find any decent job anymore. I am not a SWE."
+  - [Career: Google and Facebook SDE interview \- Blind](https://www.teamblind.com/article/Google-and-Facebook-SDE-interview-hvRAyMpL) "When I interviewed at FB I've all qs from Facebook premium track."
+  - [Career: Facebook recruiter says fb's looking for more senior people \- Blind](https://www.teamblind.com/article/Facebook-recruiter-says-fbs-looking-for-more-senior-people-3DbOkTwF) "Two years ago, they told me that they had too many junior people and it was leading to a lack of quality and discipline with no one to help the junior engineers grow. They wanted to bring in a bunch of senior engineers to fix that."
+  - [Career: Facebook system design interview full stack vs backend \- Blind](https://www.teamblind.com/article/Facebook-system-design-interview-full-stack-vs-backend-C0WXy0JM)
+  - [Career: Prepare for frontend system design \- Blind](https://www.teamblind.com/article/Prepare-for-frontend-system-design-yLaZ55ay)
+  - [Career: Facebook interview \- Blind](https://www.teamblind.com/article/Facebook-interview-YKhvtnoZ) 2 system design round means measuring E6.
+  - [Career: Facebook Android engineer onsite \- Blind](https://www.teamblind.com/article/Facebook-Android-engineer-onsite-2iwwWqbP) "Sorted Fb questions by frequency. ... And sort by medium difficulty, because you will be most probably solving 2 problems in an hour.", "For system deign, you need to just refresh your android concepts and try designing facebook products by yourself (at least one everyday till you go to onsite)"
+  - [Career: Google and Facebook Interviews \- Blind](https://www.teamblind.com/article/Google-and-Facebook-Interviews-RqjugQxx)
+  - [Career: Graph problems \- Blind](https://www.teamblind.com/article/Graph-problems-OzZeSSHm) "Were you asked about Euler paths, max flow, biconnected components, strongly connected components, cliques?" "Yes: Crack the safe, reconstruct itinerary, topological order" "you could solve most of them using standard DFS + backtracking and if you manage to explain it well, it should be enough for a hire vote. Using classic algorithm like heirhoser is a plus but not a must"
 - imports
   - [6\. Modules — Python 3\.7\.3 documentation](https://docs.python.org/3/tutorial/modules.html)
   - [Hitchhiker's guide to the Python imports \| There is no magic here](https://alex.dzyoba.com/blog/python-import/)
