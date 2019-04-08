@@ -9,3 +9,7 @@ Imagine simpler problems. Simple problem: additional assumptions on problem inpu
 - tallest after. this time iterate in decreasing direction. `max_height_after`
 
 One iteration to compute the minimum of two max heights, and compute its difference from `a[ix]`.
+
+# Ref
+
+- Yaşar Safkan - [Yağmur suyu yakalama \- Tahtada Çözüm \- YouTube](https://www.youtube.com/watch?v=B0KhfA5Oxdw&t=2s)
