@@ -40,6 +40,8 @@ class Range(object):
 - **Swap**: `a[i], a[j] = a[j], a[i]` does in-place swapping. (`a[i]` can be another array too)
 - **Transpose 2D list (shallow copy)**: Grids of numbers, matrices etc. can be represented using a list of lists. Transpose operation can be implemented using `zip()`, which usually is used to loop over multiple iterables synchronously. In Python 2 `zip(*a)` was enough. But in Py3 either use `list(zip(*a))` which returns a list of tuples, or use [list(r) for r in zip(*a)] which returns a list of lists.
   - Of course, if numpy is allowed, it is a breeze `np.transpose(a)` (given `a[i][j]` are numpy compatible objects) which returns a numpy array.
+- Reverse slice down to index zero `a[k:0:-1]` will exclude first element, because second argument of a slice is exclusive. Just do not put 0 there `a[k:0:-1]`.
+- stack using list: peek: `a[-1]`. pop: `a.pop()`. push: `a.append(x)`. is_empty: `len(a)==0`.
 
 ## Memoization
 
