@@ -1,3 +1,17 @@
+# 2019-04-07
+
+- imports
+  - [6\. Modules — Python 3\.7\.3 documentation](https://docs.python.org/3/tutorial/modules.html)
+  - [Hitchhiker's guide to the Python imports \| There is no magic here](https://alex.dzyoba.com/blog/python-import/)
+  - [python import from sibling folder \- Stack Overflow](https://stackoverflow.com/questions/48690887/python-import-from-sibling-folder)
+  - [python \- Sibling package imports \- Stack Overflow](https://stackoverflow.com/questions/6323860/sibling-package-imports)
+  - [The Definitive Guide to Python import Statements \| Chris Yeh](https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html)
+- inits
+  - [What's your opinion on what to include in \_\_init\_\_\.py ? : Python](https://www.reddit.com/r/Python/comments/1bbbwk/whats_your_opinion_on_what_to_include_in_init_py/)
+  - [python \- What is \_\_init\_\_\.py for? \- Stack Overflow](https://stackoverflow.com/questions/448271/what-is-init-py-for)
+  - [How to create a Python Package with \_\_init\_\_\.py \- Timothy Bramlett](https://timothybramlett.com/How_to_create_a_Python_Package_with___init__py.html)
+- [string \- Python reverse\-stride slicing \- Stack Overflow](https://stackoverflow.com/questions/5798136/python-reverse-stride-slicing)  
+
 # 2019-04-06
 - http://flake8.pycqa.org/en/latest/user/options.html#cmdoption-flake8-max-line-length
 - https://github.com/ambv/black#line-length "Black defaults to 88 characters per line, which happens to be 10% over 80. This number was found to produce significantly shorter files than sticking with 80 (the most popular), or even 79 (used by the standard library)"
