@@ -74,3 +74,6 @@ Solution:
 <p align="center"><img src="https://www.dropbox.com/s/p99kpy3irndca0t/Largest%20Rectangle%20in%20Histogram.jpeg?raw=1" alt="tree"></p>
 
 See for implementation: [coding\-moding/largest\_rectangle\_in\_histogram\.py at master · vug/coding\-moding](https://github.com/vug/coding-moding/blob/master/problems/largest_rectangle_in_histogram.py)
+
+## Ref
+- [What thought process would lead us towards using a stack to solve the 'Largest rectangle in a histogram'? \- Quora](https://www.quora.com/What-thought-process-would-lead-us-towards-using-a-stack-to-solve-the-Largest-rectangle-in-a-histogram)
