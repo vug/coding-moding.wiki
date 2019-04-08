@@ -26,12 +26,13 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 
 ## Problem Bank
 
+- WIP [[Trapping Rain Water]] - array pre-processing
+- [[Find a Peak]] - Binary search variant. 1D and 2D versions. MIT 6.006 first lecture.
 - [[Largest Rectangle in Skyline (or Histogram)]]
 - [[Most Profitable Buy-Sell a.k.a max(a_i - a_j) given i > j | max-profitable-buy-sell]]
 - [[Pair of which sum is closes to target a.k.a. (a_i, b_j) where a_i + b_j closest to x | pair-sum-closest-to-target]]
 - [[Programming Pearls - Chapter 2]] - Binary search, moving text in an editor, hash sets
 - [[Programming Pearls - Chapter 1]] - Bitmap data structure, sorting so many numbers
-- WIP [[Trapping Rain Water]] - array pre-processing
 - .
 - Hard problems: traveling salesmen, knapsack. 
 
