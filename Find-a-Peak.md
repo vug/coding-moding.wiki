@@ -1,3 +1,67 @@
+This is the first problem mentioned in MIT 6.006 at their introductory lecture. It's goal is give a taste of reasoning about computational complexity. The proposed binary search variant algorithm is easy to grasp, but not so easy to prove.
+
+**Problem**: given an array of unsorted integers, there is a peak at `i` if `a[i-1] <= a[i]` and `a[i] >= a[i+1]`. Assume out of boundary values are `-Inf`.
+
+Brute force solution is O(N), because while iterating over the array items, the check for peak-ness is done by at most two comparisons.
+
+At first this feels like the most efficient solution, because the array is unsorted. However, it is still possible to boost the efficiency using a binary search variant.
+
+**Algorithm**: Recursive search in range `(lo, hi)` where `lo <= hi`. `mi = (lo + hi) // 2`. If `a[mi] >= a[mi-1] and a[mi] >= a[mi+1]` then `mi` is a peak. Else if, `a[mi] < a[mi-1]`, smaller then left value, don't bother with left side, focus the range to right side. `lo = mi + 1`. Otherwise (larger then left value), focus to left side `hi = mi - 1`.
+
+```python
+def find_peak(a):
+    def is_peak(a, ix):
+        if mi == 0: return a[0] >= a[1]
+        elif mi == len(a) - 1: return a[-1] >= a[-2]
+        else: return a[mi] >= a[mi - 1] and a[mi] >= a[mi + 1]
+    if len(a) <= 1: return None
+    if len(a) == 2: return max((a[0], 0), (a[1], 1))[1]
+    lo, hi = 0, len(a) - 1
+    while lo <= hi:
+        mi = (lo + hi) // 2
+        if is_peak(mi):
+            return mi
+        elif a[mi] < a[mi - 1]:
+            lo = mi + 1
+        else:  # a[mi] < a[mi + 1]
+            hi = mi - 1
+        return lo
+```
+
+# Why this works?
+
+- There is always a peak.
+  - Problem is not defined for `N < 2`. For `N = 2` there is peak: if they are the same both are peaks, if different, bigger one is peak.
+  - `N = 3`. If new item is added next to non-peak, peak-ness of peak one will not change. So, say, new item is added next to the peak, then if it is bigger new item is peak, if smaller old peak is still a peak. 
+  - Therefor `N >= 3` has a peak too.
+- Why it is sure that this algorithm finds the peak?
+
+# A note on the nature of input data pattern
+
+the real world gain depends on the nature of the sequence. If the values are pulled from uniform random distribution then there is a fixed probability for each item to be a peak. 
+
+```
+>>> import random
+>>> def make_random_array(n):
+...     return [random.randint(0, 10) for _ in range(n)]
+>>> def is_peak(a, i):
+...     if i == 0:
+...             return a[1] <= a[0]
+...     elif i == len(a) - 1:
+...             return a[-2] <= a[-1]
+...     else:
+...             return a[i - 1] <= a[i] and a[i + 1] <= a[i]
+
+>>> sum([is_peak(a, i) for a in [make_random_array(1000) for _ in range(1000)] for i in range(len(a))]) / 1000000
+0.380684
+```
+
+take `p = 0.38`, then for `n = 5` probability of having a peak becomes `1 - p^5 = 99%`. (This assumes peak-ness tests of successive indices are independent. Which is not the case.)
+
+In 5 steps binary search can cover an array of length `2^5 = 32`.
+
+I guess, binary search will shine if the data as increasing or decreasing chunks. Binary search won't enter downhill slope and hops over uphill slope.
+
 # Ref
 
 - [A simple reason why binary search works \- LeetCode Discuss](https://leetcode.com/problems/find-peak-element/discuss/192138/A-simple-reason-why-binary-search-works)
