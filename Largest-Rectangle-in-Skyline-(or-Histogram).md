@@ -77,3 +77,4 @@ See for implementation: [coding\-moding/largest\_rectangle\_in\_histogram\.py at
 
 ## Ref
 - [What thought process would lead us towards using a stack to solve the 'Largest rectangle in a histogram'? \- Quora](https://www.quora.com/What-thought-process-would-lead-us-towards-using-a-stack-to-solve-the-Largest-rectangle-in-a-histogram)
+- [Largest Rectangular Area in a Histogram \| Set 2 \- GeeksforGeeks](https://www.geeksforgeeks.org/largest-rectangle-under-histogram/)
