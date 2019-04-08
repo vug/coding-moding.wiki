@@ -21,7 +21,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 ## Building Block Problems
 
 - [[All Nearest Smaller Values]]
-- WIP [[Cartesian Product]] (Implement `cartesian_product(*arrays)`)
+- WIP [[Cartesian Product]] - Implement `cartesian_product(*arrays)`. Building block for: "All permutations of combinations with repetition of length N"
 - WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
 
 ## Problem Bank
