@@ -21,6 +21,7 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 ## Building Block Problems
 
 - [[All Nearest Smaller Values]]
+- [[Cartesian Product]]
 - WIP [[Range Minimum Query]] - minimum of sub-array (move to algorithms (?))
 
 ## Problem Bank
