@@ -34,7 +34,16 @@ def find_peak(a):
   - Problem is not defined for `N < 2`. For `N = 2` there is peak: if they are the same both are peaks, if different, bigger one is peak.
   - `N = 3`. If new item is added next to non-peak, peak-ness of peak one will not change. So, say, new item is added next to the peak, then if it is bigger new item is peak, if smaller old peak is still a peak. 
   - Therefor `N >= 3` has a peak too.
-- Why it is sure that this algorithm finds the peak?
+- Now that we established that there is at least one peak, let's see when there is only one peak.
+- There is only one peak, when the input is a "mountain shaped." i.e. there are `k` indices where values are increasing, and `N - k` indices where they decreasing (`0 <= k <= N`). Deviations from this form gives are more peaks.
+- Binary search variance that updates the index range to include the increasing direction (and excludes decreasing direction) climbs up this mountain structure. See [Peak Index in a Mountain Array \- LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
+- In general there are 4 different local relation cases [3, 2, 1], [2, 1, 2], [1, 2, 3], [1, 2, 1]. Last one is a peak.
+- key understanding: If it is a sorted array, and at `mi` we get the pattern [1, 2, 3], then if we go to range on the left, there are no peaks, we should go to range on the right, the increasing direction, to arrive to the peak.
+- in other words, the only sub-array with no peaks is the sorted one where out-of-bound values keeps the sorted-ness and we are making sure we won't fall into that kind of a range.
+- the search path for a more complex pattern is basically 
+  - some random jumps where we always have a range with a peak, 
+  - and probably hit a peak randomly, 
+  - or climb up any local mountain shapes if there are any.
 
 # A note on the nature of input data pattern
 
