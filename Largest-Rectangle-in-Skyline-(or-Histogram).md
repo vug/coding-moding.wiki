@@ -33,23 +33,23 @@ How can we eliminate more of search space without touching them? Observe that, f
 To incorporate this observation into our search, lets have only one index, `i`, to iterate over the array, for each `i` find optimal `k` and `l` by setting `h = a[i]`. optimal `k` and `l` are found by going further away from `i` as much as we can while the bar/building heights does not decrease.
 
 ```python
-def largest_rectangle(a):
-   areas = []
-   for i, h in enumerate(a):
-       k = i
-       while k > 1 and a[k - 1] >= a[k]:
-           k -= 1
-       l = i
-       while l < len(a) - 1 and a[l + 1] >= a[l]:
-           l += 1
-       area = h * (l - k)
-       areas.append(area)
+def largest_rectangle_brute(a):
+    areas = []
+    for j, h in enumerate(a):
+        i = j - 1
+        while i >= 0 and a[i] >= a[j]:
+            i -= 1
+        k = j + 1
+        while k < len(a) and a[k] >= a[j]:
+            k += 1
+        area = h * (k - i - 1)
+        areas.append(area)
     return max(areas)
 ```
 
 `i` iterates over all array, O(N). and for each i, we might have to iterate over whole array again O(N), hence complexity is O(N^2). A flat histogram/skyline is the worst-case scenario for this problem.
 
-## Stateful search: O(N) solution
+## Entertain stateful search idea: O(N) solution
 
 So, it is possible to solve this problem in O(N). Which is very hard for me to come up myself. The idea, while iterating `i`, to keep a state that'll help us to pull all necessary information about past heights and indices needed to find the largest rectangle so far.
 
@@ -57,5 +57,20 @@ The water trapping problem is a similar problem, where we iterate over the array
 
 - stateful iteration: when travelling in combinatorial space, when we want to reduce computations, we can choose smarter paths, and keep a state on the way that'll prevent extra computation. i.e., brute-force solution was "finding all valid combinations". O(N^2) solution: scan a subset of all dimensions (or another non-dimension property) again do some computation, but less. O(N) solution is keep a computationally O(N) state that is going to be updated depending on the path followed in combination space, i.e. for a given iteration property the state cannot be computed by itself, it is path dependent!
 - caching: computing some path dependent states/quantities once by iterating over the property, that are computationally O(N) and storing them. except the stored items to be simple structures (integer etc.)
-- the input defines a search/combination/energy landscape
-- "min/max of slice" problem.
+- ...
+
+## Leverage a known "building block" problem
+
+Stateful sequence iteration is complex, and doing it per problem is prone to mistakes. Instead, let's use [[All Nearest Smaller Values]] as a building block.
+
+Solution:
+- compute nearest smaller indices on the left
+- compute nearest smaller indices on the right
+- iterate over 3 arrays
+  - compute width using nearest left smaller index, `i`, and nearest right smaller index, `k`. `w = k - i - 1`
+  - height is array value `h = a[j]`
+  - `area = w * h`
+
+<p align="center"><img src="https://www.dropbox.com/s/p99kpy3irndca0t/Largest%20Rectangle%20in%20Histogram.jpeg?raw=1" alt="tree"></p>
+
+See for implementation: [coding\-moding/largest\_rectangle\_in\_histogram\.py at master · vug/coding\-moding](https://github.com/vug/coding-moding/blob/master/problems/largest_rectangle_in_histogram.py)
