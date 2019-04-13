@@ -63,6 +63,10 @@ def fib(n):
     return fib(n - 1) + fib(n - 2)
 ```
 
+## Ranges
+
+- `range(start, stop, step)`. Negative start value will result in an empty range, as long as `step` is not given or is not negative.
+
 ## Sets
 
 - **Set difference**: `s.difference(t)`
