@@ -20,6 +20,10 @@ Computer Science
 - "Algorithms" by Robert Sedgewick
 - "The Algorithm Design Manual" by Steve S. Skiena
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
+- .
+- [CS 61B: Data Structures \- Shewchuk \- UC Berkeley](https://people.eecs.berkeley.edu/~jrs/61b/)
+- [CS161L: Implementation of Algorithms](http://graphics.stanford.edu/courses/cs161l-14-spring/) - Stanford
+- [CIT 594](http://www.cis.upenn.edu/~matuszek/cit594-2003/) - UPenn
 
 # Videos
 
@@ -65,3 +69,4 @@ Computer Science
 * https://www.pramp.com "Practice live interviews with peers", Free
 * https://careercup.com/interview
 * [Coding Interview \(New York, NY\) \| Meetup](https://www.meetup.com/Coding-Interview/) (?)
+* https://interviewcamp.io/
