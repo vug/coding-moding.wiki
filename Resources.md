@@ -27,6 +27,7 @@ Computer Science
   - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
 - [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
   - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
+- [Programming Interview Questions \- YouTube](https://www.youtube.com/playlist?list=PL2_aWCzGMAwLPEZrZIcNEq9ukGWPfLT4A) - mycodeschool
 - [Tech Lead - YouTube](https://youtu.be/2JXhdlAJGe4)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
 - [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
@@ -34,6 +35,7 @@ Computer Science
   - [Intro To Dynamic Programming \- Coding Interview Preparation \| Udemy](https://www.udemy.com/dynamic-programming/)
   - [Python for Data Structures, Algorithms, and Interviews! | Udemy](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
   - [11 Essential Coding Interview Questions \+ Coding Exercises\! \| Udemy](https://www.udemy.com/11-essential-coding-interview-questions/)
+  - [Coderust: Hacking the Coding Interview](https://www.educative.io/collection/5642554087309312/5679846214598656) educative.io
 
 ## Problem Repositories
 
@@ -43,6 +45,7 @@ Computer Science
   * Easy
     * [Flipping an Image \- LeetCode](https://leetcode.com/problems/flipping-an-image/) `reversed` returns generator
     * [Peak Index in a Mountain Array \- LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) binary search to find peak instead of a search value.
+* [IDeserve \- Unique learning platform to enhance algorithmic skills\.](https://www.ideserve.co.in/)
 * https://www.interviewcake.com
   * [Facebook Interview Questions \| Interview Cake](https://www.interviewcake.com/facebook-interview-questions)
 * https://www.interviewbit.com
@@ -53,6 +56,7 @@ Computer Science
 * https://practice.geeksforgeeks.org/
   * https://practice.geeksforgeeks.org/explore/?company%5B%5D=Facebook&page=1&sortBy=accuracy
 * https://www.byte-by-byte.com/coding-interview-questions/
+* [Interview Questions \(and answers\) by Aviad Ezra](http://readyforsoftwareinterview.blogspot.com/) (Personal Blog)
 
 # Mock Interview
 
@@ -60,3 +64,4 @@ Computer Science
   * [Watch technical mock interviews with engineers from Google, LinkedIn, and more \| free anonymous technical interview practice \| interviewing\.io](https://interviewing.io/recordings/)
 * https://www.pramp.com "Practice live interviews with peers", Free
 * https://careercup.com/interview
+* [Coding Interview \(New York, NY\) \| Meetup](https://www.meetup.com/Coding-Interview/) (?)
