@@ -1,3 +1,9 @@
+# 2019-04-12
+
+- [5 things I learnt from solving 100\+ hackerrank algorithms – CodeKraft](https://abdulapopoola-com.cdn.ampproject.org/v/s/abdulapopoola.com/2018/02/19/5-things-i-learnt-from-solving-100-hackerrank-algorithms/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fabdulapopoola.com%2F2018%2F02%2F19%2F5-things-i-learnt-from-solving-100-hackerrank-algorithms%2F)
+- [How do you prepare for software engineering whiteboard interviews in such a way that you can reason about new questions, rather than memorizing solutions? \- Quora](https://www.quora.com/How-do-you-prepare-for-software-engineering-whiteboard-interviews-in-such-a-way-that-you-can-reason-about-new-questions-rather-than-memorizing-solutions/answer/Harsh-Goel)
+- [What area of software development should I focus on as a 37\-year old to be a software engineer in 2020 who wants to change his job plus very interested in science? \- Quora](https://www.quora.com/What-area-of-software-development-should-I-focus-on-as-a-37-year-old-to-be-a-software-engineer-in-2020-who-wants-to-change-his-job-plus-very-interested-in-science)
+
 # 2019-04-07
 
 - general
