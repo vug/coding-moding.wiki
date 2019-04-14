@@ -1,3 +1,9 @@
+# 2019-04-14
+
+- [Kevin Peterlinz's answer to What is a harsh truth on a career in software engineering? \- Quora](https://www.quora.com/What-is-a-harsh-truth-on-a-career-in-software-engineering/answer/Kevin-Peterlinz) "quick to get employment - but difficult to find long term stable employment"
+- [Gayle Laakmann McDowell's answer to I passed Google's interviews and got to the host matching stage, even though I think I did badly on them\. Was I a mistake on their part? \- Quora](https://www.quora.com/I-passed-Googles-interviews-and-got-to-the-host-matching-stage-even-though-I-think-I-did-badly-on-them-Was-I-a-mistake-on-their-part/answer/Gayle-Laakmann-McDowell) "At Google, I referred a lot of people and I got to see how they think they did and how they actually did. No correlation. Not only that, but some of these people would tell me about doing especially well or poorly on a specific interview. Even that had no correlation. People often thought that their best interview was their worse, and vice versa."
+
+
 # 2019-04-12
 
 - [5 things I learnt from solving 100\+ hackerrank algorithms – CodeKraft](https://abdulapopoola-com.cdn.ampproject.org/v/s/abdulapopoola.com/2018/02/19/5-things-i-learnt-from-solving-100-hackerrank-algorithms/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fabdulapopoola.com%2F2018%2F02%2F19%2F5-things-i-learnt-from-solving-100-hackerrank-algorithms%2F)
