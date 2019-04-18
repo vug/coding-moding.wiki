@@ -1,3 +1,7 @@
+# 2019-04-17
+
+- [Facebook: E5 switch from Product to Infra w/o C\+\+ experience \- Blind](https://www.teamblind.com/article/E5-switch-from-Product-to-Infra-wo-C-experience-4jtvSmfE)
+
 # 2019-04-14
 
 - [Kevin Peterlinz's answer to What is a harsh truth on a career in software engineering? \- Quora](https://www.quora.com/What-is-a-harsh-truth-on-a-career-in-software-engineering/answer/Kevin-Peterlinz) "quick to get employment - but difficult to find long term stable employment"
