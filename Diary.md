@@ -1,3 +1,7 @@
+# 2019-04-24
+- [python \- Understanding time\.perf\_counter\(\) and time\.process\_time\(\) \- Stack Overflow](https://stackoverflow.com/questions/25785243/understanding-time-perf-counter-and-time-process-time)
+- [calling jupyter notebook outputs error · Issue \#33 · Cadair/jupyter\_environment\_kernels](https://github.com/Cadair/jupyter_environment_kernels/issues/33)
+
 # 2019-04-17
 
 - [Facebook: E5 switch from Product to Infra w/o C\+\+ experience \- Blind](https://www.teamblind.com/article/E5-switch-from-Product-to-Infra-wo-C-experience-4jtvSmfE)
