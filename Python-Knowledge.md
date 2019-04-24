@@ -75,3 +75,40 @@ def fib(n):
 ## Strings
 
 - **Slices on strings** return strings, not lists. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+
+# Profiling
+
+Ref: [Profiling with Python \- YouTube](https://www.youtube.com/watch?v=-HJP00v19p8)
+
+## Simple time measurements
+
+```python
+import time
+time.time()  # 1556140176.728118
+```
+
+`time` function has a resolution. So, if needed to measure duration of short operations, needs to do many of them in a loop.
+
+```python
+t0 = time.process_time()
+process(n)
+t1 = time.process_time()
+runtime = t1 - t0
+optime = runtime / n
+```
+
+Another unreliability is due to the fact that the machine is multiprocessing and working on unrelated tasks. So, run multiple times and choose fastest result.
+
+
+[time.clock() — Time access and conversions — Python 3\.7\.3 documentation](https://docs.python.org/3/library/time.html#time.clock) :
+> Deprecated since version 3.3: The behaviour of this function depends on the platform: use perf_counter() or process_time() instead
+
+## utilize timeit module
+
+```
+import timeit
+timeit.timeit(stmt='process(x)', setup="from __main__ import process", number=1000)
+timeit.repeat(stmt='process(x)', setup="from __main__ import process", number=1000, repeat=3)
+```
+
+`time.perf_counter()` is the default timer of `timeit` [source](https://docs.python.org/3.7/library/timeit.html#timeit.default_timer).
