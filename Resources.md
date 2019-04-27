@@ -70,3 +70,7 @@ Computer Science
 * https://careercup.com/interview
 * [Coding Interview \(New York, NY\) \| Meetup](https://www.meetup.com/Coding-Interview/) (?)
 * https://interviewcamp.io/
+
+# Misc
+* [Reddit - CS Career Questions](https://www.reddit.com/r/cscareerquestions/)
+* [Reddit - Discuss interview prep](https://www.reddit.com/r/leetcode)
