@@ -6,7 +6,8 @@ Problems, Programming
 - [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
 - Classic: "Cracking the Coding Interview"
 - [50\+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
-* https://github.com/krishabhishek/test/blob/master/Dynamic_Programming_for_Interviews.pdf
+- https://github.com/krishabhishek/test/blob/master/Dynamic_Programming_for_Interviews.pdf
+- [Algorithms and Programming: Problems and Solutions: Amazon\.com: Books](https://www.amazon.com/Algorithms-Programming-Solutions-Alexander-Shen/dp/0817638474)
 
 Computer Science
 - Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
@@ -20,6 +21,7 @@ Computer Science
 - "Algorithms" by Robert Sedgewick
 - "The Algorithm Design Manual" by Steve S. Skiena
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
+- [The Algorithm Design Manual: Steven S S\. Skiena: 9788184898651: Amazon\.com: Books](https://www.amazon.com/Algorithm-Design-Manual-Steven-Skiena/dp/1849967202)
 - .
 - [CS 61B: Data Structures \- Shewchuk \- UC Berkeley](https://people.eecs.berkeley.edu/~jrs/61b/)
 - [CS161L: Implementation of Algorithms](http://graphics.stanford.edu/courses/cs161l-14-spring/) - Stanford
