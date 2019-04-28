@@ -37,11 +37,13 @@ Computer Science
 - [Tech Lead - YouTube](https://youtu.be/2JXhdlAJGe4)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
 - [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
-- Paid
-  - [Intro To Dynamic Programming \- Coding Interview Preparation \| Udemy](https://www.udemy.com/dynamic-programming/)
-  - [Python for Data Structures, Algorithms, and Interviews! | Udemy](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
-  - [11 Essential Coding Interview Questions \+ Coding Exercises\! \| Udemy](https://www.udemy.com/11-essential-coding-interview-questions/)
-  - [Coderust: Hacking the Coding Interview](https://www.educative.io/collection/5642554087309312/5679846214598656) educative.io
+
+## Paid
+- https://www.algoexpert.io/
+- [Coderust: Hacking the Coding Interview](https://www.educative.io/collection/5642554087309312/5679846214598656) educative.io
+- [Intro To Dynamic Programming \- Coding Interview Preparation \| Udemy](https://www.udemy.com/dynamic-programming/)
+- [Python for Data Structures, Algorithms, and Interviews! | Udemy](https://www.udemy.com/python-for-data-structures-algorithms-and-interviews/)
+- [11 Essential Coding Interview Questions \+ Coding Exercises\! \| Udemy](https://www.udemy.com/11-essential-coding-interview-questions/)
 
 ## Problem Repositories
 
