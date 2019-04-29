@@ -1,7 +1,13 @@
 # 2019-04-28
+- Problem: [Loud and Rich \- LeetCode](https://leetcode.com/problems/loud-and-rich/) -> all inferences from incomplete pairwise comparison.
+- Problem: [Top View of Binary Tree](https://github.com/vug/coding-moding/tree/master/problems/top_view_of_binary_tree)
 - Visual Studio Code - [Cpp - Code Formatting](https://code.visualstudio.com/docs/languages/cpp#_code-formatting)
 - [Print Nodes in Top View of Binary Tree \- GeeksforGeeks](https://www.geeksforgeeks.org/print-nodes-top-view-binary-tree/)
 - [Print nodes in top view of Binary Tree \| Set 2 \- GeeksforGeeks](https://www.geeksforgeeks.org/print-nodes-in-top-view-of-binary-tree-set-2/)
+- Problem: [Construct Binary Search Tree from Preorder Traversal \- LeetCode](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/)
+
+# 2019-04-25
+- Problem: "dot product"
 
 # 2019-04-24
 - [python \- Understanding time\.perf\_counter\(\) and time\.process\_time\(\) \- Stack Overflow](https://stackoverflow.com/questions/25785243/understanding-time-perf-counter-and-time-process-time)
