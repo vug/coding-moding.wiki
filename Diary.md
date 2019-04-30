@@ -1,3 +1,7 @@
+# 2019-04-29
+
+- [Gretchen Hall's answer to Why do Google and Facebook test you on binary trees during the interview when such things are rarely used in actual coding? \- Quora](https://www.quora.com/Why-do-Google-and-Facebook-test-you-on-binary-trees-during-the-interview-when-such-things-are-rarely-used-in-actual-coding/answer/Gretchen-Hall-4)
+
 # 2019-04-28
 - Problem: [Loud and Rich \- LeetCode](https://leetcode.com/problems/loud-and-rich/) -> all inferences from incomplete pairwise comparison.
 - Problem: [Top View of Binary Tree](https://github.com/vug/coding-moding/tree/master/problems/top_view_of_binary_tree)
