@@ -45,7 +45,19 @@ class Range(object):
 
 ## Memoization
 
-Can be implemented using decorators, which are functions that take and return functions, and while doing that they can introduce closure.
+`functools` standard library comes with a memoization implementation.
+
+```python
+import functools
+
+@functools.lru_cache(maxsize=1000)  # maxsize=None for non-LRU, infinite cache
+def fact(n):
+    if n <= 1:
+        return 1
+    return n * fact(n - 1)
+```
+
+In case library functions are not allowed, they can be implemented using decorators, which are functions that take and return functions, and while doing that they can introduce closure.
 
 ```python
 def memoize(f):
@@ -112,3 +124,8 @@ timeit.repeat(stmt='process(x)', setup="from __main__ import process", number=10
 ```
 
 `time.perf_counter()` is the default timer of `timeit` [source](https://docs.python.org/3.7/library/timeit.html#timeit.default_timer).
+
+# Standard Library
+
+* `functools` [functools — Higher\-order functions and operations on callable objects](https://docs.python.org/3/library/functools.html)
+  * `lru_cache` (decorator), `total_ordering` (decorator), `reduce(function, iterable[, initializer])`.
