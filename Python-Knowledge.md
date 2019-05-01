@@ -87,6 +87,22 @@ def fib(n):
 ## Strings
 
 - **Slices on strings** return strings, not lists. Hence `s[::-1]` returns reversed string. `''.join(list(reversed(s)))` is not needed.
+**Substring comparison**
+- If needed to peek at a substring without generating a new string, instead of using slices on string, a `memoryview` can be used. In Python 3, `memoryview`s are only on bytearrays. Hence strings has to be parsed from the source as bytes.
+
+```python
+mv = memoryview(b'abcd')
+mv[1:3] == b'bc'  # True
+```
+
+a string can be converted to bytes by indicating its encoding explicitly
+
+```python
+bytes('ugur', encoding='ascii')  # b'ugur'
+bytes('ugur', encoding='utf-8')  # b'ugur'
+bytes('uğur', encoding='ascii')  # UnicodeEncodeError
+bytes('uğur', encoding='utf-8')  # b'u\xc4\x9fur'
+```
 
 # Profiling
 
