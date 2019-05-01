@@ -1,3 +1,7 @@
+# 2019-04-30
+- [Community \- Competitive Programming \- Competitive Programming Tutorials \- How To Find a Solution](https://www.topcoder.com/community/competitive-programming/tutorials/how-to-find-a-solution/) - Top Coder
+- Problem: [Find And Replace in String \- LeetCode](https://leetcode.com/problems/find-and-replace-in-string/) basic string manipulation. Substring comparison and replacement. N simultaneous operations that are not sorted by index.
+
 # 2019-04-29
 - Problem: [Uncrossed Lines \- LeetCode](https://leetcode.com/problems/uncrossed-lines/). Use `functools.lru_cache` for memoization. Scan 2D array using divide-and-conquer by using top-left corner of the sub-grid (bottom-right corner is fixed and is bottom-right of the original rectangle) as the input of the sub-problem. from `(r, c)` either go to `(r+1, c+1)` or `(r, c+1)` and `(r+1,c)`. Keep optimizing while scanning.
 - [Gretchen Hall's answer to Why do Google and Facebook test you on binary trees during the interview when such things are rarely used in actual coding? \- Quora](https://www.quora.com/Why-do-Google-and-Facebook-test-you-on-binary-trees-during-the-interview-when-such-things-are-rarely-used-in-actual-coding/answer/Gretchen-Hall-4)
