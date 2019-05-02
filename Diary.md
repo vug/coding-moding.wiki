@@ -1,5 +1,6 @@
 # 2019-05-01
 - Problem: [Former Coding Interview Question: Find longest word in dictionary that is a subsequence of a given string \- Google Tech Dev Guide](https://techdevguide.withgoogle.com/paths/foundational/find-longest-word-in-dictionary-that-subsequence-of-given-string/#!) (not done yet)
+  - [Longest Word in Dictionary through Deleting \- LeetCode](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/submissions/)
 - [python \- Can generators be recursive? \- Stack Overflow](https://stackoverflow.com/questions/38254304/can-generators-be-recursive/38254338) Yes they can. Use `yield` for end case, use `yield from` for recursive calls, and explicitly state `else` conditions.
 - [PEP 380: Syntax for Delegating to a Subgenerator](https://docs.python.org/3/whatsnew/3.3.html#pep-380-syntax-for-delegating-to-a-subgenerator) a.k.a `yield from`.
 - [python \- Get subsets of a set given as a list \- Code Review Stack Exchange](https://codereview.stackexchange.com/questions/147633/get-subsets-of-a-set-given-as-a-list)
