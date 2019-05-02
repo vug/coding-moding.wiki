@@ -30,6 +30,26 @@ class Range(object):
     def __lt__(self, other): return self.lower_bound < other.lower_bound
 ```
 
+## Itertools
+
+Itertools provides standard library functions for combinations, permutations, cartesian product, generator combination etc. Assume `import itertools`.
+
+- **powerset**: the set of all subsets. Actually, **subsequences** is a better name, for the case when sequence order is kept.
+
+```python
+def subsequences(seq):
+    for subseq_size in range(len(seq) + 1):
+        yield from itertools.combinations(seq, subseq_size)
+```
+
+instead of `yield from` line we could have utilized `itertools.chain` via
+
+```python
+def subsequences(seq):
+    generators = (itertools.combinations(seq, subseq_size) for subseq_size in range(len(seq)+1))
+    return itertools.chain.from_iterable(generators)
+```
+
 ## Lists
 
 - **Reverse (in-place)**: `a.reverse()`
