@@ -41,7 +41,12 @@ class Range(object):
 - **Transpose 2D list (shallow copy)**: Grids of numbers, matrices etc. can be represented using a list of lists. Transpose operation can be implemented using `zip()`, which usually is used to loop over multiple iterables synchronously. In Python 2 `zip(*a)` was enough. But in Py3 either use `list(zip(*a))` which returns a list of tuples, or use [list(r) for r in zip(*a)] which returns a list of lists.
   - Of course, if numpy is allowed, it is a breeze `np.transpose(a)` (given `a[i][j]` are numpy compatible objects) which returns a numpy array.
 - Reverse slice down to index zero `a[k:0:-1]` will exclude first element, because second argument of a slice is exclusive. Just do not put 0 there `a[k:0:-1]`.
-- stack using list: peek: `a[-1]`. pop: `a.pop()`. push: `a.append(x)`. is_empty: `len(a)==0`.
+- **stack using list**: peek: `a[-1]`. pop: `a.pop()`. push: `a.append(x)`. is_empty: `len(a)==0`.
+- **List manipulation timing comparisons**
+  - Appending an item to a list `a=list(range(100))`, `a.append(1)`, is faster than list concatenation, `a=a+[1]`. Duh. 
+  - Similarly, extending a list `b=[1]`, `b.extend(a)` is faster than list concatenation `b=b+a` Duh.
+  - Slice assignment, `a[:50]=c` where `c=50`, is faster than updating individual items of a list, `for i in range(50): a[i]=1`.
+  - Computing a constant list via `[1]*100` is faster than `[1 for _ in range(100)]`.
 
 ## Memoization
 
