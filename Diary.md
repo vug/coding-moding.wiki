@@ -1,3 +1,6 @@
+# 2019-05-01
+- Problem: [Push Dominoes \- LeetCode](https://leetcode.com/problems/push-dominoes/) Feels like you have to evolve a state (an array) according to step rules. Turns out the output is deterministic and the final state of certain ranges only depend on their initial boundaries. Then problem boils down to basic, neat coding. Figure out how to expressing array extremes as boundaries. Update ranges Pythonic way.
+
 # 2019-04-30
 - [Community \- Competitive Programming \- Competitive Programming Tutorials \- How To Find a Solution](https://www.topcoder.com/community/competitive-programming/tutorials/how-to-find-a-solution/) - Top Coder
 - Problem: [Find And Replace in String \- LeetCode](https://leetcode.com/problems/find-and-replace-in-string/) basic string manipulation. Substring comparison and replacement. N simultaneous operations that are not sorted by index.
