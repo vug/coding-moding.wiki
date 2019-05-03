@@ -1,4 +1,21 @@
 # 2019-05-01
+(not from today but from the past)
+- MIT - [Puzzle 1: You Will All Conform \- YouTube](https://www.youtube.com/watch?v=14UlXIZzwE4&list=WL&index=70&t=2s)
+- https://leetcode.com/problems/loud-and-rich
+- https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal
+- https://leetcode.com/problems/clumsy-factorial
+- https://leetcode.com/problems/spiral-matrix-iii
+- https://leetcode.com/problems/reveal-cards-in-increasing-order
+- https://leetcode.com/problems/walking-robot-simulation
+- https://leetcode.com/problems/factorial-trailing-zeroes
+- https://leetcode.com/problems/binary-gap
+- https://leetcode.com/problems/sum-of-even-numbers-after-queries
+- https://leetcode.com/problems/find-peak-element
+- https://leetcode.com/problems/flipping-an-image
+- https://leetcode.com/problems/peak-index-in-a-mountain-array
+
+
+# 2019-05-01
 - Problem: [Former Coding Interview Question: Find longest word in dictionary that is a subsequence of a given string \- Google Tech Dev Guide](https://techdevguide.withgoogle.com/paths/foundational/find-longest-word-in-dictionary-that-subsequence-of-given-string/#!) (not done yet)
   - [Longest Word in Dictionary through Deleting \- LeetCode](https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/submissions/)
 - [python \- Can generators be recursive? \- Stack Overflow](https://stackoverflow.com/questions/38254304/can-generators-be-recursive/38254338) Yes they can. Use `yield` for end case, use `yield from` for recursive calls, and explicitly state `else` conditions.
