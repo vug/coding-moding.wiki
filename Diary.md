@@ -1,4 +1,7 @@
 # 2019-05-01
+- TODO: implement BFS solution of below problem.
+- [Problem] [Satisfiability of Equality Equations \- LeetCode](https://leetcode.com/problems/satisfiability-of-equality-equations/submissions/) Cool topic. My solution: Express equalities on a graph structure which can be queried in O(1) for inequalities. BFS solution: express the graph only in term of edges. check equalities in terms of BFS.
+
 (not from today but from the past)
 - MIT - [Puzzle 1: You Will All Conform \- YouTube](https://www.youtube.com/watch?v=14UlXIZzwE4&list=WL&index=70&t=2s)
 - https://leetcode.com/problems/loud-and-rich
