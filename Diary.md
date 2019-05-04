@@ -1,6 +1,13 @@
-# 2019-05-01
+# 2019-05-03
+- [c\+\+ \- map<int,int> default values \- Stack Overflow](https://stackoverflow.com/questions/2667355/mapint-int-default-values) Looks like `map<T, int>` in C++ behaves like `defaultdict(int)` in Python.
+- [typeid operator \- cppreference\.com](https://en.cppreference.com/w/cpp/language/typeid)
+- [What is the C equivalent of Python sets? If there is no equivalent, how can I implement it? \- Quora](https://www.quora.com/What-is-the-C-equivalent-of-Python-sets-If-there-is-no-equivalent-how-can-I-implement-it) `std::set`, `std::unordered_set`.
+- Problem: [Bulls and Cows \- LeetCode](https://leetcode.com/problems/bulls-and-cows/)
+- [Ashish Kedia's answer to What are the most important data structure and algorithms to prepare for Google Interview? \- Quora](https://www.quora.com/What-are-the-most-important-data-structure-and-algorithms-to-prepare-for-Google-Interview/answer/Ashish-Kedia). Remind: Queues, BST, Heap, BFS, Trie. Learn: min-cut, flow graphs, Segment Trees / Binary Indexed Trees. (AVL, B+ trees).
+
+# 2019-05-02
 - TODO: implement BFS solution of below problem.
-- [Problem] [Satisfiability of Equality Equations \- LeetCode](https://leetcode.com/problems/satisfiability-of-equality-equations/submissions/) Cool topic. My solution: Express equalities on a graph structure which can be queried in O(1) for inequalities. BFS solution: express the graph only in term of edges. check equalities in terms of BFS.
+- Problem: [Satisfiability of Equality Equations \- LeetCode](https://leetcode.com/problems/satisfiability-of-equality-equations/submissions/) Cool topic. My solution: Express equalities on a graph structure which can be queried in O(1) for inequalities. BFS solution: express the graph only in term of edges. check equalities in terms of BFS.
 
 (not from today but from the past)
 - MIT - [Puzzle 1: You Will All Conform \- YouTube](https://www.youtube.com/watch?v=14UlXIZzwE4&list=WL&index=70&t=2s)
