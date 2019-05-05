@@ -1,4 +1,12 @@
 # 2019-05-05
+- Problem: [Snakes and Ladders \- LeetCode](https://leetcode.com/problems/snakes-and-ladders/) Realize brute for solution is a BFS. BFS trick to keep the number of steps is to use a queue in a while loop, however, instead of popping one-bye-one inside the while, pop as many times as the size of the queue using a for loop. (See below) An optimization is to not choose a cell more than once. Use a `set` for that. (Note that, not keep track of visited cells, but chosen cells. You can visit a cell without choosing it first). This will prevent loops. The rest is to code 6 moves: if empty move there, if occupied, move to the other end of ladder/snake. For both cases, detect if it is the final cell.
+```python
+n = 0
+while q: 
+    n += 1
+    for _ in range(len(q)): 
+        x = q.pop()
+```
 - [Loops - Python Knowledge](https://github.com/vug/coding-moding/wiki/Python-Knowledge#loops) I wrote about various, commonly occuring loops.
 - Problem: [Bitwise ORs of Subarrays \- LeetCode](https://leetcode.com/problems/bitwise-ors-of-subarrays/) Brute-force is easy to construct but O(N^3). Memoization of brute-force helps a lot in terms of input length, but still O(N^3) (?). Observe patterns while solving it for inputs of type [1, 2, 4, 8, ...]. See which new unique ORs are introduced when a new item is appended to the input. There a pattern emerges: each item introduces a set of new cases that are solely based on the cased introduced by previous item. So, keep a state with two variables. One set for current item's cases, and a result set for all cases seen so far.
 
