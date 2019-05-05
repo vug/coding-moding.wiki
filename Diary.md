@@ -5,6 +5,7 @@
 <p align="center"><img src="https://www.dropbox.com/s/ajnnel6espp68fz/Bitwise%20ORs%20of%20Subarrays.jpg?raw=1" alt="tree" width="33%"></p>
 
 # 2019-05-04
+- [Kiran Kumar's answer to What are the 20 coding questions that I 'should/must' prepare for an onsite interview with Google? I mean list of coding questions that I should never miss to answer? I have two more weeks to prepare\. \- Quora](https://www.quora.com/What-are-the-20-coding-questions-that-I-should-must-prepare-for-an-onsite-interview-with-Google-I-mean-list-of-coding-questions-that-I-should-never-miss-to-answer-I-have-two-more-weeks-to-prepare/answer/Kiran-Kumar-710)
 - Problem: [Bag of Tokens \- LeetCode](https://leetcode.com/problems/bag-of-tokens/) First solved using "trying all possible cases via BFS". Then had one realization on how to choose among potential children without computing all "which token to sacrifice to get power". Then had another realization, this time about "which token to use to increase points". Hence realized, basically I don't need to do a BFS search :-) Then the problem turned into looping index mastery, how to go over the array from both sides using two pointers in a while loop. Always think about potential advantages of sorting the input (if, it is an array).
 
 # 2019-05-03
