@@ -1,4 +1,5 @@
 # 2019-05-05
+- [Loops - Python Knowledge](https://github.com/vug/coding-moding/wiki/Python-Knowledge#loops) I wrote about various, commonly occuring loops.
 - Problem: [Bitwise ORs of Subarrays \- LeetCode](https://leetcode.com/problems/bitwise-ors-of-subarrays/) Brute-force is easy to construct but O(N^3). Memoization of brute-force helps a lot in terms of input length, but still O(N^3) (?). Observe patterns while solving it for inputs of type [1, 2, 4, 8, ...]. See which new unique ORs are introduced when a new item is appended to the input. There a pattern emerges: each item introduces a set of new cases that are solely based on the cased introduced by previous item. So, keep a state with two variables. One set for current item's cases, and a result set for all cases seen so far.
 
 <p align="center"><img src="https://www.dropbox.com/s/ajnnel6espp68fz/Bitwise%20ORs%20of%20Subarrays.jpg?raw=1" alt="tree" width="33%"></p>
