@@ -1,3 +1,11 @@
+# 2019-05-05
+- Problem: [Bitwise ORs of Subarrays \- LeetCode](https://leetcode.com/problems/bitwise-ors-of-subarrays/) Brute-force is easy to construct but O(N^3). Memoization of brute-force helps a lot in terms of input length, but still O(N^3) (?). Observe patterns while solving it for inputs of type [1, 2, 4, 8, ...]. See which new unique ORs are introduced when a new item is appended to the input. There a pattern emerges: each item introduces a set of new cases that are solely based on the cased introduced by previous item. So, keep a state with two variables. One set for current item's cases, and a result set for all cases seen so far.
+
+<p align="center"><img src="https://www.dropbox.com/s/ajnnel6espp68fz/Bitwise%20ORs%20of%20Subarrays.jpg?raw=1" alt="tree" width="33%"></p>
+
+# 2019-05-04
+- Problem: [Bag of Tokens \- LeetCode](https://leetcode.com/problems/bag-of-tokens/) First solved using "trying all possible cases via BFS". Then had one realization on how to choose among potential children without computing all "which token to sacrifice to get power". Then had another realization, this time about "which token to use to increase points". Hence realized, basically I don't need to do a BFS search :-) Then the problem turned into looping index mastery, how to go over the array from both sides using two pointers in a while loop. Always think about potential advantages of sorting the input (if, it is an array).
+
 # 2019-05-03
 - [c\+\+ \- map<int,int> default values \- Stack Overflow](https://stackoverflow.com/questions/2667355/mapint-int-default-values) Looks like `map<T, int>` in C++ behaves like `defaultdict(int)` in Python.
 - [typeid operator \- cppreference\.com](https://en.cppreference.com/w/cpp/language/typeid)
