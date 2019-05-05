@@ -68,6 +68,106 @@ def subsequences(seq):
   - Slice assignment, `a[:50]=c` where `c=50`, is faster than updating individual items of a list, `for i in range(50): a[i]=1`.
   - Computing a constant list via `[1]*100` is faster than `[1 for _ in range(100)]`.
 
+## Loops
+
+loop over the list using indices
+
+```python
+for ix in range(len(a)):
+    f(ix, a[ix])
+```
+
+loop over items without dealing with indices
+
+```python
+for x in a:
+    f(x)
+```
+
+loop using both indices and items
+
+```python
+for ix, x in enumerate(x):
+    f(ix, x)
+```
+
+loop over two lists of same length simultaneously
+
+```python
+for x, y in zip(a, b):
+    f(x, y)
+```
+
+loop over successive items without indices (use above trick)
+
+```python
+for prev, curr in zip(a[:-1], a[1:]):
+    f(prev, curr)
+```
+
+loop over all subarrays
+
+```python
+for i in range(len(a)):
+    for j in range(i, len(a)):
+        f(i, j, a[i], a[j], a[i:j+1])
+
+for i in range(len(a)):
+    for j in range(i + 1, len(a) + 1):
+        f(i, j, a[i], a[i:j])  # can't use a[j]
+```
+
+loop over all subsequences (utilize `itertools.combinations`)
+
+```python
+import itertools
+def subsequences(a):
+    for subseq_size in range(len(a) + 1):
+        yield from itertools.combinations(a, r=subseq_size)
+```
+
+### variations on subsequences
+
+```python
+def subseqs1(seq):
+    """use chain.from_iterable instead of yield from"""
+    return itertools.chain.from_iterable(itertools.combinations(seq, n) for n in range(len(seq)+1))
+
+def subseqs2(seq):
+    """Recursive. Helper accumulates results in array, returns None."""
+    result = []
+    def helper(subseq, left):
+        if not left:
+            result.append(subseq)
+            return
+        helper(subseq + left[0:1], left[1:])
+        helper(subseq.copy(), left[1:])
+    helper(list(), seq)
+    return result
+
+def subseqs3(seq):
+    """Recursive. Helper returns results."""
+    def helper(subseq, left):
+        r = []
+        if not left:
+            return [subseq]
+        r.extend(helper(subseq + left[0:1], left[1:]))
+        r.extend(helper(subseq.copy(), left[1:]))
+        return r
+    return helper(list(), seq)
+
+def subseqs4(seq):
+    """Recursive. Returns generator, instead of computing whole list."""
+    def helper(subseq, left):
+        print(subseq, left)
+        if not left:
+            yield subseq
+        else:
+            yield from helper(subseq + left[0:1], left[1:])
+            yield from helper(subseq.copy(), left[1:])
+    return helper(list(), seq)
+```
+
 ## Memoization
 
 `functools` standard library comes with a memoization implementation.
