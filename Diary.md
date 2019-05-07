@@ -1,3 +1,6 @@
+# 2019-05-06
+- Problem: [Vertical Order Traversal of a Binary Tree \- LeetCode](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/). This was similar to the top-view of a tree problem. but instead of top item at each x-coordinate, it was asking to list each value from small to high for each x-coordinate. Because maximum number of nodes is given, I decided to use a list instead of dictionary. And I used a heap, just for the sake of it, instead of keeping each x-bucket in a regular list and sorted the list while retrieving.
+
 # 2019-05-05
 - Problem: [Snakes and Ladders \- LeetCode](https://leetcode.com/problems/snakes-and-ladders/) Realize brute for solution is a BFS. BFS trick to keep the number of steps is to use a queue in a while loop, however, instead of popping one-bye-one inside the while, pop as many times as the size of the queue using a for loop. (See below) An optimization is to not choose a cell more than once. Use a `set` for that. (Note that, not keep track of visited cells, but chosen cells. You can visit a cell without choosing it first). This will prevent loops. The rest is to code 6 moves: if empty move there, if occupied, move to the other end of ladder/snake. For both cases, detect if it is the final cell.
 ```python
