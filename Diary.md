@@ -1,8 +1,19 @@
+# 2019-05-08
+- I think it is a good idea to solve easy problems when I don't have time left for the rest of the day. 
+- Problem (easy): [Range Sum of BST \- LeetCode](https://leetcode.com/problems/range-sum-of-bst/submissions/) 1 min solution. ^_^ Solved in two different recursive traversal ways. 1) updating a global (`nonlocal`) variable that holds the total whenever a node value satisfies the bounds and `traverse` returns `None`. 2) each node returns the answer for the sub-tree where they are the root.
+- Problem (easy): [Jewels and Stones \- LeetCode](https://leetcode.com/problems/jewels-and-stones/submissions/) There are so many O(N^2) solutions in discussions section, just because they are one-liners. I can't think of an O(N) one-liner but found a two-liner.
+- Problem (hard): [Jump Game II \- LeetCode](https://leetcode.com/problems/jump-game-ii/submissions/) Asks the minimum number of steps to reach the last index. Omg! My first hard problem. 
+  - TODO: do proper, whiteboard coding. 
+- Problem (medium): [Jump Game \- LeetCode](https://leetcode.com/problems/jump-game/submissions/) Asks whether the last index is reachable or not. I saw the problem definition in the Youtube video below at work and was able to come up with most efficient O(N) solution on a piece of paper in 5 min! Yay! The idea is that, the problem makes you think that. 
+  - TODO: coding exercises: 1) graph solution. DAG nodes are indices, and edges indicate if an index is reachable from another one. Do a BFS and DFS. 2) Dynamic programming. (?) watch the video again and see how this was posed as a DP problem first. :-)
+  - [Coding Interview Question: Tower Hopper Problem \- YouTube](https://www.youtube.com/watch?v=kHWy5nEfRIQ&t=3s)
+  
 # 2019-05-07
 - Problem (easy): [Reverse Words in a String III \- LeetCode](https://leetcode.com/problems/reverse-words-in-a-string-iii/) After solving the medium version, I just used library functions for a one-liner answer.
 - [enum — Support for enumerations — Python 3\.7\.3 documentation](https://docs.python.org/3/library/enum.html)
 - Problem (medium): [Reverse Words in a String \- LeetCode](https://leetcode.com/problems/reverse-words-in-a-string/submissions/) 
   - Solution story: Problem has one-liner solution. But I wanted to imitate in-line solution, even though, if input argument is a string, inline is not possible in Python. The in-place solution depends on the double-reversal trick (i.e. reversing whole, and reversing parts). How to figure that out? After struggling to find a pattern for sub-array reversal indices, start thinking about potential simple operations that can be done on the string. Sorting is useless and expensive here. Remember reversal! Remember text copy-paste topic from Programming Pearls. Second difficulty is coding. It is about looping over the array, detecting words, figuring out word start and end indices, and reverse them. It needs keep track of "going over a word" vs. "going over spaces" states, transition between states, and what to do while transitioning between states and while staying in state. Looping over the sentence is done via a `while` loop. Then the decision is whether to have 2 `while` loops for states in the main `while`, or having two explicit states and moving indices by one at each main while step. I implemented both in leetcode.
+  - TODO: repeat the coding on whiteboard some time later.
   - [C\+\+ solution, in place: runtime O\(n\), memory O\(1\) \- LeetCode Discuss](https://leetcode.com/problems/reverse-words-in-a-string/discuss/47840/C%2B%2B-solution-in-place%3A-runtime-O(n)-memory-O(1)) solution that drops/cleans spaces and does reversal at the same time.
   - [Technical interview with a LinkedIn engineer \- YouTube](https://www.youtube.com/watch?v=aotBpjJUqJo), [Recordings of mock interviews with LinkedIn engineers \| free anonymous technical interview practice \| interviewing\.io](https://interviewing.io/recordings/Java-LinkedIn-1/). Watched it on my commute first. Got confused. When arrived back home, solved it myself. TODO: Maybe I can try understanding this code.
 
@@ -48,7 +59,7 @@ while q:
 - https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal
 - https://leetcode.com/problems/clumsy-factorial
 - https://leetcode.com/problems/spiral-matrix-iii
-- https://leetcode.com/problems/reveal-cards-in-increasing-order
+- https://leetcode.com/problems/reveal-cards-in-increasing-order -> TODO: do on a whiteboard again.
 - https://leetcode.com/problems/walking-robot-simulation
 - https://leetcode.com/problems/factorial-trailing-zeroes
 - https://leetcode.com/problems/binary-gap
