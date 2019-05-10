@@ -1,4 +1,8 @@
 # 2019-05-09
+- recursion to iteration
+  - [Stacks and Recursion Elimination, and Queues](http://www.eecs.qmul.ac.uk/~mmh/DCS128/2006/resources/stacksrec.html)
+  - [computer science \- Way to go from recursion to iteration \- Stack Overflow](https://stackoverflow.com/questions/159590/way-to-go-from-recursion-to-iteration)
+- Problem (medium): [Binary Tree Inorder Traversal \- LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/solution/) Because I knew recursive tree traversal, the problem was very simple. However, it also asks to do it in an iterative manner. And I didn't know how to convert a recursive function that calls itself multiple times and does value processing at a certain point. Used above articles. The trick is to store nodes and values in the stack mixed. (An alternative could be to have a boolean `is_ready` attribute). Stay in a loop while stack is non-empty. Pop an item. And treat it according to whether it is a value or a node. If value, process it. If node, put children and its value in reverse order.
 - Problem (medium): [Binary Trees With Factors \- LeetCode](https://leetcode.com/problems/binary-trees-with-factors/submissions/) 
  - I got stuck two days, because I was expecting to find a trick for divisibility. Or thought about, given a set of numbers, building the graph where edges indicate divisibility. Other than that, I was able to draw the binary trees by hand, and solve the problem. Also, initially had some confusion about how to combine the results of subtrees with taller trees. Then I collected enough courage and sat down and solved it on paper by writing a double loop to get the divisors of each item. ^_^
 - Use `return` and not `raise` for `StopIteration` in generator function
