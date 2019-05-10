@@ -40,6 +40,9 @@ which consist of all pairs of numbers `(n, p)`, where `p` is a nontrivial prime 
 ## My Problems
 Problems with which I came up while doing my studies.
 
+- comparasions
+ - Easy variance: Given a set of comparable items make a DAG where edges represent greater -> just sort. There is an edge if index of `x` is greater than index of `y`.
+ - Given a set of items without any means of computing comparison, we are told some a partial list of pair comparisons. Build the above DAG for derivable comparisons. Example, given `[A>B, B>C]` also deduce `B>C`. It'll result in disconnected graphs in general. Each of which can be a sorted list. `[[A, B, C], [G, H], [I]]` etc.
 - [[All permutations of combinations with repetition of length N]]. (solution: cartesian product of `a` with itself `n` times)
 - Do some pre-processing to compute minimum/maximum of sub-arrays faster. -> This turned out to be the [[Range Minimum Query]] problem!
   - variation: median?
