@@ -1,3 +1,10 @@
+# 2019-05-09
+- Problem (medium): [Binary Trees With Factors \- LeetCode](https://leetcode.com/problems/binary-trees-with-factors/submissions/) 
+ - I got stuck two days, because I was expecting to find a trick for divisibility. Or thought about, given a set of numbers, building the graph where edges indicate divisibility. Other than that, I was able to draw the binary trees by hand, and solve the problem. Also, initially had some confusion about how to combine the results of subtrees with taller trees. Then I collected enough courage and sat down and solved it on paper by writing a double loop to get the divisors of each item. ^_^
+- Use `return` and not `raise` for `StopIteration` in generator function
+  - [python \- How yield catches StopIteration exception? \- Stack Overflow](https://stackoverflow.com/questions/16465313/how-yield-catches-stopiteration-exception/16465367)
+  - [python \- What is the difference between raise StopIteration and a return statement in generators? \- Stack Overflow](https://stackoverflow.com/questions/14183803/what-is-the-difference-between-raise-stopiteration-and-a-return-statement-in-gen)
+
 # 2019-05-08
 - I think it is a good idea to solve easy problems when I don't have time left for the rest of the day. 
 - Problem (easy): [Range Sum of BST \- LeetCode](https://leetcode.com/problems/range-sum-of-bst/submissions/) 1 min solution. ^_^ Solved in two different recursive traversal ways. 1) updating a global (`nonlocal`) variable that holds the total whenever a node value satisfies the bounds and `traverse` returns `None`. 2) each node returns the answer for the sub-tree where they are the root.
