@@ -1,4 +1,8 @@
 # 2019-05-10
+- Problem (medium): [Permutations \- LeetCode](https://leetcode.com/problems/permutations/submissions/)
+  - Had to look up how to compute permutations without using standard library. :-) The idea is "how to put each item to the first index and continue with permutations of sub-array?"
+- Problem (easy): [Reverse String \- LeetCode](https://leetcode.com/problems/reverse-string/submissions/)
+  - easiest problem on the site :-)
 - Problem (medium): [Pancake Sorting \- LeetCode](https://leetcode.com/problems/pancake-sorting/solution/)
   - Read the problem and solved it on my commute, while transferring from F to 6. :-) Thought about the mechanics of flipping and how it affects the array. After realizing that indices after the flip point are not affected, arrived to the solution.  
 
