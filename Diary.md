@@ -1,4 +1,6 @@
 # 2019-05-11
+- Problem (medium): [Generate Parentheses \- LeetCode](https://leetcode.com/problems/generate-parentheses/submissions/)
+  - TODO: iterative solution
 - Problem (medium): [Product of Array Except Self \- LeetCode](https://leetcode.com/problems/product-of-array-except-self/)
   - Used below image to visualize the solution with multiple linear scans
 ```
