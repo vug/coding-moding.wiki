@@ -1,3 +1,20 @@
+# 2019-05-11
+- Problem (medium): [Product of Array Except Self \- LeetCode](https://leetcode.com/problems/product-of-array-except-self/)
+  - Used below image to visualize the solution with multiple linear scans
+```
+3 3 3 3
+2 2 2|2
+1 1|1 1
+0|0 0 0
+
+3 3 3 3| |3
+2 2 2| |2 2
+1 1| |1 1 1
+0| |0 0 0 0
+  ^ ^ ^ ^
+```
+  - The "O(1) space" solution was weird, because what we return is a list anyway. So, the trick was to use that list in both scans.
+
 # 2019-05-10
 - Problem (medium): [Permutations \- LeetCode](https://leetcode.com/problems/permutations/submissions/)
   - Had to look up how to compute permutations without using standard library. :-) The idea is "how to put each item to the first index and continue with permutations of sub-array?"
