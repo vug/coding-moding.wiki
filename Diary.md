@@ -1,3 +1,7 @@
+# 2019-05-10
+- Problem (medium): [Pancake Sorting \- LeetCode](https://leetcode.com/problems/pancake-sorting/solution/)
+  - Read the problem and solved it on my commute, while transferring from F to 6. :-) Thought about the mechanics of flipping and how it affects the array. After realizing that indices after the flip point are not affected, arrived to the solution.  
+
 # 2019-05-09
 - recursion to iteration
   - [Stacks and Recursion Elimination, and Queues](http://www.eecs.qmul.ac.uk/~mmh/DCS128/2006/resources/stacksrec.html)
