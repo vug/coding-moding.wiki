@@ -5,6 +5,7 @@
 # 2019-05-11
 - Problem (medium): [Top K Frequent Elements \- LeetCode](https://leetcode.com/problems/top-k-frequent-elements/)
   - I saw this problem first in an interview.io video. There, I didn't get what is going on in the end of the interview. But when I was solving it myself, I remembered that, I don't need to solve the whole histogram by its values, if I am only interested in the top `k` element. Heap is the right data structure for the job.
+  - TODO: learn and use `heapq.nlargest()`.
 - Problem (medium): [Generate Parentheses \- LeetCode](https://leetcode.com/problems/generate-parentheses/submissions/)
   - There is only one type of parenthesis in this question, hence no chance of messing up by "closing the wrong parenthesis (or unmatched parentheses)". The idea was to build the list of characters from left to right and at each step decide whether to use an open or close one according to how many of them are left in the pocket.
   - Also solved it iteratively using a q.
