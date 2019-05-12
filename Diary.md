@@ -1,5 +1,6 @@
 # 2019-05-12
-- Problem (on-site): "decompress" string, where `n[substring]` interprets as `substring * n`. 
+- [Kiran Kumar's answer to What are the 20 coding questions that I 'should/must' prepare for an onsite interview with Google? I mean list of coding questions that I should never miss to answer? I have two more weeks to prepare\. \- Quora](https://www.quora.com/What-are-the-20-coding-questions-that-I-should-must-prepare-for-an-onsite-interview-with-Google-I-mean-list-of-coding-questions-that-I-should-never-miss-to-answer-I-have-two-more-weeks-to-prepare/answer/Kiran-Kumar-710)
+- Problem (on-site): [coding\-moding/decompress\_string\.py](https://github.com/vug/coding-moding/blob/master/problems/decompress_string.py) "decompress" string, where `n[substring]` interprets as `substring * n`. 
   - first challenge was to realize the recursive nature. The goal is to expand compressed sub-strings and a compressed sub-string can further have compressed sub-strings.
   - Split the main loop into "states". The assumption that input is in correct format leaves us with a cycle: 1) append alphabet characters to result buffer. 2) parse integer 3) get sub-string 4) decompress recursively 5) jump to after then end of substring.
   - then it became a "coding" challenge. How to split the loop logic into sections. Use state machine? `While` under `while`, or `if` under `while`. What exactly happens 
