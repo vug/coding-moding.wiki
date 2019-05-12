@@ -1,3 +1,7 @@
+# 2019-05-12
+- Problem (medium): [Subsets \- LeetCode](https://leetcode.com/problems/subsets/submissions/)
+  - Standard problem. Solved it using `itertools.combinations`, then recursive choices, and iterative version.
+
 # 2019-05-11
 - Problem (medium): [Top K Frequent Elements \- LeetCode](https://leetcode.com/problems/top-k-frequent-elements/)
   - I saw this problem first in an interview.io video. There, I didn't get what is going on in the end of the interview. But when I was solving it myself, I remembered that, I don't need to solve the whole histogram by its values, if I am only interested in the top `k` element. Heap is the right data structure for the job.
