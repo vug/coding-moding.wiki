@@ -1,4 +1,9 @@
 # 2019-05-12
+- Problem (on-site): "decompress" string, where `n[substring]` interprets as `substring * n`. 
+  - first challenge was to realize the recursive nature. The goal is to expand compressed sub-strings and a compressed sub-string can further have compressed sub-strings.
+  - Split the main loop into "states". The assumption that input is in correct format leaves us with a cycle: 1) append alphabet characters to result buffer. 2) parse integer 3) get sub-string 4) decompress recursively 5) jump to after then end of substring.
+  - then it became a "coding" challenge. How to split the loop logic into sections. Use state machine? `While` under `while`, or `if` under `while`. What exactly happens 
+ - TODO: Solve the problem using `if` under `while` technique, solve it iteratively instead of recursively. Example: https://leetcode.com/discuss/interview-experience/124626/Google-onsite-interview-questions/233285
 - Problem (medium): [Subsets \- LeetCode](https://leetcode.com/problems/subsets/submissions/)
   - Standard problem. Solved it using `itertools.combinations`, then recursive choices, and iterative version.
 
