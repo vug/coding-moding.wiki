@@ -1,4 +1,6 @@
 # 2019-05-12
+- [Reverse Linked List \- LeetCode](https://leetcode.com/problems/reverse-linked-list/submissions/)
+  - I guess this is pretty standard interview question. I was able to solve the iterative version myself, and needed help for the recursive solution. Accept that the sub-problem will return the head of reversed list. Now, we need that the next of tail node of reverse list to point current head. Remember that current head is still pointing to reversed sub-problem's tail!
 - [Kiran Kumar's answer to What are the 20 coding questions that I 'should/must' prepare for an onsite interview with Google? I mean list of coding questions that I should never miss to answer? I have two more weeks to prepare\. \- Quora](https://www.quora.com/What-are-the-20-coding-questions-that-I-should-must-prepare-for-an-onsite-interview-with-Google-I-mean-list-of-coding-questions-that-I-should-never-miss-to-answer-I-have-two-more-weeks-to-prepare/answer/Kiran-Kumar-710)
 - Problem (on-site): [coding\-moding/decompress\_string\.py](https://github.com/vug/coding-moding/blob/master/problems/decompress_string.py) "decompress" string, where `n[substring]` interprets as `substring * n`. 
   - first challenge was to realize the recursive nature. The goal is to expand compressed sub-strings and a compressed sub-string can further have compressed sub-strings.
