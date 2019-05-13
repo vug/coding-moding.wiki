@@ -1,5 +1,7 @@
 # 2019-05-12
-- Problem (easy): [Maximum Depth of Binary Tree \- LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+- Problem (easy): [Single Number \- LeetCode](https://leetcode.com/problems/single-number)
+  - Infamous XOR trick problem. Trick version is definitely not easy, if you ask me.
+- Problem (easy): [Maximum Depth of Binary Tree \- LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree)
   - TODO: learn exactly what `nonlocal` is, when it is needed. I observed that if I use a list in the main function, I can manipulate its items in the sub-function by reaching them using indices. However, if I've a variable in the main function, I need to declare it as `nonlocal` in the sub-function.
   - Can be solved in two different ways recursively. 1) One is to carry the depth in arguments of traversal function and set the maximum depth by comparing it with current depth. This way max depth will be set when we arrive to the deepest leaf. Process happens when computing argument and carried via argument. Stored in non-local variable. 2) Second option utilizes the ability to return something in traversal function, and use the logic that a parent node's height is taller child node's height + 1.
 - Problem (easy): [Reverse Linked List \- LeetCode](https://leetcode.com/problems/reverse-linked-list/)
