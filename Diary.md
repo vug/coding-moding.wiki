@@ -1,4 +1,9 @@
 # 2019-05-13
+- Problem (medium): [3Sum \- LeetCode](https://leetcode.com/problems/3sum/)
+  - I thought about this problem as N 2Sum problems. Hence O(N^2) solution. I cheated by dealing with a special input (tons of 0s input). Instead I should have dealt with duplication of numbers.
+  - I learned "how to deal with duplicates" from [Best Python Solution \(Explained\) \- LeetCode Discuss](https://leetcode.com/problems/3sum/discuss/232712/Best-Python-Solution-(Explained)) and [Python solution with detailed explanation \- LeetCode Discuss](https://leetcode.com/problems/3sum/discuss/7498/Python-solution-with-detailed-explanation).
+- Problem (easy): [Two Sum IV \- Input is a BST \- LeetCode](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/)
+  - basically did the same as below, i.e. developing the set while traversing. And let the `traverse` helper function to return a bool. `None` node returns `False` and parent returns either `True` for finding a match or `or` of its children.
 - Problem (easy): [Two Sum II \- Input array is sorted \- LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
   - Variation on below problem. First thought about somehow utilizing binary search. But searching for a `need` for each item in the input list makes the time complexity O(N log N).
   - Solution developed in below problem would work, but that needs O(N) space. However, thanks to input being sorted a "two pointer" solution would give an O(1) space solution.
