@@ -1,3 +1,10 @@
+# 2019-05-13
+- Problem (easy): [Two Sum II \- Input array is sorted \- LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+  - Variation on below problem. First thought about somehow utilizing binary search. But searching for a `need` for each item in the input list makes the time complexity O(N log N).
+  - Solution developed in below problem would work, but that needs O(N) space. However, thanks to input being sorted a "two pointer" solution would give an O(1) space solution.
+- Problem (easy): [Two Sum \- LeetCode](https://leetcode.com/problems/two-sum/)
+  - weird problem where 2 scans over the input list results in a more cumbersome coding, compared to single scan where we build the hash map and look for the answer at the same time.
+
 # 2019-05-12
 - Problem (easy): [Single Number \- LeetCode](https://leetcode.com/problems/single-number)
   - Infamous XOR trick problem. Trick version is definitely not easy, if you ask me.
