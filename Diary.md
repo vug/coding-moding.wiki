@@ -1,6 +1,7 @@
 # 2019-05-14
 - Problem (easy): [Fizz Buzz \- LeetCode](https://leetcode.com/problems/fizz-buzz/submissions/)
   - The infamous Fizz-Buzz. In order to not to get embarrassed due to an incorrect attempt, just went with a 4 case if-elif-elif-else statement. ^_^  
+  - Cute Python one-liner here: [Python Golf \- LeetCode Discuss](https://leetcode.com/problems/fizz-buzz/discuss/89928/Python-Golf)
 - Problem (medium): [4Sum II \- LeetCode](https://leetcode.com/problems/4sum-ii/submissions/)
   - Saw this great solution first: [Easy 2 lines O\(N^2\) Python \- LeetCode Discuss](https://leetcode.com/problems/4sum-ii/discuss/93917/Easy-2-lines-O(N2)-Python)
   - Started from 2Sum II, solved it using a Counter. Applied the idea to 3Sum II. This generalization enables figuring out 4Sum II, still O(N^2). Maybe can be generalized to an efficient 5Sum II too?
