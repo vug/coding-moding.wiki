@@ -1,3 +1,8 @@
+# 2019-05-14
+- Problem (medium): [3Sum Closest \- LeetCode](https://leetcode.com/problems/3sum-closest/)
+  - To study this problem, I first solved the "2Sum Closest" problem, here: [coding\-moding/two\_sum\_closest\.py at master · vug/coding\-moding](https://github.com/vug/coding-moding/blob/master/problems/two_sum_closest.py).  First sort array O(N log N). Then do a two pointer search O(N).
+  - Then I approached the 3Sum problem, a loop over the input list and solve a 2Sum Closest for each item. Sort is O(N log N). Then for each one of N items, do an O(N) two pointer search, which'll be O(N^2).
+
 # 2019-05-13
 - Problem (medium): [3Sum \- LeetCode](https://leetcode.com/problems/3sum/)
   - I thought about this problem as N 2Sum problems. Hence O(N^2) solution. I cheated by dealing with a special input (tons of 0s input). Instead I should have dealt with duplication of numbers.
