@@ -1,8 +1,11 @@
 # 2019-05-14
+- Problem (medium): [4Sum II \- LeetCode](https://leetcode.com/problems/4sum-ii/submissions/)
+  - Saw this great solution first: [Easy 2 lines O\(N^2\) Python \- LeetCode Discuss](https://leetcode.com/problems/4sum-ii/discuss/93917/Easy-2-lines-O(N2)-Python)
+  - Started from 2Sum II, solved it using a Counter. Applied the idea to 3Sum II. This generalization enables figuring out 4Sum II, still O(N^2). Maybe can be generalized to an efficient 5Sum II too?
 - Problem (medium): [4Sum \- LeetCode](https://leetcode.com/problems/4sum/)
   - I didn't like my solution. Similar to 3 Sum problem, where, while looping over items of the sorted input we also solve a 2 Sum problem, here while double looping over items (one forward one backward) do 2 Sum in-between.
   - However, I wasn't able to figure out how to solve it without keeping the results in a set.
-  - Interesting solutions to study:
+  - TODO: Interesting solutions to study:
     - [TwoSum\+twoSum == fourSum, a simple python solution \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/8583/TwoSum%2BtwoSum-fourSum-a-simple-python-solution)
     - [Python 140ms beats 100%, and works for N\-sum \(N>=2\) \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/8545/Python-140ms-beats-100-and-works-for-N-sum-(Ngreater2))
     - [Easy to understand python Solution \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/128591/Easy-to-understand-python-Solution)
