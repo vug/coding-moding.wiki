@@ -1,4 +1,11 @@
 # 2019-05-14
+- Problem (medium): [4Sum \- LeetCode](https://leetcode.com/problems/4sum/)
+  - I didn't like my solution. Similar to 3 Sum problem, where, while looping over items of the sorted input we also solve a 2 Sum problem, here while double looping over items (one forward one backward) do 2 Sum in-between.
+  - However, I wasn't able to figure out how to solve it without keeping the results in a set.
+  - Interesting solutions to study:
+    - [TwoSum\+twoSum == fourSum, a simple python solution \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/8583/TwoSum%2BtwoSum-fourSum-a-simple-python-solution)
+    - [Python 140ms beats 100%, and works for N\-sum \(N>=2\) \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/8545/Python-140ms-beats-100-and-works-for-N-sum-(Ngreater2))
+    - [Easy to understand python Solution \- LeetCode Discuss](https://leetcode.com/problems/4sum/discuss/128591/Easy-to-understand-python-Solution)
 - Problem (medium): [3Sum Closest \- LeetCode](https://leetcode.com/problems/3sum-closest/)
   - To study this problem, I first solved the "2Sum Closest" problem, here: [coding\-moding/two\_sum\_closest\.py at master · vug/coding\-moding](https://github.com/vug/coding-moding/blob/master/problems/two_sum_closest.py).  First sort array O(N log N). Then do a two pointer search O(N).
   - Then I approached the 3Sum problem, a loop over the input list and solve a 2Sum Closest for each item. Sort is O(N log N). Then for each one of N items, do an O(N) two pointer search, which'll be O(N^2).
