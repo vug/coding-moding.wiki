@@ -1,3 +1,7 @@
+# Problem (medium): [Shuffle an Array \- LeetCode](https://leetcode.com/problems/shuffle-an-array/)
+  - The fact that this question involves randomness and probability makes it an unusual one.
+  - Luckily I've studied how to generate all permutations of a list of items. Used that knowledge to shuffle without generating all cases.
+
 # 2019-05-14
 - Problem (easy): [Fizz Buzz \- LeetCode](https://leetcode.com/problems/fizz-buzz/submissions/)
   - The infamous Fizz-Buzz. In order to not to get embarrassed due to an incorrect attempt, just went with a 4 case if-elif-elif-else statement. ^_^  
