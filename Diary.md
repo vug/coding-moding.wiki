@@ -1,4 +1,9 @@
 # 2019-05-15
+- Problem (easy): [Move Zeroes \- LeetCode](https://leetcode.com/problems/move-zeroes/)
+  - weirdly, I found this harder than I it should be.
+  - their first solution involves the trick of overwriting non-zero items, and filling the rest of the array with 0's.
+  - However, the best solution given in the site has number of swaps == number of non-zero items. I think my solution needs less swaps. But a bit more complex (or less complex, according to perspective, hehe).
+  - have two pointers. One pointing the first zero, second point at the first non-zero after first zero. swap items at those pointer. 
 - Problem (medium): [Find the Duplicate Number \- LeetCode](https://leetcode.com/problems/find-the-duplicate-number/solution/)
   - It took me a while but finally my studies on binary search variations gave its fruit.
   - First I thought about using n * (n + 1) / 2 formula and sums of ranges. However, realized counts of ranges are enough and safer.
