@@ -1,4 +1,9 @@
-# Problem (medium): [Shuffle an Array \- LeetCode](https://leetcode.com/problems/shuffle-an-array/)
+# 2019-05-15
+- Problem (medium): [Find the Duplicate Number \- LeetCode](https://leetcode.com/problems/find-the-duplicate-number/solution/)
+  - It took me a while but finally my studies on binary search variations gave its fruit.
+  - First I thought about using n * (n + 1) / 2 formula and sums of ranges. However, realized counts of ranges are enough and safer.
+  - did binary search, not for selecting an item/index in the list, but for choosing a range. Start with full range `[1, n]` and at each step half the range until the range becomes `[k, k]` i.e. `lo` is not less than `hi` anymore. For each range, count numbers in that range. If count of items in the range is larger than the range itself then there is duplication. Otherwise, duplication is at the other half range. Neat!
+- Problem (medium): [Shuffle an Array \- LeetCode](https://leetcode.com/problems/shuffle-an-array/)
   - The fact that this question involves randomness and probability makes it an unusual one.
   - Luckily I've studied how to generate all permutations of a list of items. Used that knowledge to shuffle without generating all cases.
 
