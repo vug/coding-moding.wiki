@@ -1,4 +1,8 @@
 # 2019-05-15
+- Problem (easy): [Delete Node in a Linked List \- LeetCode](https://leetcode.com/problems/delete-node-in-a-linked-list/submissions/)
+  - The thing that makes this problem easy and solvable is its assumptions of node to be deleted is not the tail node.
+  - First, I thought that I need to know the parent node to solve this, however, neither parent is given, nor this is a double linked list, nor the head of the list is given.
+  - Then I realized I can use `val` to solve it!
 - Problem (easy): [Move Zeroes \- LeetCode](https://leetcode.com/problems/move-zeroes/)
   - weirdly, I found this harder than I it should be.
   - their first solution involves the trick of overwriting non-zero items, and filling the rest of the array with 0's.
