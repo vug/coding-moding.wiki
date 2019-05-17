@@ -1,3 +1,18 @@
+# 2019-05-16
+- Problem (easy): [Majority Element \- LeetCode](https://leetcode.com/problems/majority-element/)
+  - Easy problem of the day before going to bed.
+  - First was on-the-fly solution. Construct histogram while looping over items. When majority count is reached return. Then used `Counter`. I wonder whether Counter method will be faster, because it uses internal, complied `C` functions.
+
+- Problem (medium): [Delete Operation for Two Strings \- LeetCode](https://leetcode.com/problems/delete-operation-for-two-strings/)
+  - I was looking for "longest common subsequence" problem in LeetCode, and found this one.
+  - I was surprised that removing uncommon elements results in incorrect answer. TODO: See why.
+  - [JavaScript interview with a Google engineer \- YouTube](https://www.youtube.com/watch?v=10WnvBk9sZc) Heard the problem on my commute this morning, in this mock interview video. The interviewer is best I seen (according to first 5 minutes)
+  - Also I realized that this problem can be reduced to [Uncrossed Lines \- LeetCode](https://leetcode.com/problems/uncrossed-lines/) which I've solved before. It is about connecting same in two arrays, what is the maximum number of lines that can be drawn without intersecting. Same problem!
+  - TODO: understand solution.
+- [list\.index\(\) function for Python that doesn't throw exception when nothing found \- Stack Overflow](https://stackoverflow.com/questions/8197323/list-index-function-for-python-that-doesnt-throw-exception-when-nothing-found)
+  - Looks like `seq.find(item)` which returns `-1` when `item` is not in `seq`, only exists if `seq` is a `str`. `list` only has `index` method, which throws and `Exception` when item does not exist. :-(
+  - Python one-liner: `next((ix for ix, x in a if x == item), None)`. 
+
 # 2019-05-15
 - Problem (easy): [Delete Node in a Linked List \- LeetCode](https://leetcode.com/problems/delete-node-in-a-linked-list/submissions/)
   - The thing that makes this problem easy and solvable is its assumptions of node to be deleted is not the tail node.
