@@ -1,3 +1,9 @@
+# 2019-05-17
+- Problem (easy): [Valid Anagram \- LeetCode](https://leetcode.com/problems/valid-anagram/submissions/)
+  - Solved this for the sake of having solved one problem today. 
+  - I watched a "regular expression pattern matching" interview problem video. However, neither the candidate nor me was able to find the solution. I'll try again tomorrow.
+ - I need to improve my persistence, resilience, not giving up and pushing forward skills about problems. I need to see what results my ideas going to lead faster. Punch harder and more frequently. After seeing that an approach is not fruitful, switch to next one. Brainstorm actual alternatives.
+
 # 2019-05-16
 - Problem (easy): [Majority Element \- LeetCode](https://leetcode.com/problems/majority-element/)
   - Easy problem of the day before going to bed.
