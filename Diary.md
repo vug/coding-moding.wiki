@@ -1,4 +1,9 @@
 # 2019-05-19
+- Problem (medium): [Odd Even Linked List \- LeetCode](https://leetcode.com/problems/odd-even-linked-list/submissions/)
+  - In this problem, it is easy to express the solution in English, but hard to code.
+  - I failed once with having one tail and one curr per (odd, even). Then rephrased it slightly, kept both tails, but have odd/even independent curr and prev. Which was correct but bulky. Sleek code needs only two tails.
+  - TODO: code again in the future.
+
 - Problem (medium): [Find K Pairs with Smallest Sums \- LeetCode](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/)
   - Very similar to [Kth Smallest Element in a Sorted Matrix \- LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/). Instead of sorted matrices, we have sorted arrays from which we look at some of pairs.
   - First I made a wrong turn by underestimating the problem. Attempted a solution with 2 pointer (one for each array) increase the pointer where next value is smaller. Which, of course, does not give the correct answer. Luckily, this time realized it on paper. ^_^
