@@ -7,7 +7,8 @@
 - Problem (medium): [Find K Pairs with Smallest Sums \- LeetCode](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/)
   - Very similar to [Kth Smallest Element in a Sorted Matrix \- LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/). Instead of sorted matrices, we have sorted arrays from which we look at some of pairs.
   - First I made a wrong turn by underestimating the problem. Attempted a solution with 2 pointer (one for each array) increase the pointer where next value is smaller. Which, of course, does not give the correct answer. Luckily, this time realized it on paper. ^_^
-  - Then implemented a similar solution as the other problem with heap merge. However, I was not able to express it with generators. :-(
+  - Then implemented a similar solution as the other problem with heap merge. However, I was not able to express it with generators. :-( for some reason, the output of following expression on has last `i` value, i.e. it is not looping over `i`: `grid_gens = [((u[i] + v[j], (u[i], v[j])) for j in range(len(v))) for i in range(len(u))]`. This must be related to some weird Python scoping rule related to generators.
+  - OK. I used function scoping to wrap the generator to be able to use `heap.merge()` :-).
 
 - Problem (easy): [Roman to Integer \- LeetCode](https://leetcode.com/problems/roman-to-integer/submissions/)
   - I remember spending so much time on solving this problem years ago. Now, I figured that I should go in reverse direction, and change the meaning of `I, X, C` according to whether we saw `(V, X), (L, C), (D, M)` before. And I think I coded it neatly. ^_^
