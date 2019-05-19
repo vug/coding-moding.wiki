@@ -1,4 +1,7 @@
 # 2019-05-19
+- Problem (easy): [Best Time to Buy and Sell Stock \- LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/)
+  - I remember solving this one before: [max profitable buy sell · vug/coding\-moding Wiki](https://github.com/vug/coding-moding/wiki/max-profitable-buy-sell). After solving version II on Leet Code, I looked for this one and solved it on Leet Code too. :-)
+
 - Problem (medium): [Odd Even Linked List \- LeetCode](https://leetcode.com/problems/odd-even-linked-list/submissions/)
   - In this problem, it is easy to express the solution in English, but hard to code.
   - I failed once with having one tail and one curr per (odd, even). Then rephrased it slightly, kept both tails, but have odd/even independent curr and prev. Which was correct but bulky. Sleek code needs only two tails.
