@@ -1,3 +1,7 @@
+# 2019-05-18
+- Problem (medium): [Validate Binary Search Tree \- LeetCode](https://leetcode.com/problems/validate-binary-search-tree/)
+  - Solved this by remembering that in-order traversal should give a sorted array. Solved it that way. Than studied coding by solving it in a different way. Again, recursive, but this time, each left node should be smaller than its smallest ancestor and each right not should be greater than its largest ancestor. Each recursive call to a node is given a lower and upper bound accordingly.
+
 # 2019-05-17
 - Problem (easy): [Valid Anagram \- LeetCode](https://leetcode.com/problems/valid-anagram/submissions/)
   - Solved this for the sake of having solved one problem today. It's just `Counter(s) == Counter(t)` :-)
