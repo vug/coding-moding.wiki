@@ -1,3 +1,10 @@
+# 2019-05-19
+- Today I went to Park Slope, sat down on a bench and solved 3 problems using only paper and pen and talking to myself :-). Yet another category of a New Yorker talking to themselves.
+- [Best Time to Buy and Sell Stock II \- LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
+  - I compared this problem to one-shot buy-and-sell problem. There we have to find max(min_so_far, curr) while looping. Because we don't have a time machine, we have to buy before we sell hence global_max - global_min won't work if gmin is later than gmax. :-)
+  - After remembering the deal with that version, I thought, how this version, where as many buy operations can be done as needed to maximize profit. Then figured, I should use every region where stock is increasing.
+  - I don't know why this is easy. :-)
+  - Oh, looking at solution made me realize why it is easy. Even though the problem is asking to do buy and sell operations at certain times, and can't do both in a single day. If we always add to profit if successive days the stock price is increasing, we'll get the same value that our intended algorithm is asking, which is a one-liner in Python: `sum([c - p for p, c in zip(prices[:-1], prices[1:]) if c > p])` ^_^
 # 2019-05-18
 - Problem (medium): [Search a 2D Matrix II \- LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/)
   - I encountered this first in Code Dojo video, in a problem where we are trying to find a pair of items from different sorted arrays, of which sum is equals to a target. Then I realized this problem reduces to "search in 2D sorted grid" of which good explanation is in "Elements of Programming Interviews". This is the first time I coded it myself. Happy to encounter it. ^_^
