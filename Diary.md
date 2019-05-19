@@ -1,4 +1,14 @@
 # 2019-05-18
+- Problem (medium): [Search a 2D Matrix II \- LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/)
+  - I encountered this first in Code Dojo video, in a problem where we are trying to find a pair of items from different sorted arrays, of which sum is equals to a target. Then I realized this problem reduces to "search in 2D sorted grid" of which good explanation is in "Elements of Programming Interviews". This is the first time I coded it myself. Happy to encounter it. ^_^
+- Problem (medium): [Kth Smallest Element in a Sorted Matrix \- LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/)
+  - This made me confused because the problem says "matrix" instead of "list of lists". And it made me think that there must be a clever way of searching the grid (by moving to a neighbor at each step) to find the `kth` item in `O(n)`
+  - Today, I started to think about this problem in terms of "list of sorted lists". So, it reduced to merging n sorted lists. I did it in 3 ways 1) concatenating lists and sorting the resulting long list, which does not utilize the sorted-ness of of individual lists. O(N^2 log N^2) = O(N^2 log N) 2) use a heap of size k to get the kth smallest item by feeding the heap with each element. Again not using partial sorted-ness. O(N^2 log k). 3) Use a heap of size `n` to merge sorted lists. Pop minimum from heap when its size exceeds n. feed heap with the next item in the list of which element is popped. O(N^2 log N). 4) Then I realized that, using the last procedure, I can stop the moment I found the `k`th element instead of fully sorting the whole matrix into a list! So, it becomes O(k log N) ^_^
+  - [python one\-line solution \.\.\. \- LeetCode Discuss](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/discuss/85188/python-one-line-solution-...)
+  - TODO: Study paper from 1985 - [Selection in X+Y and Matrices with Sorted Rows and Columns](http://www.cse.yorku.ca/~andy/pubs/X+Y.pdf)
+  - [Median of medians \- Wikipedia](https://en.wikipedia.org/wiki/Median_of_medians)
+  - [Get the nth item of a generator in Python \- Stack Overflow](https://stackoverflow.com/questions/2300756/get-the-nth-item-of-a-generator-in-python)
+
 - Problem (medium): [Validate Binary Search Tree \- LeetCode](https://leetcode.com/problems/validate-binary-search-tree/)
   - Solved this by remembering that in-order traversal should give a sorted array. Solved it that way. Than studied coding by solving it in a different way. Again, recursive, but this time, each left node should be smaller than its smallest ancestor and each right not should be greater than its largest ancestor. Each recursive call to a node is given a lower and upper bound accordingly.
 
