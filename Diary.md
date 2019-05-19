@@ -1,5 +1,8 @@
 # 2019-05-19
-- Today I went to Park Slope, sat down on a bench and solved 3 problems using only paper and pen and talking to myself :-). Yet another category of a New Yorker talking to themselves.
+- Problem (medium): [Find K Pairs with Smallest Sums \- LeetCode](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/)
+  - Very similar to [Kth Smallest Element in a Sorted Matrix \- LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/). Instead of sorted matrices, we have sorted arrays from which we look at some of pairs.
+  - First I made a wrong turn by underestimating the problem. Attempted a solution with 2 pointer (one for each array) increase the pointer where next value is smaller. Which, of course, does not give the correct answer. Luckily, this time realized it on paper. ^_^
+  - Then implemented a similar solution as the other problem with heap merge. However, I was not able to express it with generators. :-(
 
 - Problem (easy): [Roman to Integer \- LeetCode](https://leetcode.com/problems/roman-to-integer/submissions/)
   - I remember spending so much time on solving this problem years ago. Now, I figured that I should go in reverse direction, and change the meaning of `I, X, C` according to whether we saw `(V, X), (L, C), (D, M)` before. And I think I coded it neatly. ^_^
@@ -10,6 +13,8 @@
   - I don't know why this is easy. :-)
   - Oh, looking at solution made me realize why it is easy. Even though the problem is asking to do buy and sell operations at certain times, and can't do both in a single day. If we always add to profit if successive days the stock price is increasing, we'll get the same value that our intended algorithm is asking, which is a one-liner in Python: `sum([c - p for p, c in zip(prices[:-1], prices[1:]) if c > p])` ^_^
   - [How do I get sign of integer in Python? \- Quora](https://www.quora.com/How-do-I-get-sign-of-integer-in-Python) `sign = lambda x: x and (1, -1)[x < 0]`
+
+- Today I went to Park Slope, sat down on a bench and solved 3 problems using only paper and pen and talking to myself :-). Yet another category of a New Yorker talking to themselves.
 
 
 # 2019-05-18
