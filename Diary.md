@@ -1,4 +1,6 @@
 # 2019-05-20
+- [Search A 2D Sorted Matrix \- Fundamentals of Search Space Reduction \- YouTube](https://www.youtube.com/watch?v=FOa55B9Ikfg&t=663s)
+  - Mental model vs. actual data model in memory. Starts with a special case where last item at each row is less then first item in the next row. So, basically this can be thought of as a 1D sorted array instead of a 2D array. Figure out transformations. From `n to (r, c)` (or i,j) `r = n // ncols` and `c = n % nrows` and from `(r, c)` to `n`: `n = r * ncols + c`. TODO: check these relations.
 - TODO: Solve the previous problem in C, since Python is not suitable.
   - [Add Two Numbers Without The "\+" Sign \(Bit Shifting Basics\) \- YouTube](https://www.youtube.com/watch?v=qq64FrA2UXQ) This video clarifies the algorithm.
 # 2019-05-19
