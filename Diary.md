@@ -1,3 +1,6 @@
+# 2019-05-20
+- TODO: Solve the previous problem in C, since Python is not suitable.
+  - [Add Two Numbers Without The "\+" Sign \(Bit Shifting Basics\) \- YouTube](https://www.youtube.com/watch?v=qq64FrA2UXQ) This video clarifies the algorithm.
 # 2019-05-19
 - Problem (easy): [Sum of Two Integers \- LeetCode](https://leetcode.com/problems/sum-of-two-integers/submissions/)
   - Yet another not easy problem. As long as you don't know how to add two numbers using bitwise operations and recursion.
