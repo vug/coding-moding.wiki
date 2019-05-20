@@ -1,4 +1,8 @@
 # 2019-05-19
+- Problem (easy): [Sum of Two Integers \- LeetCode](https://leetcode.com/problems/sum-of-two-integers/submissions/)
+  - Yet another not easy problem. As long as you don't know how to add two numbers using bitwise operations and recursion.
+  - According to the explanation here: [A summary: how to use bit manipulation to solve problems easily and efficiently \- LeetCode Discuss](https://leetcode.com/problems/sum-of-two-integers/discuss/84278/A-summary%3A-how-to-use-bit-manipulation-to-solve-problems-easily-and-efficiently) addition is repeating `(a ^ b, (a & b) << 1) until `b` becomes zero. However, because Python integers are not fixed bit and represented awkwardly :-) this standard operation won't apply them and additional MASKs and further operations are needed. I give up on that for now.
+
 - Problem (easy): [Best Time to Buy and Sell Stock \- LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/)
   - I remember solving this one before: [max profitable buy sell · vug/coding\-moding Wiki](https://github.com/vug/coding-moding/wiki/max-profitable-buy-sell). After solving version II on Leet Code, I looked for this one and solved it on Leet Code too. :-)
 
