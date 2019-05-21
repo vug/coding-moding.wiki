@@ -1,4 +1,16 @@
 # 2019-05-20
+- Problem (medium): [Add Two Numbers \- LeetCode](https://leetcode.com/problems/add-two-numbers/submissions/)
+  - Omg! Yet another single run. ^_^ I first approached it by considering "both lists ending at the same time with or w/o carry", "one list ends with or w/o carry" as different ending cases, which resulted in complex code. Then improved coding by implementing a Coalesce and treating all those cases on the same footing under the same loop: `while l1 or l2 or carry` ^_^
+- Problem (easy): [Excel Sheet Column Number \- LeetCode](https://leetcode.com/problems/excel-sheet-column-number/)
+  - Ha! one-liner in single run!
+- .
+- [3\.2 Job Sequencing with Deadlines \- Greedy Method](https://www.youtube.com/watch?v=zPtI8q9gvX8&t=3s)
+  - TODO: implement greedy algorithm
+- [3\.3 Optimal Merge Pattern \- Greedy Method](https://www.youtube.com/watch?v=HHIc5JZyenI)
+  - TODO: implement optimal merge, study its computational complexity difference compared to heap based method.
+- [3\.4 Huffman Coding \- Greedy Method](https://www.youtube.com/watch?v=co4_ahEDCho&t=521s)
+- [Regular Expression Dynamic Programming](https://www.youtube.com/watch?v=l3hda49XcDE)
+  - This was the same problem as below interviewing.io session. The explanation was super neat! This channel was suggested by the CS student's channel (back to back swe?)
 - 3 TODOs
 ...
 - [Search A 2D Sorted Matrix \- Fundamentals of Search Space Reduction \- YouTube](https://www.youtube.com/watch?v=FOa55B9Ikfg&t=663s)
