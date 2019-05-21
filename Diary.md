@@ -1,6 +1,6 @@
 # 2019-05-20
 - Problem (medium): [Add Two Numbers \- LeetCode](https://leetcode.com/problems/add-two-numbers/submissions/)
-  - Omg! Yet another single run. ^_^ I first approached it by considering "both lists ending at the same time with or w/o carry", "one list ends with or w/o carry" as different ending cases, which resulted in complex code. Then improved coding by implementing a Coalesce and treating all those cases on the same footing under the same loop: `while l1 or l2 or carry` ^_^
+  - Omg! Yet another single run. ^^ I first approached it by considering "both lists ending at the same time with or w/o carry", "one list ends with or w/o carry" as different ending cases, which resulted in complex code. Then improved coding by implementing a Coalesce and treating all those cases on the same footing under the same loop: `while l1 or l2 or carry` ^^
 - Problem (easy): [Excel Sheet Column Number \- LeetCode](https://leetcode.com/problems/excel-sheet-column-number/)
   - Ha! one-liner in single run!
 - .
