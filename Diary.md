@@ -1,4 +1,7 @@
 # 2019-05-21
+- Problem (medium): [Sort Characters By Frequency \- LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/submissions/)
+  - N log N solution in two lines. ^_^
+  - [1 line Python code\. \- LeetCode Discuss](https://leetcode.com/problems/sort-characters-by-frequency/discuss/93410/1-line-Python-code.) has faster one-liner. Sort the histogram dict instead of the string itself.
 - Problem (easy): [First Unique Character in a String \- LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/)
   - Easy, but kinda liked my solution. 
   - Also thought deeply about single-pass solution. A combination of double linked list and a map can both can insert in O(1), read in O(1), remove in O(1) and keep the insertion order, using which we can keep the track of first unique element. 
