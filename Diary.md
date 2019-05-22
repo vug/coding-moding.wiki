@@ -1,3 +1,13 @@
+# 2019-05-21
+- Problem (easy): [Convert Sorted Array to Binary Search Tree \- LeetCode](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)
+  - I tried to cheat with a super simple algorithm: from `[-10,-3,0,5,9]` make `-10 -> -3 -> 0 <- 5 <- 9`, I think fits to the description of "balanced tree" given in the problem definition. But it didn't like it. So, I studied the solutions.
+  - Also, I struggled with pretty printing a tree. :-( Today, I'm not in the form.
+- Problem solution: [Total Occurrences Of K In A Sorted Array \(Facebook Software Engineering Interview Question\) \- YouTube](https://www.youtube.com/watch?v=RlXtTF34nnE)
+- [3\.4 Huffman Coding \- Greedy Method \- YouTube](https://www.youtube.com/watch?v=co4_ahEDCho)
+  - TODO: implement Huffman coding
+- [3\.5 Prims and Kruskals Algorithms \- Greedy Method \- YouTube](https://www.youtube.com/watch?v=4ZlRH0eK-qQ)
+  - TODO: implement Kruskals
+
 # 2019-05-20
 - Problem (medium): [Add Two Numbers \- LeetCode](https://leetcode.com/problems/add-two-numbers/submissions/)
   - Omg! Yet another single run. ^^ I first approached it by considering "both lists ending at the same time with or w/o carry", "one list ends with or w/o carry" as different ending cases, which resulted in complex code. Then improved coding by implementing a Coalesce and treating all those cases on the same footing under the same loop: `while l1 or l2 or carry` ^^
@@ -8,7 +18,6 @@
   - TODO: implement greedy algorithm
 - [3\.3 Optimal Merge Pattern \- Greedy Method](https://www.youtube.com/watch?v=HHIc5JZyenI)
   - TODO: implement optimal merge, study its computational complexity difference compared to heap based method.
-- [3\.4 Huffman Coding \- Greedy Method](https://www.youtube.com/watch?v=co4_ahEDCho&t=521s)
 - [Regular Expression Dynamic Programming](https://www.youtube.com/watch?v=l3hda49XcDE)
   - This was the same problem as below interviewing.io session. The explanation was super neat! This channel was suggested by the CS student's channel (back to back swe?)
 - 3 TODOs
