@@ -2,6 +2,7 @@
 - Problem (easy): [First Unique Character in a String \- LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/)
   - Easy, but kinda liked my solution. 
   - Also thought deeply about single-pass solution. A combination of double linked list and a map can both can insert in O(1), read in O(1), remove in O(1) and keep the insertion order, using which we can keep the track of first unique element. 
+  - TODO: implement double linked list (remember sentinel stuff)
 - Problem (easy): [Convert Sorted Array to Binary Search Tree \- LeetCode](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)
   - I tried to cheat with a super simple algorithm: from `[-10,-3,0,5,9]` make `-10 -> -3 -> 0 <- 5 <- 9`, I think fits to the description of "balanced tree" given in the problem definition. But it didn't like it. So, I studied the solutions.
   - Also, I struggled with pretty printing a tree. :-( Today, I'm not in the form.
