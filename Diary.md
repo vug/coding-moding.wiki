@@ -1,5 +1,6 @@
 # 2019-05-22
 - Problem (easy): [Intersection of Two Arrays II \- LeetCode](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+  - next time remember `Counter.elements()` ^_^
 - Problem (easy): [Missing Number \- LeetCode](https://leetcode.com/problems/missing-number/solution/)
   - Excited about the chance of using Gauss' formula, made 2 wrong submissions first. :-)
 - Problem (medium): [Split Linked List in Parts \- LeetCode](https://leetcode.com/problems/split-linked-list-in-parts/)
