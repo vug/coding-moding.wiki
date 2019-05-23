@@ -1,3 +1,11 @@
+# 2019-05-22
+- `nonlocal`
+  - I saw examples that if I want to update a variable (assign something) from outer function, I need to use `nonlocal` keyword. However, if I need to update an item of a list (mutate list) from outer function, then I don't need `nonlocal`. Which is confusing to me. Below article explains it. I need to understand it better.
+  - [Lists and Nonlocal in Python · On Error Resume Prior](https://kavigupta.org/2018/10/03/Lists-And-Nonlocal/)
+- `for - else`
+  - Python [for/else](http://book.pythontips.com/en/latest/for_-_else.html#for-else)
+  - [if statement \- Why does python use 'else' after for and while loops? \- Stack Overflow](https://stackoverflow.com/questions/9979970/why-does-python-use-else-after-for-and-while-loops)
+
 # 2019-05-21
 - Problem (medium): [Sort Characters By Frequency \- LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/submissions/)
   - N log N solution in two lines. ^_^
