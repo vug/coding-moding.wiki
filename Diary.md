@@ -1,4 +1,7 @@
 # 2019-05-22
+- Problem (easy): [Intersection of Two Arrays II \- LeetCode](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+- Problem (easy): [Missing Number \- LeetCode](https://leetcode.com/problems/missing-number/solution/)
+  - Excited about the chance of using Gauss' formula, made 2 wrong submissions first. :-)
 - Problem (medium): [Split Linked List in Parts \- LeetCode](https://leetcode.com/problems/split-linked-list-in-parts/)
   - High focus, and insisting on seeing the implications of decided approaches helped me to get a accept. ^_^ In my approach I developed additional structures such as a list that holds part sizes and wrote code to use them. However, it is possible to write cleaner, shorter code without constructing those intermediate structure.
 - Problem (medium): [Reverse Linked List II \- LeetCode](https://leetcode.com/problems/reverse-linked-list-ii/solution/)
