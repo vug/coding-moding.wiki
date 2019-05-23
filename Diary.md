@@ -1,4 +1,6 @@
 # 2019-05-22
+- Problem (medium): [Split Linked List in Parts \- LeetCode](https://leetcode.com/problems/split-linked-list-in-parts/)
+  - High focus, and insisting on seeing the implications of decided approaches helped me to get a accept. ^_^ In my approach I developed additional structures such as a list that holds part sizes and wrote code to use them. However, it is possible to write cleaner, shorter code without constructing those intermediate structure.
 - Problem (medium): [Reverse Linked List II \- LeetCode](https://leetcode.com/problems/reverse-linked-list-ii/solution/)
   - I was scared to approach to this problem for the past ~3 days. I was scared of making a mistake in a Linked List problem. :-)
   - First I reminded myself iteratively reversing a linked list.
