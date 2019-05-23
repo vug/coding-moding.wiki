@@ -1,4 +1,11 @@
 # 2019-05-22
+- Problem (medium): [Reverse Linked List II \- LeetCode](https://leetcode.com/problems/reverse-linked-list-ii/solution/)
+  - I was scared to approach to this problem for the past ~3 days. I was scared of making a mistake in a Linked List problem. :-)
+  - First I reminded myself iteratively reversing a linked list.
+  - Then I spent time on understanding the solution by solving different cases by hand. I wanted to figure out the correct order of reversals, for non-edge cases
+  - Looked like the correct order is: reverse from (m+1) to (n). connect (m) to (n+1). if m!=1 connect (m-1) to (n), otherwise return head.
+  - I needed to keep pointers to (m-1), (m), (n) and (n+1) in order to do the last two connections.
+  - After figuring this schema out, the coding was not that hard actually. So, I should remember to not attempt coding before figuring things out completely. And it worked after my first try without syntax errors. ^_^
 - `nonlocal`
   - I saw examples that if I want to update a variable (assign something) from outer function, I need to use `nonlocal` keyword. However, if I need to update an item of a list (mutate list) from outer function, then I don't need `nonlocal`. Which is confusing to me. Below article explains it. I need to understand it better.
   - [Lists and Nonlocal in Python · On Error Resume Prior](https://kavigupta.org/2018/10/03/Lists-And-Nonlocal/)
