@@ -1,3 +1,13 @@
+# 2019-05-23
+- Problem (easy): [Maximum Subarray \- LeetCode](https://leetcode.com/problems/maximum-subarray/submissions/) Kadane algorithm
+  - I thought this is a hard problem, because the algorithm is given a name. :-) I took it very seriously I tried to solve myself. 
+  - super short python (two scans): [Easy Python Way \- LeetCode Discuss](https://leetcode.com/problems/maximum-subarray/discuss/20396/Easy-Python-Way)
+  - starting new section does not involve comparison: [A Python solution \- LeetCode Discuss](https://leetcode.com/problems/maximum-subarray/discuss/20194/A-Python-solution)
+  - brute-force is O(N^2). There is divide-and-conquer solution O(N log N): [Maximum Subarray Sum using Divide and Conquer algorithm \- GeeksforGeeks](https://www.geeksforgeeks.org/maximum-subarray-sum-using-divide-and-conquer-algorithm/) Kadane algorithm is O(N)
+  - dynamic programming solution: [DP solution & some thoughts \- LeetCode Discuss](https://leetcode.com/problems/maximum-subarray/discuss/20193/DP-solution-and-some-thoughts)
+  - TODO: Study divide and conquer solution
+  - TODO: Study DP solution
+
 # 2019-05-22
 - Problem (easy): [Intersection of Two Arrays II \- LeetCode](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
   - next time remember `Counter.elements()` ^_^
