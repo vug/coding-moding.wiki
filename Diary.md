@@ -1,3 +1,19 @@
+# 2019-05-29
+- [Rotate Image \- LeetCode](https://leetcode.com/problems/rotate-image/solution/)
+  - Because I'm a physicist I went for the derivation of rotation for 90 degrees. Wrote each step of derivation in code, which took long. Then now, compressed individual mathematical steps to get a shorter code with the same functionality and less operations.
+
+# 2019-05-28
+- [Inorder Successor in BST \- LeetCode](https://leetcode.com/problems/inorder-successor-in-bst/submissions/)
+  - [Coding Interview \| Software Engineer @ Facebook \- YouTube](https://www.youtube.com/watch?v=_WFFruAbDDE)
+  - I remembered in-order traversal. Implemented finding a target. Implemented simple non-local state storage to detect successor (in `process():` do `if target and not successor: successor = nd`).
+  - My solution is O(N). It is not using the fact that it is a Binary Search Tree.
+  - TODO: study [5 lines python recursion solution \- LeetCode Discuss](https://leetcode.com/problems/inorder-successor-in-bst/discuss/72673/5-lines-python-recursion-solution) for a recursive BST solution, and [Java/Python solution, O\(h\) time and O\(1\) space, iterative \- LeetCode Discuss](https://leetcode.com/problems/inorder-successor-in-bst/discuss/72656/JavaPython-solution-O(h)-time-and-O(1)-space-iterative) for iterative BST solution in O(H).
+- Registered to Leetcode Premium ^_^ https://leetcode.com/subscription/history/
+- System Design. Watch 19 videos (all except designing Instagram): [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Guarav Sen.
+  - TODO: watch Instagram design
+  - TODO: learn FB names of current open-source or paid cloud system design solutions
+- few days of vacation and stuff has passed
+
 # 2019-05-23
 - Problem (easy): [Maximum Subarray \- LeetCode](https://leetcode.com/problems/maximum-subarray/submissions/) Kadane algorithm
   - I thought this is a hard problem, because the algorithm is given a name. :-) I took it very seriously I tried to solve myself. 
