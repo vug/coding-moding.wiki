@@ -1,4 +1,6 @@
 # 2019-05-29
+- Problem (easy): [Valid Parentheses \- LeetCode](https://leetcode.com/problems/valid-parentheses/submissions/)
+  - Tried my ability to solve an easy problem when I'm sleepy. Also, an example of immediately finding an efficient solution. ^_^ LeetCode claims that this is a frequent FB question.
 - Problem (hard): [Unique Paths III \- LeetCode](https://leetcode.com/problems/unique-paths-iii/solution/)
   - I recognized that this is a backtracking problem. I attacked it with the backtracking knowledge I had from 2 years ago.
   - I started implementing on paper, then switched to "trial-and-error" coding style on LeetCode. Because this is a hard problem and I did not solve a backtracking problem for so long.
