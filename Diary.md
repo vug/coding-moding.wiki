@@ -1,4 +1,14 @@
 # 2019-05-29
+- Problem (hard): [Unique Paths III \- LeetCode](https://leetcode.com/problems/unique-paths-iii/solution/)
+  - I recognized that this is a backtracking problem. I attacked it with the backtracking knowledge I had from 2 years ago.
+  - I started implementing on paper, then switched to "trial-and-error" coding style on LeetCode. Because this is a hard problem and I did not solve a backtracking problem for so long.
+  - 1) find starting point. 2) depth first search to ending point. 3) if when arrived num_empty == 0 then num_paths += 1. 
+  - TODO: go back to the problem and solve it using recursion instead of an iterative method with a stack. That way, keeping track of a state will be easier in a stack frame.
+- Problem (medium): [Unique Paths II \- LeetCode](https://leetcode.com/problems/unique-paths-ii/submissions/)
+  - Same problem, but this time there are obstacles in the grid. So, I had to switch to DP. 
+- Problem (medium): [Unique Paths \- LeetCode](https://leetcode.com/problems/unique-paths/submissions/)
+  - solved it on the subway too! And using a single line of math. O_O
+  - First, thought about the problem and figured that it can be solved via Dynamic Programming in O(NM) time and space complexity. Then solved it by hand for small n, m values and saw a Pascal Triangle. And remembering the formula for items in Pascal triangle derived a formula that uses factorial.
 - Problem (medium): [Group Anagrams \- LeetCode](https://leetcode.com/problems/group-anagrams/submissions/)
   - I solved this on the subway! I proud of my separation of problem into functions.
   - First solved it using broad brushes: 1) convert words to canonical forms. 2) append words to lists in a dict from canonical form string to lists.
