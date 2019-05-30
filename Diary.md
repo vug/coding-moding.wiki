@@ -1,5 +1,11 @@
 # 2019-05-29
-- [Rotate Image \- LeetCode](https://leetcode.com/problems/rotate-image/solution/)
+- Problem (medium): [Group Anagrams \- LeetCode](https://leetcode.com/problems/group-anagrams/submissions/)
+  - I solved this on the subway! I proud of my separation of problem into functions.
+  - First solved it using broad brushes: 1) convert words to canonical forms. 2) append words to lists in a dict from canonical form string to lists.
+  - Then entertained different canonical form ideas: 1) sorted string O(M log M) 2) letter distribution via `Counter`. But dict is not hashable, and it needs to be converted to tuple of tuples ((k, v), ...) where k is letter and v is its frequency and it has to be sorted by key. Computing Counter is O(M) sorting its values is O(M log M).
+  - Can I get better? Yes! use the fact that the input is only letters, and there are only 26 of them. So, use a fixed length list instead of a dict to store the letter distribution, then I've a hashable canonical form that can be built in O(M).
+  - Then I wrote `group_anagrams` function which uses `get_canonical_key` function. Laylay...
+- Problem (medium): [Rotate Image \- LeetCode](https://leetcode.com/problems/rotate-image/solution/)
   - Because I'm a physicist I went for the derivation of rotation for 90 degrees. Wrote each step of derivation in code, which took long. Then now, compressed individual mathematical steps to get a shorter code with the same functionality and less operations.
 
 # 2019-05-28
