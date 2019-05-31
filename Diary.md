@@ -1,4 +1,16 @@
 # 2019-05-31
+- [4 Hacks for Finding the Optimal Answer in Coding Interview QUICKLY\! \- YouTube](https://www.youtube.com/watch?v=pnzZzbQ3ZAY&list=WL&index=28&t=0s)
+  - When feel stuck, and will go in silent thinking mode say "Let me think for a minute." so that the interview won't think that we are frozen.
+  - Speak observations, approaches, assumptions out loud. So that the interviewer can tell whether we are on the right direction or not. The example problem given in the video was "maximum sum of sub-sequence". Entertain the ideas that "if all positive, then answer is simple: whole array". "negative numbers makes this complicated..."
+  - Solve small input examples by hand, discover patterns. Try to come up with edge cases for chosen solution etc. Again think out loud while working on example inputs.
+  - Give a brute force solution but don't code, and say "this is not optimal". 
+- [Lowest Common Ancestor Between 2 Binary Tree Nodes \(A Recursive Approach\) \- YouTube](https://www.youtube.com/watch?v=py3R23aAPCA&list=WL&index=27&t=0s)
+  - TODO: implement this myself
+- [Range Sum Querying \- Preventing Repeated Work With Caching \("Range Sum Query" on Leetcode\) \- YouTube](https://www.youtube.com/watch?v=ZMOFmHBVEcg&list=WL&index=26&t=0s)
+  - I'll remember that sums of ranges can be computed in O(1) if we prepare the cumulative sum array cache in O(N).
+- [Implement An LRU Cache \- The LRU Cache Eviction Policy \("LRU Cache" on LeetCode\) \- YouTube](https://www.youtube.com/watch?v=S6IfqDXWa10&list=WL&index=25&t=4s)
+  - I had a walk towards to the Cemetery to the south of Park Slope. It was a nice stroll. I watched some programming videos on the way.
+  - TODO: implement this myself
 - Problem (medium) [House Robber II \- LeetCode](https://leetcode.com/problems/house-robber-ii/submissions/)
   - The difficulty level is better set here. I cheated. :-( I looked at the hint and there was a hint that reduces this problem to two runs of "House Robber I".
 - Problem (easy): [House Robber \- LeetCode](https://leetcode.com/problems/house-robber/submissions/)
