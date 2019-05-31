@@ -1,4 +1,6 @@
 # 2019-05-30
+- Problem (easy): [Fizz Buzz \- LeetCode](https://leetcode.com/problems/fizz-buzz/submissions/)
+  - :-) Improved my FizzBuzz game thanks to Tom Scott: [FizzBuzz: One Simple Interview Question \- YouTube](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
 - Problem (easy): [Meeting Rooms \- LeetCode](https://leetcode.com/problems/meeting-rooms/submissions/)
   - this is easier to solve after sorting. No cumulative sum is needed. ^_^ 
 - Problem (medium): [Meeting Rooms II \- LeetCode](https://leetcode.com/problems/meeting-rooms-ii/submissions/)
