@@ -1,3 +1,10 @@
+# 2019-05-31
+- Problem (medium) [House Robber II \- LeetCode](https://leetcode.com/problems/house-robber-ii/submissions/)
+  - The difficulty level is better set here. I cheated. :-( I looked at the hint and there was a hint that reduces this problem to two runs of "House Robber I".
+- Problem (easy): [House Robber \- LeetCode](https://leetcode.com/problems/house-robber/submissions/)
+  - I don't think that this is easy. :-) I solved it on white board. Did not start coding until I found 
+  - Same as [Maximum sum such that no two elements are adjacent \- GeeksforGeeks](https://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/) Sometimes LeetCode has weird names for standard problems.
+
 # 2019-05-30
 - [Hamming Distance \- LeetCode](https://leetcode.com/problems/hamming-distance/submissions/)
   - super fast solution. ^_^
