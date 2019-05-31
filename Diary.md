@@ -1,3 +1,20 @@
+# 2019-05-30
+- Problem (medium): [Max Stack \- LeetCode](https://leetcode.com/problems/max-stack/solution/)
+  - I failed this problem because I tried to use a second stack that just holds the maximum values. But a formerly not "current maximum" value can become a current max value, if we do enough `max_pop()`s. push 2, 1, 3. then maxes becomes [2, 3]. max_pop twice. now, 1 is a max, but it is not in `maxes`.
+  - Then I got excited about solving it using `heap`. A heap can bring the next max after a maxpop in O(log N). ^_^ So, we can do `max_pop` and also remove the node that is given by heap from DLL. However, if we do regular pop, how are we going to remove it from the heap?
+- Problem (easy): [Find Pivot Index \- LeetCode](https://leetcode.com/problems/find-pivot-index/submissions/)
+  - First had a 3-scan simple problem that utilizes a "cumulative sum" computation. But it gave a "wrong answer" when the whole array sums up to 0. It implies that the cumulative sum is 0 at the first index. Which, I don't think that makes sense. :-) But I went with "2 scans" solution that initializes csum to 0.
+  - [algorithm \- How to delete in a heap data structure? \- Stack Overflow](https://stackoverflow.com/questions/8705099/how-to-delete-in-a-heap-data-structure)
+  - [HashMap vs\. TreeMap vs\. HashTable vs\. LinkedHashMap \- DZone Java](https://dzone.com/articles/hashmap-vs-treemap-vs)
+  - TODO: do this using Python lists without caring about time complexity.
+  - [Coding Interview \| Software Engineer @ Ebay \- YouTube](https://www.youtube.com/watch?v=FCWQZKmVrVU&t=1s) Above two problems are from this mock interview.
+- Problem (medium): [Restore IP Addresses \- LeetCode](https://leetcode.com/problems/restore-ip-addresses/submissions/)
+  - Looked scary at first. Went with a brute force solution explanation: do all dot combinations (power set) and check whether the result is a valid IP address. O(N 2^N) complexity ^_^
+  - Then, realized I can do a DFS. At most 3 recursive calls per call. Split string into prefix and suffix, also know the sections so far. When suffix is '' and sections so far has 4 items, found a case!
+- Problem (medium): [Longest Substring Without Repeating Characters \- LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/solution/)
+  - My first approach was wrong, which demoralized me. :-( I thought, when a repeating character appears, empty current substring and start from scratch from the location of the repeated character. However, that was wrong. I should have a left pointer and move it forward as until next character is not in my set.
+  - [Coding Interview \| Software Engineer @ Workday \- YouTube](https://www.youtube.com/watch?v=Bbp_W3Jpk9I&t=4s) Above two problems are from this interview.
+
 # 2019-05-29
 - Problem (easy): [Valid Parentheses \- LeetCode](https://leetcode.com/problems/valid-parentheses/submissions/)
   - Tried my ability to solve an easy problem when I'm sleepy. Also, an example of immediately finding an efficient solution. ^_^ LeetCode claims that this is a frequent FB question.
