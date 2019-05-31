@@ -1,4 +1,5 @@
 # 2019-05-30
+- [Adam Liss's answer to How can I prepare myself to become from beginner to top class Software Engineer in the next five years to get a Software Engineer position at Google or Facebook by studying on my own? \- Quora](https://www.quora.com/How-can-I-prepare-myself-to-become-from-beginner-to-top-class-Software-Engineer-in-the-next-five-years-to-get-a-Software-Engineer-position-at-Google-or-Facebook-by-studying-on-my-own/answer/Adam-Liss)
 - Problem (easy): [Fizz Buzz \- LeetCode](https://leetcode.com/problems/fizz-buzz/submissions/)
   - :-) Improved my FizzBuzz game thanks to Tom Scott: [FizzBuzz: One Simple Interview Question \- YouTube](https://www.youtube.com/watch?v=QPZ0pIK_wsc)
 - Problem (easy): [Meeting Rooms \- LeetCode](https://leetcode.com/problems/meeting-rooms/submissions/)
