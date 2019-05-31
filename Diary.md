@@ -1,4 +1,10 @@
 # 2019-05-30
+- Problem (easy): [Meeting Rooms \- LeetCode](https://leetcode.com/problems/meeting-rooms/submissions/)
+  - this is easier to solve after sorting. No cumulative sum is needed. ^_^ 
+- Problem (medium): [Meeting Rooms II \- LeetCode](https://leetcode.com/problems/meeting-rooms-ii/submissions/)
+  - This problem has the same structure/solution as the problem below. First I got stuck, then I figured 
+  - [Cracking the Facebook Coding Interview Problem Walk Through \- YouTube](https://www.youtube.com/watch?v=4UWDyJq8jZg&t=4s) Author of "Cracking the Coding Interview" demonstrates coding interview by solving "year of maximum population" problem.
+- [Why Leetcode is a thing, and why you \(probably\) shouldn’t mind it as much as you do : cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/a2aguz/why_leetcode_is_a_thing_and_why_you_probably/)
 - Problem (medium): [Max Stack \- LeetCode](https://leetcode.com/problems/max-stack/solution/)
   - I failed this problem because I tried to use a second stack that just holds the maximum values. But a formerly not "current maximum" value can become a current max value, if we do enough `max_pop()`s. push 2, 1, 3. then maxes becomes [2, 3]. max_pop twice. now, 1 is a max, but it is not in `maxes`.
   - Then I got excited about solving it using `heap`. A heap can bring the next max after a maxpop in O(log N). ^_^ So, we can do `max_pop` and also remove the node that is given by heap from DLL. However, if we do regular pop, how are we going to remove it from the heap?
