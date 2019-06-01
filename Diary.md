@@ -1,4 +1,10 @@
 # 2019-05-31
+- [How To Reverse A Singly Linked List \| The Ultimate Explanation \(Iteratively & Recursively\) \- YouTube](https://www.youtube.com/watch?v=O0By4Zq0OFc&list=WL&index=25&t=0s)
+  - Watched this few days ago
+- [Mock Google interview \(for Software Engineer job\) \- coding & algorithms tips \- YouTube](https://www.youtube.com/watch?v=IWvbPIYQPFM&list=WL&index=26&t=0s)
+  - Interview tips and example problem (flood fill with multiple colors. get color with max area) by Tech Lead. 
+- [Coding Interview \| Software Engineer @ Zenefits \- YouTube](https://www.youtube.com/watch?v=zSRXN06fLxs&list=WL&index=27&t=0s)
+  - This was "grouping anagrams" problem
 - [4 Hacks for Finding the Optimal Answer in Coding Interview QUICKLY\! \- YouTube](https://www.youtube.com/watch?v=pnzZzbQ3ZAY&list=WL&index=28&t=0s)
   - When feel stuck, and will go in silent thinking mode say "Let me think for a minute." so that the interview won't think that we are frozen.
   - Speak observations, approaches, assumptions out loud. So that the interviewer can tell whether we are on the right direction or not. The example problem given in the video was "maximum sum of sub-sequence". Entertain the ideas that "if all positive, then answer is simple: whole array". "negative numbers makes this complicated..."
