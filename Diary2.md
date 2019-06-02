@@ -1,5 +1,27 @@
 # 2019-06-01
+- .
+  - [algorithm \- Given an array, find out the last smaller element for each element \- Stack Overflow](https://stackoverflow.com/questions/43446788/given-an-array-find-out-the-last-smaller-element-for-each-element)
+  - [Google \- Find leftmost smaller number in an array\. \- LeetCode Discuss](https://leetcode.com/discuss/interview-question/algorithms/125078/find-leftmost-smaller-number-in-an-array)
+  - [Next Greater Element \- GeeksforGeeks](https://www.geeksforgeeks.org/next-greater-element/)
+  - [Previous greater element \- GeeksforGeeks](https://www.geeksforgeeks.org/previous-greater-element/)
+  - [Find closest greater value for every element in array \- GeeksforGeeks](https://www.geeksforgeeks.org/find-closest-greater-value-for-every-element-in-array/)
+  - [Find closest smaller value for every element in array \- GeeksforGeeks](https://www.geeksforgeeks.org/find-closest-smaller-value-for-every-element-in-array/)
+  - [Closest greater or same value on left side for every element in array \- GeeksforGeeks](https://www.geeksforgeeks.org/closest-greater-or-same-value-on-left-side-for-every-element-in-array/)
+- [Container With Most Water \- LeetCode](https://leetcode.com/problems/container-with-most-water/submissions/)
+  - Luckily, Geeks For Geeks has some actual explanation of why greedy method works: [Container with Most Water \- GeeksforGeeks](https://www.geeksforgeeks.org/container-with-most-water/) But I think there is a type somewhere, and it makes the explanation harder to grasp.
+  - Then found ultimate explanation in LeetCode articles. My confusion was rooted in me not being able to justify the greedy algorithm. What is the invariant in the greedy loop that proves that when we finish it, we won't miss the max area. What is the proof that we make a better choice, we move in the better direction.
+  - But the proof needs a thinking in the opposite direction. We are not "moving in better direction" but we are eliminating a "definitely can't have a better solution" case among two options. Also it helps to think that we are starting a new questions from scratch (with a new threshold) whenever we move one of the pointers.
+  - LeetCode: [I have an alternative proof](https://leetcode.com/problems/container-with-most-water/discuss/6089/Anyone-who-has-a-O(N)-algorithm/7268) "We starts with the widest container, l = 0 and r = n - 1. Let's say the left one is shorter: h[l] < h[r]. Then, this is already the largest container the left one can possibly form. There's no need to consider it again. Therefore, we just throw it away and start again with l = 1 and r = n -1."
+    - [Simple and clear proof/explanation \- LeetCode Discuss](https://leetcode.com/problems/container-with-most-water/discuss/6100/Simple-and-clear-proofexplanation)
+    - [Yet another way to see what happens in the O\(n\) algorithm \- LeetCode Discuss](https://leetcode.com/problems/container-with-most-water/discuss/6099/yet-another-way-to-see-what-happens-in-the-on-algorithm) another beautiful explanation that uses 2D search on a grid. Start from top right and skip the direction in which we are sure that no other item has a bigger sum.
+  - [11\. Container With Most Water \- LeetCode Video Solution \- YouTube](https://www.youtube.com/watch?v=K8SF4YadH0Q&t=1s) not an explanation just solution.
+  - [Facebook Coding Interview \(2019\) \- Container With Most Water \(LeetCode\) \- YouTube](https://www.youtube.com/watch?v=TI3e-17YAlc&t=69s) yet another non-explanation.
 - [Regular Expression Dynamic Programming \- YouTube](https://www.youtube.com/watch?v=l3hda49XcDE&list=WL&index=33&t=0s)
   - (old) Great explanation of DP solution
 - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLkQkbY7JNJuBoTemzQfjym0sqbOHt5fnV)
   - Looks like a nice set of system design videos
+- from yesterday. Educative.io courses
+  - [Grokking the Object Oriented Design Interview](https://www.educative.io/collection/5668639101419520/5692201761767424) this might be helpful for me to understand OOP
+  - [Data Structures in Python: An Interview Refresher](https://www.educative.io/collection/5642554087309312/5634727314718720) this might improve my data structure manipulation skills, to turn them into reflexes.
+  - [Grokking the Coding Interview: Patterns for Coding Questions](https://www.educative.io/collection/5668639101419520/5671464854355968) there are 16 patterns, if I had more time, I would definitely looked into this.
+  - [Grokking the System Design Interview](https://www.educative.io/collection/5668639101419520/5649050225344512) I signed up to this! no videos :-( but looks like it'll give me a good habit of starting with choosing functionalities and declaring design constraints in terms of DAU, bandwidth, storage requirements etc.
