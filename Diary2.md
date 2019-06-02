@@ -1,4 +1,10 @@
 # 2019-06-02
+- visualization
+  - [tayllan/awesome\-algorithms: A curated list of awesome places to learn and/or practice algorithms\.](https://github.com/tayllan/awesome-algorithms)
+  - [Algomation - Animated Algorithms](http://www.algomation.com/) !
+  - [Algorithm Visualizer](https://algorithm-visualizer.org/)
+  - [Data Structure Visualization](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+  - [VisuAlgo \- visualising data structures and algorithms through animation](https://visualgo.net/en)
 - old links
   - [What are the biggest mistakes people make in a whiteboard coding interview? \- Quora](https://www.quora.com/What-are-the-biggest-mistakes-people-make-in-a-whiteboard-coding-interview)
   - [Taejun TJ Lee's answer to Are most of the programming problems in technical interviews, at software companies like Google, equivalent to the hard, medium, or easy problems on HackerRank or LeetCode? Are you well prepared when you know how to solve the medium challenges? \- Quora](https://www.quora.com/Are-most-of-the-programming-problems-in-technical-interviews-at-software-companies-like-Google-equivalent-to-the-hard-medium-or-easy-problems-on-HackerRank-or-LeetCode-Are-you-well-prepared-when-you-know-how-to-solve-the-medium-challenges/answer/Taejun-TJ-Lee)
