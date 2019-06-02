@@ -1,3 +1,12 @@
+# 2019-06-02
+- old links
+  - [What are the biggest mistakes people make in a whiteboard coding interview? \- Quora](https://www.quora.com/What-are-the-biggest-mistakes-people-make-in-a-whiteboard-coding-interview)
+  - [Taejun TJ Lee's answer to Are most of the programming problems in technical interviews, at software companies like Google, equivalent to the hard, medium, or easy problems on HackerRank or LeetCode? Are you well prepared when you know how to solve the medium challenges? \- Quora](https://www.quora.com/Are-most-of-the-programming-problems-in-technical-interviews-at-software-companies-like-Google-equivalent-to-the-hard-medium-or-easy-problems-on-HackerRank-or-LeetCode-Are-you-well-prepared-when-you-know-how-to-solve-the-medium-challenges/answer/Taejun-TJ-Lee)
+  - [\(9\) Taejun TJ Lee's answer to How do I prepare for interviewing with Google, Facebook, or Amazon while having a full time job as a software engineer? \- Quora](https://www.quora.com/How-do-I-prepare-for-interviewing-with-Google-Facebook-or-Amazon-while-having-a-full-time-job-as-a-software-engineer/answer/Taejun-TJ-Lee?share=2bbab109&srid=iJ0a)
+  - [\(9\) Jordan Ambra's answer to With more than 8 million accounts, how do giant sites like Reddit verify so quickly that a username isn't taken? \- Quora](https://www.quora.com/With-more-than-8-million-accounts-how-do-giant-sites-like-Reddit-verify-so-quickly-that-a-username-isnt-taken/answer/Jordan-Ambra)
+    - Install guide · reddit-archive/reddit Wiki https://github.com/reddit-archive/reddit/wiki/Install-guide
+    - TODO: study this for system design (?)
+
 # 2019-06-01
 - .
   - [algorithm \- Given an array, find out the last smaller element for each element \- Stack Overflow](https://stackoverflow.com/questions/43446788/given-an-array-find-out-the-last-smaller-element-for-each-element)
