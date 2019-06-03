@@ -1,4 +1,8 @@
 # 2019-06-02
+- System design links
+  - [System Design Cheatsheet](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
+  - [The Architecture of Open Source Applications \(Volume 2\): Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
+  - [System Design \- InterviewBit](https://www.interviewbit.com/courses/system-design/)
 - visualization
   - [tayllan/awesome\-algorithms: A curated list of awesome places to learn and/or practice algorithms\.](https://github.com/tayllan/awesome-algorithms)
   - [Algomation - Animated Algorithms](http://www.algomation.com/) !
@@ -6,6 +10,9 @@
   - [Data Structure Visualization](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
   - [VisuAlgo \- visualising data structures and algorithms through animation](https://visualgo.net/en)
 - old links
+  - Programming Pearls
+    - [ppearls/part\-1 at master · alxn/ppearls](https://github.com/alxn/ppearls/tree/master/part-1)
+    - [Overskill\.\.\. \| 每天灌水一点点 \| Page 3](https://liar.pangwa.com/page/3/)
   - [What are the biggest mistakes people make in a whiteboard coding interview? \- Quora](https://www.quora.com/What-are-the-biggest-mistakes-people-make-in-a-whiteboard-coding-interview)
   - [Taejun TJ Lee's answer to Are most of the programming problems in technical interviews, at software companies like Google, equivalent to the hard, medium, or easy problems on HackerRank or LeetCode? Are you well prepared when you know how to solve the medium challenges? \- Quora](https://www.quora.com/Are-most-of-the-programming-problems-in-technical-interviews-at-software-companies-like-Google-equivalent-to-the-hard-medium-or-easy-problems-on-HackerRank-or-LeetCode-Are-you-well-prepared-when-you-know-how-to-solve-the-medium-challenges/answer/Taejun-TJ-Lee)
   - [\(9\) Taejun TJ Lee's answer to How do I prepare for interviewing with Google, Facebook, or Amazon while having a full time job as a software engineer? \- Quora](https://www.quora.com/How-do-I-prepare-for-interviewing-with-Google-Facebook-or-Amazon-while-having-a-full-time-job-as-a-software-engineer/answer/Taejun-TJ-Lee?share=2bbab109&srid=iJ0a)
