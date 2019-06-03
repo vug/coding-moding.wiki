@@ -1,4 +1,7 @@
 # 2019-06-02
+- Problem (medium): [Merge Intervals \- LeetCode](https://leetcode.com/problems/merge-intervals/submissions/)
+  - I think this question is easy. :-) First, sort intervals, and realize to use greater one of the overlapping interval ends.
+  - I got little bit stuck with proving why there is no O(N) solution. I guess in the interview I can discuss with the interviewer.
 - System design links
   - [System Design Cheatsheet](https://gist.github.com/vasanthk/485d1c25737e8e72759f)
   - [The Architecture of Open Source Applications \(Volume 2\): Scalable Web Architecture and Distributed Systems](http://www.aosabook.org/en/distsys.html)
