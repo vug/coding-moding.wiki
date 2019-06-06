@@ -1,6 +1,10 @@
 # 2019-06-05
+- Problem (easy): [Lowest Common Ancestor of a Binary Search Tree \- LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/)
+  - This is simplified version of LCA in general Binary Tree. It can be solved with that, or we can utilize the BST-ness. 1) brutish force solution, with O(H) space usage is to get the paths from `root` to `p` and `q` into array and get the element before the array vales diverge. 2) A shorter solution is to check whether the target nodes are in the same direction or not. go down the nodes as long as they are in the same direction. the moment they diverge get current node. ^_^
+- Problem (easy): [Count and Say \- LeetCode](https://leetcode.com/problems/count-and-say/submissions/)
+  - Coding question. I don't know... Not that easy :-)
 - Problem (easy): [Add Binary \- LeetCode](https://leetcode.com/problems/add-binary/submissions/)
-  - phew, no mistakes. ^_^
+  - phew, no mistakes. ^_^ Utilized some tricks, such as categorizing the case by number of `'1'`s to add and setting values for `carry` and `sum` using the same.
 - Problem (easy): [Merge Sorted Array \- LeetCode](https://leetcode.com/problems/merge-sorted-array/submissions/)
   - so many mistakes! forgot to transfer one `i -= 1`, initialized incorrectly etc.
 
