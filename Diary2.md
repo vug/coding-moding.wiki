@@ -1,4 +1,6 @@
 # 2019-06-02
+- Problem (medium): [Number of Islands \- LeetCode](https://leetcode.com/problems/number-of-islands/submissions/)
+  - This is called medium, but definitely takes much more concentration compared to previous question.
 - Problem (medium): [Merge Intervals \- LeetCode](https://leetcode.com/problems/merge-intervals/submissions/)
   - I think this question is easy. :-) First, sort intervals, and realize to use greater one of the overlapping interval ends.
   - I got little bit stuck with proving why there is no O(N) solution. I guess in the interview I can discuss with the interviewer.
