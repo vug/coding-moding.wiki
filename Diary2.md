@@ -1,4 +1,6 @@
 # 2019-06-05
+- Problem (easy): [Add Binary \- LeetCode](https://leetcode.com/problems/add-binary/submissions/)
+  - phew, no mistakes. ^_^
 - Problem (easy): [Merge Sorted Array \- LeetCode](https://leetcode.com/problems/merge-sorted-array/submissions/)
   - so many mistakes! forgot to transfer one `i -= 1`, initialized incorrectly etc.
 
