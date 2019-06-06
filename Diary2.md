@@ -1,3 +1,7 @@
+# 2019-06-05
+- Problem (easy): [Merge Sorted Array \- LeetCode](https://leetcode.com/problems/merge-sorted-array/submissions/)
+  - so many mistakes! forgot to transfer one `i -= 1`, initialized incorrectly etc.
+
 # 2019-06-02
 - Problem (medium): [Number of Islands \- LeetCode](https://leetcode.com/problems/number-of-islands/submissions/)
   - This is called medium, but definitely takes much more concentration compared to previous question.
