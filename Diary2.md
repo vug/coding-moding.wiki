@@ -1,4 +1,7 @@
 # 2019-06-05
+- Problem (easy): [Implement strStr\(\) \- LeetCode](https://leetcode.com/problems/implement-strstr/)
+  - The optimal solution, `O(N+M)`, is definitely not easy! It is the famous KMP algorithm. The brute-force one `O(NM) (?)` is a nice coding problem.
+  - I liked the coding of this: [Python code \- LeetCode Discuss](https://leetcode.com/problems/implement-strstr/discuss/305720/Python-code)
 - Problem (easy): [Lowest Common Ancestor of a Binary Search Tree \- LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/)
   - This is simplified version of LCA in general Binary Tree. It can be solved with that, or we can utilize the BST-ness. 1) brutish force solution, with O(H) space usage is to get the paths from `root` to `p` and `q` into array and get the element before the array vales diverge. 2) A shorter solution is to check whether the target nodes are in the same direction or not. go down the nodes as long as they are in the same direction. the moment they diverge get current node. ^_^
 - Problem (easy): [Count and Say \- LeetCode](https://leetcode.com/problems/count-and-say/submissions/)
