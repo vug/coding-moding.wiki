@@ -1,3 +1,29 @@
+# 2019-06-06
+- Problem (easy): [Sqrt\(x\) \- LeetCode](https://leetcode.com/problems/sqrtx/)
+  - I don't think that writing bug free binary search code is easy
+  - [Python binary search solution \(O\(lgn\)\)\. \- LeetCode Discuss](https://leetcode.com/problems/sqrtx/discuss/25061/Python-binary-search-solution-(O(lgn)).) this is nicer than my coding.
+- Problem (hard): [Longest Consecutive Sequence \- LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/submissions/)
+  - First solved with my weird "map from bounds to ranges" data structure. Build to skeleton correctly, but failed at some edge cases.
+  - Then implemented Abrar's solution
+- Problem (easy): [Longest Continuous Increasing Subsequence \- LeetCode](https://leetcode.com/problems/longest-continuous-increasing-subsequence/submissions/)
+- [How to Succeed in any Programming Interview 2018 \- YouTube](https://www.youtube.com/watch?v=5KB5KAak6tM)
+- Problem (medium): [LRU Cache \- LeetCode](https://leetcode.com/problems/lru-cache/)
+  - I don't agree that this is medium. :-) I studied this on my stroll from Back 2 Back Software channel hence just implemented the functionality I remembered.
+  - TODO: solve this using ordereddict
+- Problem (medium): [Sort Colors \- LeetCode](https://leetcode.com/problems/sort-colors/submissions/)
+  - Now that I studied this, it does not feel like a medium problem.
+- [How to Prepare for Software Engineering Interviews \(2019\) \- YouTube](https://www.youtube.com/watch?v=oLUG95Ai_rw)
+  - Learn the company's interview process, get a sense of potential problems.
+  - Prepare correctly. Focus on problem solving, not general algorithms and CS fundamentals. 
+  - Practice. Setup a schedule: Say 5 problems a day. 2 hours a day. 
+  - Simulate interview environment. Say, try solve it in 20 minutes, and do the best you can in those 20-30 minutes, seriously. If time is up, either have a more relaxed attempt, or study solutions deeply.
+  - Use good/correct resources: Leet Code etc.
+  - [kdn251/interviews: Everything you need to know to get the job\.](https://github.com/kdn251/interviews)
+- [Coding Interview \| Software Engineer @ Microsoft \- YouTube](https://www.youtube.com/watch?v=8HLrSZBFX9c)
+  - 1) dutch flag problem. I solved it later today too.
+  - 2) "Longest Consecutive Sequence" problem. Again solved it later today too.
+  - Didn't like the interviewer. He was dismissive of the candidate's approach and too much into teaching mode without seeing actual situation.
+
 # 2019-06-05
 - Problem (easy): [Implement strStr\(\) \- LeetCode](https://leetcode.com/problems/implement-strstr/)
   - The optimal solution, `O(N+M)`, is definitely not easy! It is the famous KMP algorithm. The brute-force one `O(NM) (?)` is a nice coding problem.
