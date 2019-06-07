@@ -1,4 +1,5 @@
 # 2019-06-06
+- [Harsh Goel's answer to How should software engineers go about preparing for technical interviews? \- Quora](https://www.quora.com/How-should-software-engineers-go-about-preparing-for-technical-interviews/answer/Harsh-Goel)
 - Problem (easy): [Sqrt\(x\) \- LeetCode](https://leetcode.com/problems/sqrtx/)
   - I don't think that writing bug free binary search code is easy
   - [Python binary search solution \(O\(lgn\)\)\. \- LeetCode Discuss](https://leetcode.com/problems/sqrtx/discuss/25061/Python-binary-search-solution-(O(lgn)).) this is nicer than my coding.
