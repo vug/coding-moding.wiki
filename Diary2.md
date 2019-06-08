@@ -1,4 +1,5 @@
 # 2019-06-08
+- [Shortcut to codify selected code in Dropbox Paper \- Dropbox Community \- 132101](https://www.dropboxforum.com/t5/Dropbox-Paper/Shortcut-to-codify-selected-code-in-Dropbox-Paper/td-p/132101)
 - [Rant: Why Algorithmic Interviews Suck & 5 Things College Didn’t Teach Me \- YouTube](https://www.youtube.com/watch?v=8_xHiTmlp58)
   - Algorithmic interviews are a a proxy for general intelligence.
   - "Lectures Hurt Communication Habits". We tend to think that it is OK not to know, and even worse, not to understand something.
