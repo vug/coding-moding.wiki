@@ -1,5 +1,10 @@
 # 2019-06-08
-- [Shortcut to codify selected code in Dropbox Paper \- Dropbox Community \- 132101](https://www.dropboxforum.com/t5/Dropbox-Paper/Shortcut-to-codify-selected-code-in-Dropbox-Paper/td-p/132101)
+- Problem (easy): [Valid Palindrome II \- LeetCode](https://leetcode.com/problems/valid-palindrome-ii/submissions/)
+  - I don't think that this is easy. i.e. it is hard to realize that when mismatch `s[l+1]==s[r]` or `s[l]==s[r-1]` comparisons are not helpful to decide which one to skip, without an interviewer.
+- Dropbox. Because Google Docs code block, or general markdown support is not good.
+  - [How to format text in a Dropbox Paper doc – Dropbox Help](https://help.dropbox.com/files-folders/paper/formatting)
+  - [How to create a code block in a Dropbox Paper doc – Dropbox Help](https://help.dropbox.com/files-folders/paper/create-code-block)
+  - [Shortcut to codify selected code in Dropbox Paper \- Dropbox Community \- 132101](https://www.dropboxforum.com/t5/Dropbox-Paper/Shortcut-to-codify-selected-code-in-Dropbox-Paper/td-p/132101)
 - [Rant: Why Algorithmic Interviews Suck & 5 Things College Didn’t Teach Me \- YouTube](https://www.youtube.com/watch?v=8_xHiTmlp58)
   - Algorithmic interviews are a a proxy for general intelligence.
   - "Lectures Hurt Communication Habits". We tend to think that it is OK not to know, and even worse, not to understand something.
