@@ -9,6 +9,8 @@
 * [Grokking the System Design Interview](https://www.educative.io/collection/5668639101419520/5649050225344512) (Paid classes)
 * [MIT 6\.033 Computer System Engineering, Spring 2005 \- YouTube](https://www.youtube.com/playlist?list=PL6535748F59DCA484)
 * [Designing Data\-Intensive Applications \(DDIA\) — an O’Reilly book by Martin Kleppmann \(The Wild Boar Book\)](https://dataintensive.net/)
+- [shashank88/system\_design: Preparation links and resources for system design questions](https://github.com/shashank88/system_design)
+- [System Design \- InterviewBit](https://www.interviewbit.com/courses/system-design/)
 
 # Problems
 
