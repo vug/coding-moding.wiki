@@ -1,3 +1,22 @@
+# 2019-06-08
+- [Rant: Why Algorithmic Interviews Suck & 5 Things College Didn’t Teach Me \- YouTube](https://www.youtube.com/watch?v=8_xHiTmlp58)
+  - Algorithmic interviews are a a proxy for general intelligence.
+  - "Lectures Hurt Communication Habits". We tend to think that it is OK not to know, and even worse, not to understand something.
+
+# 2019-06-07
+- [Interview Question: Three Sum \- YouTube](https://www.youtube.com/watch?v=-AMHUdZc9ss)
+  - I thought their solution is not good enough, because they are using sorting. But I guess two-sum problem can be solved O(N) via a hash-set. And O(NlogN) via first sorting, and O(N) via two-pointers.
+- [Valid Palindrome \- LeetCode](https://leetcode.com/problems/valid-palindrome/submissions/)
+  - This made me think that, while loops inside while loops are more bug-prone. if's inside while where each case moves a pointer only a single step makes the boundary checks of while condition easier.
+  - Also, I made a discussion about coding interview solution vs. production solution. In production, we consider the frequency of the function calls. My main codebase is Dataswarm and there, your code runs once a day (or at most once an hour). It is better to use library functions which result in shorter, bug-free code. One scan loop with forced, unnatural O(1) operations is only good for coding interviews.
+- [Facebook Coding Interview \(2019\) \- Add Binary \(LeetCode\) \- YouTube](https://www.youtube.com/watch?v=tRpusgdZxrE)
+- [Coding Interview \| Software Engineer @ Cummins \- YouTube](https://www.youtube.com/watch?v=alzj3BZcmCo)
+  - k most frequent element. Computed histogram into a dict and then used min-heap of size k on values.
+- old: [System Design Interview \- Rate Limiting \(local and distributed\) \- YouTube](https://www.youtube.com/watch?v=FU4WlwfS3G0&t=11s) Best System Design video I ever watch. Amazing! 
+- [Amazon Interview \- Interview with an Engineer from Amazon \(2019\) \- YouTube](https://www.youtube.com/watch?v=rGaJgYS456c) "Topological sort"
+  - TODO: I should study this.
+
+
 # 2019-06-06
 - [Harsh Goel's answer to How should software engineers go about preparing for technical interviews? \- Quora](https://www.quora.com/How-should-software-engineers-go-about-preparing-for-technical-interviews/answer/Harsh-Goel)
 - Problem (easy): [Sqrt\(x\) \- LeetCode](https://leetcode.com/problems/sqrtx/)
