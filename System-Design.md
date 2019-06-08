@@ -1,3 +1,6 @@
+# Topics
+- [System Design Interview \- Rate Limiting \(local and distributed\) \- YouTube](https://www.youtube.com/watch?v=FU4WlwfS3G0&t=11s)
+
 # Resources
 
 * [Gaurav Sen \- YouTube](https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw)
