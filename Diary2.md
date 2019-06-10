@@ -1,4 +1,6 @@
 # 2019-06-09
+- [K Closest Points to Origin \- LeetCode](https://leetcode.com/problems/k-closest-points-to-origin/submissions/)
+  - solved this using quick-select!
 - [Word Break \- LeetCode](https://leetcode.com/problems/word-break/)
   - [Coding Interview \| Software Engineer @ Apple \- YouTube](https://www.youtube.com/watch?v=a__WNOhL2q4&t=1132s)
   - Neat! Was able to solve the "figuring out break points" problem via recursion. Which takes so long, because break points has to be carried down the recursion. And main problem that returns a boolean. There, I can use memoization.
