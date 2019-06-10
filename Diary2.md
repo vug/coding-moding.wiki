@@ -1,3 +1,9 @@
+# 2019-06-09
+- [Word Break \- LeetCode](https://leetcode.com/problems/word-break/)
+  - [Coding Interview \| Software Engineer @ Apple \- YouTube](https://www.youtube.com/watch?v=a__WNOhL2q4&t=1132s)
+  - Neat! Was able to solve the "figuring out break points" problem via recursion. Which takes so long, because break points has to be carried down the recursion. And main problem that returns a boolean. There, I can use memoization.
+- [poteto/hiring\-without\-whiteboards: ⭐️ Companies that don't have a broken hiring process](https://github.com/poteto/hiring-without-whiteboards)
+
 # 2019-06-08
 - Problem (easy): [Valid Palindrome II \- LeetCode](https://leetcode.com/problems/valid-palindrome-ii/submissions/)
   - I don't think that this is easy. i.e. it is hard to realize that when mismatch `s[l+1]==s[r]` or `s[l]==s[r-1]` comparisons are not helpful to decide which one to skip, without an interviewer.
