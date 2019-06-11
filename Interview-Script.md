@@ -34,6 +34,7 @@ Ask questions to
   * if possible, draw diagrams, or short pseudo-code or short mnemonics for steps
 * If explicit steps are found, discuss their complexity
 * Solving problem (i.e. figuring out exact steps and patterns, figuring out data structures, and problem solving techniques)
+* When got stuck, try solving simpler versions of the problems. It can provide insights about the solution of the more complex problems, or some building blocks for the solution.
 
 ## Coding
 ...
