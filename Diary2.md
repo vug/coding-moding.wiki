@@ -1,3 +1,10 @@
+# 2019-06-10
+- Problem (Hard): [Remove Invalid Parentheses \- LeetCode](https://leetcode.com/problems/remove-invalid-parentheses/solution/)
+  - Omg! I super nailed it!
+  - I'm realizing that, when got stuck, solving a simpler problem helps sometimes. It can provide insights about the solution of the more complex problems, or some building blocks for the solution.
+- Problem (Medium): [Minimum Add to Make Parentheses Valid \- LeetCode](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/submissions/)
+  - I don't think that this is medium. :-)
+
 # 2019-06-09
 - [K Closest Points to Origin \- LeetCode](https://leetcode.com/problems/k-closest-points-to-origin/submissions/)
   - solved this using quick-select!
