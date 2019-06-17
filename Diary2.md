@@ -1,3 +1,23 @@
+# 2019-06-16
+- Problem (medium): [Binary Tree Zigzag Level Order Traversal \- LeetCode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/submissions/) Nihaho!
+- Problem (easy): [N\-ary Tree Level Order Traversal \- LeetCode](https://leetcode.com/problems/n-ary-tree-level-order-traversal/submissions/) dude, level order binary tree was medium. :-)
+- Problem (easy): [Minimum Depth of Binary Tree \- LeetCode](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/)
+- Problem (medium): [Binary Tree Level Order Traversal \- LeetCode](https://leetcode.com/problems/binary-tree-level-order-traversal/)
+- Problem (medium): [Binary Tree Vertical Order Traversal \- LeetCode](https://leetcode.com/problems/binary-tree-vertical-order-traversal/)
+- [Facebook Onsite Interview Experience \- LeetCode Discuss](https://leetcode.com/discuss/interview-experience/272412/Facebook-Onsite-Interview-Experience)
+- Problem (easy): [Employee Bonus \- LeetCode](https://leetcode.com/problems/employee-bonus/submissions/) SQL :-)
+- [Feeling depressed and worthless because I cannot pass technical portion : cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/8qyu1a/feeling_depressed_and_worthless_because_i_cannot/)
+- Problem (medium): [Max Area of Island \- LeetCode](https://leetcode.com/problems/max-area-of-island/)
+- Problem (easy): [Island Perimeter \- LeetCode](https://leetcode.com/problems/island-perimeter/submissions/)
+- Problem (easy): [Flood Fill \- LeetCode](https://leetcode.com/problems/flood-fill/submissions/)
+
+# 2019-06-11
+- [exception StopIteration](https://docs.python.org/3/library/exceptions.html#StopIteration)
+- [iterator](https://docs.python.org/3/glossary.html#term-iterator)
+- [Iterator Types](https://docs.python.org/3/library/stdtypes.html#typeiter)
+- [recursion\-to\-iteration series \- Tom Moertel’s Blog](http://blog.moertel.com/tags/recursion-to-iteration%20series.html)
+
+
 # 2019-06-10
 - Problem (Hard): [Remove Invalid Parentheses \- LeetCode](https://leetcode.com/problems/remove-invalid-parentheses/solution/)
   - Omg! I super nailed it!
