@@ -1,3 +1,13 @@
+# 2019-06-18
+- Problem (medium): [Subarray Sum Equals K \- LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/)
+  - I just solved the "whether sub array exists" problem using a hash table and keeping previous cumulative sums. This is a modification, where, instead of a hash table, we use hash map to keep track of csum histogram.
+
+# 2019-06-17:
+- Problem (medium): [Pow\(x, n\) \- LeetCode](https://leetcode.com/problems/powx-n/)
+  - I found it difficult to find an iterative solution. I mean, writing down a recursive solution with log(b) complexity is not that hard. But converting it to an iterative solution using tail recursion elimination is though.
+- Problem (medium): [Add and Search Word \- Data structure design \- LeetCode](https://leetcode.com/problems/add-and-search-word-data-structure-design/submissions/)
+- Problem (medium): [Implement Trie \(Prefix Tree\) \- LeetCode](https://leetcode.com/problems/implement-trie-prefix-tree/submissions/)
+
 # 2019-06-16
 - Problem (medium): [Binary Tree Zigzag Level Order Traversal \- LeetCode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/submissions/) Nihaho!
 - Problem (easy): [N\-ary Tree Level Order Traversal \- LeetCode](https://leetcode.com/problems/n-ary-tree-level-order-traversal/submissions/) dude, level order binary tree was medium. :-)
