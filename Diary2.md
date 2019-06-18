@@ -1,4 +1,8 @@
 # 2019-06-18
+- Problem (medium): [Linked List Cycle II \- LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/submissions/)
+- Problem (easy): [Linked List Cycle \- LeetCode](https://leetcode.com/problems/linked-list-cycle/)
+- Problem (easy): [Verifying an Alien Dictionary \- LeetCode](https://leetcode.com/problems/verifying-an-alien-dictionary/submissions/) I don't think it is so easy if the intention is to implement the comparison function.
+- Problem (medium): [Binary Subarrays With Sum \- LeetCode](https://leetcode.com/problems/binary-subarrays-with-sum/submissions/) cumulative sum cache hash map solved this immediately, but I solved it using two pointer too. Learned a lot!
 - Problem (medium): [Subarray Sum Equals K \- LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/)
   - I just solved the "whether sub array exists" problem using a hash table and keeping previous cumulative sums. This is a modification, where, instead of a hash table, we use hash map to keep track of csum histogram.
 
