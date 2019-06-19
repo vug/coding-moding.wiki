@@ -1,4 +1,5 @@
 # 2019-06-18
+- Problem (easy): [Intersection of Two Arrays \- LeetCode](https://leetcode.com/problems/intersection-of-two-arrays/submissions/) Not sorted.
 - Problem (medium): [Linked List Cycle II \- LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/submissions/)
 - Problem (easy): [Linked List Cycle \- LeetCode](https://leetcode.com/problems/linked-list-cycle/)
 - Problem (easy): [Verifying an Alien Dictionary \- LeetCode](https://leetcode.com/problems/verifying-an-alien-dictionary/submissions/) I don't think it is so easy if the intention is to implement the comparison function.
