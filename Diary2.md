@@ -1,3 +1,14 @@
+# 2019-06-20
+- Problem (hard): [Trapping Rain Water \- LeetCode](https://leetcode.com/problems/trapping-rain-water/submissions/) omg! I learned a solution that is still O(N) but has O(1) memory requirements! It depends on the final shape of the filled bars.
+  - [Issue 33040: Make itertools\.islice supports negative values for start and stop arguments for sized iterable object \- Python tracker](https://bugs.python.org/issue33040)
+- [Clone Graph \- LeetCode](https://leetcode.com/problems/clone-graph/)
+  - [Python \| hash\(\) method \- GeeksforGeeks](https://www.geeksforgeeks.org/python-hash-method/)
+- Problem (hard): [Serialize and Deserialize Binary Tree \- LeetCode](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
+  - [Python list iterator behavior and next\(iterator\) \- Stack Overflow](https://stackoverflow.com/questions/16814984/python-list-iterator-behavior-and-nextiterator)
+  - [Serialize & Deserialize A Binary Tree \- Crafting Recursive Solutions To Interview Problems \- YouTube](https://www.youtube.com/watch?v=suj1ro8TIVY&t=1s)
+- Problem (medium): [Serialize and Deserialize BST \- LeetCode](https://leetcode.com/problems/serialize-and-deserialize-bst/)
+- [Facebook Onsite Interview Experience \- LeetCode Discuss](https://leetcode.com/discuss/interview-experience/272412/Facebook-Onsite-Interview-Experience)
+
 # 2019-06-18
 - Problem (easy): [Intersection of Two Arrays \- LeetCode](https://leetcode.com/problems/intersection-of-two-arrays/submissions/) Not sorted.
 - Problem (medium): [Linked List Cycle II \- LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/submissions/)
