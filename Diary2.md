@@ -1,3 +1,20 @@
+# 2019-06-22
+- Problem (medium): [Binary Search Tree Iterator \- LeetCode](https://leetcode.com/problems/binary-search-tree-iterator/)
+  - [hasNext in Python iterators? \- Stack Overflow](https://stackoverflow.com/questions/1966591/hasnext-in-python-iterators)
+- Problem (medium): [Arithmetic Slices \- LeetCode](https://leetcode.com/problems/arithmetic-slices/)
+- Problem (medium): [Longest Arithmetic Sequence \- LeetCode](https://leetcode.com/problems/longest-arithmetic-sequence/)
+- Problem (medium): [Increasing Subsequences \- LeetCode](https://leetcode.com/problems/increasing-subsequences/submissions/)
+- Problem (medium): [Longest Increasing Subsequence \- LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/submissions/)
+- Problem (medium): [Maximum Size Subarray Sum Equals k \- LeetCode](https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/submissions/)
+- Problem (medium): [01 Matrix \- LeetCode](https://leetcode.com/problems/01-matrix/submissions/)
+- Problem (easy): [Number of 1 Bits \- LeetCode](https://leetcode.com/problems/number-of-1-bits/)
+- Problem (easy): [Range Sum Query \- Immutable \- LeetCode](https://leetcode.com/problems/range-sum-query-immutable/)
+
+# 2019-06-21:
+- Problem (hard): [Alien Dictionary \- LeetCode](https://leetcode.com/problems/alien-dictionary/submissions/)
+  - omg! I've just learned topological sorting ^_^
+  - [Topological sorting \- Wikipedia](https://en.wikipedia.org/wiki/Topological_sorting)
+  - [algorithm \- deceptively simple implementation of topological sorting in python \- Stack Overflow](https://stackoverflow.com/questions/47192626/deceptively-simple-implementation-of-topological-sorting-in-python)
 # 2019-06-20
 - Problem (hard): [Trapping Rain Water \- LeetCode](https://leetcode.com/problems/trapping-rain-water/submissions/) omg! I learned a solution that is still O(N) but has O(1) memory requirements! It depends on the final shape of the filled bars.
   - [Issue 33040: Make itertools\.islice supports negative values for start and stop arguments for sized iterable object \- Python tracker](https://bugs.python.org/issue33040)
