@@ -1,4 +1,5 @@
 # 2019-06-22
+- [System design : Design Autocomplete or Typeahead Suggestions for Google search \- YouTube](https://www.youtube.com/watch?v=us0qySiUsGU)
 - Problem (medium): [Binary Search Tree Iterator \- LeetCode](https://leetcode.com/problems/binary-search-tree-iterator/)
   - [hasNext in Python iterators? \- Stack Overflow](https://stackoverflow.com/questions/1966591/hasnext-in-python-iterators)
 - Problem (medium): [Arithmetic Slices \- LeetCode](https://leetcode.com/problems/arithmetic-slices/)
@@ -11,6 +12,7 @@
 - Problem (easy): [Range Sum Query \- Immutable \- LeetCode](https://leetcode.com/problems/range-sum-query-immutable/)
 
 # 2019-06-21:
+- [i finally got a software engineering job \- YouTube](https://www.youtube.com/watch?v=uxRf7KS3abo&t=722s)
 - Problem (hard): [Alien Dictionary \- LeetCode](https://leetcode.com/problems/alien-dictionary/submissions/)
   - omg! I've just learned topological sorting ^_^
   - [Topological sorting \- Wikipedia](https://en.wikipedia.org/wiki/Topological_sorting)
