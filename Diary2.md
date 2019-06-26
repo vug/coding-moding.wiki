@@ -1,3 +1,14 @@
+# 2019-06-25
+- [Design Facebook Wall Feed \- LeetCode Discuss](https://leetcode.com/discuss/interview-question/125203/Design-Facebook-Wall-Feed)
+- [Facebook interview question \- Spaced permutations \- LeetCode Discuss](https://leetcode.com/discuss/interview-question/289338/Facebook-interview-question-Spaced-permutations)
+- [Facebook Onsite Interview Experience \- LeetCode Discuss](https://leetcode.com/discuss/interview-experience/272412/Facebook-Onsite-Interview-Experience)
+- [Facebook onsite interview experience 2019 \- LeetCode Discuss](https://leetcode.com/discuss/interview-experience/301164/Facebook-onsite-interview-experience-2019)
+- Python slicing memory (and time) complexity
+  - [Python list slicing efficiency \- Stack Overflow](https://stackoverflow.com/questions/18435306/python-list-slicing-efficiency) !
+  - [https://www\.ics\.uci\.edu/~pattis/ICS\-33/lectures/complexitypython\.txt](Complexity of Python Operations)
+  - [cpython/listobject\.c at master · python/cpython](https://github.com/python/cpython/blob/master/Objects/listobject.c)
+  - [TimeComplexity \- Python Wiki](https://wiki.python.org/moin/TimeComplexity#list)
+
 # 2019-06-22
 - [System design : Design Autocomplete or Typeahead Suggestions for Google search \- YouTube](https://www.youtube.com/watch?v=us0qySiUsGU)
 - Problem (medium): [Binary Search Tree Iterator \- LeetCode](https://leetcode.com/problems/binary-search-tree-iterator/)
