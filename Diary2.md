@@ -1,3 +1,11 @@
+# 2019-06-26
+- Binary Search (First, Last variants)
+  - [Binary search algorithm \- Wikipedia](https://en.wikipedia.org/wiki/Binary_search_algorithm#Duplicate_elements)
+  - [Binary search \- Rosetta Code](https://rosettacode.org/wiki/Binary_search)
+  - [The Ubiquitous Binary Search \| Set 1 \- GeeksforGeeks](https://www.geeksforgeeks.org/the-ubiquitous-binary-search-set-1/)
+  - [Binary search \- finding first or last occurrence of a number \- YouTube](https://www.youtube.com/watch?v=OE7wUUpJw6I&feature=player_embedded)
+  - [Find first or last occurrence of a given number in a sorted array \- Techie Delight](https://www.techiedelight.com/find-first-or-last-occurrence-of-a-given-number-sorted-array/)
+
 # 2019-06-25
 - [Design Facebook Wall Feed \- LeetCode Discuss](https://leetcode.com/discuss/interview-question/125203/Design-Facebook-Wall-Feed)
 - [Facebook interview question \- Spaced permutations \- LeetCode Discuss](https://leetcode.com/discuss/interview-question/289338/Facebook-interview-question-Spaced-permutations)
