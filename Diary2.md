@@ -1,3 +1,21 @@
+# 2019-06-29
+- Problem (medium): [Find Minimum in Rotated Sorted Array \- LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/)
+- Problem (medium): [Search in Rotated Sorted Array \- LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/)
+  - [Find pivot in a sorted rotated array \- YouTube](https://www.youtube.com/watch?v=ggLGjf_XiNQ)
+  - [Find an element in a sorted rotated array \- YouTube](https://www.youtube.com/watch?v=6pSzsJH56BA)
+  - Subscribed to [IDeserve \- YouTube](https://www.youtube.com/channel/UCMNkvKnD3mo3Jj9eTwJllWw/featured)
+  - Studied "Search a cyclically sorted array" problem from EoPI
+
+# 2019-06-28
+- [\(8\) How did you crack the software engineering interview at Google, Facebook, or Amazon? \- Quora](https://www.quora.com/How-did-you-crack-the-software-engineering-interview-at-Google-Facebook-or-Amazon)
+- Problem (easy): [Letter Case Permutation \- LeetCode](https://leetcode.com/problems/letter-case-permutation/)
+- Problem (medium): [Decode String \- LeetCode](https://leetcode.com/problems/decode-string/)
+- Problem (medium): [Brace Expansion \- LeetCode](https://leetcode.com/problems/brace-expansion/submissions/)
+
+# 2019-06-27
+- Problem (easy): [Ugly Number \- LeetCode](https://leetcode.com/problems/ugly-number/submissions/)
+- Problem (hard): [Merge k Sorted Lists \- LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/submissions/)
+
 # 2019-06-26
 - Binary Search (First, Last variants)
   - [Binary search algorithm \- Wikipedia](https://en.wikipedia.org/wiki/Binary_search_algorithm#Duplicate_elements)
