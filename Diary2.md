@@ -1,4 +1,9 @@
 # 2019-06-29
+- Problem (medium): [Word Search \- LeetCode](https://leetcode.com/problems/word-search/submissions/)
+  - Solved, but, actually failed. Did so many tries. Should figure out the exact "seen/visiting" logic before coding.
+  - Also, looks like a separate `visiting` `set` was not needed, as it was needed in topological sort. 
+- Problem (medium): [Combination Sum \- LeetCode](https://leetcode.com/problems/combination-sum/) Omg! I "flashed" this!
+- Problem (medium): [Letter Combinations of a Phone Number \- LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)
 - Problem (medium): [Find Minimum in Rotated Sorted Array \- LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/)
 - Problem (medium): [Search in Rotated Sorted Array \- LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/)
   - [Find pivot in a sorted rotated array \- YouTube](https://www.youtube.com/watch?v=ggLGjf_XiNQ)
