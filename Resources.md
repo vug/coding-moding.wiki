@@ -29,14 +29,25 @@ Computer Science
 
 # Videos
 
+- [Back To Back SWE \- YouTube](https://www.youtube.com/channel/UCmJz2DV1a3yfgrR7GqRtUUA)
+- [Tushar Roy \- Coding Made Simple \- YouTube](https://www.youtube.com/user/tusharroy2525)
+- [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
+  - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?
+list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
+- [IDeserve \- YouTube](https://www.youtube.com/channel/UCMNkvKnD3mo3Jj9eTwJllWw/featured)
 - [Gaurav Sen \- YouTube](https://www.youtube.com/channel/UCRPMAqdtSgd0Ipeef7iFsKw)
   - [System Design \- YouTube](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX)
-- [CS Dojo \- YouTube](https://www.youtube.com/channel/UCxX9wt5FWQUAAz4UrysqK9A)
-  - [Coding Interview Questions and Answers \- YouTube](https://www.youtube.com/playlist?list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
+- [Byte By Byte \- YouTube](https://www.youtube.com/channel/UCWSYAntBbdd2SLYUqPIxo0w)
+- [Kevin Naughton Jr\. \- YouTube](https://www.youtube.com/channel/UCKvwPt6BifPP54yzH99ff1g)
 - [Programming Interview Questions \- YouTube](https://www.youtube.com/playlist?list=PL2_aWCzGMAwLPEZrZIcNEq9ukGWPfLT4A) - mycodeschool
 - [Tech Lead - YouTube](https://youtu.be/2JXhdlAJGe4)
 - [Computerphile \- YouTube](https://www.youtube.com/user/Computerphile/featured) (general computer science)
 - [Mastering the Software Engineering Interview \| Coursera](https://www.coursera.org/learn/cs-tech-interview) UC San Diego
+- [AlgoExpert \- YouTube](https://www.youtube.com/channel/UCoRwjeG00b8vFyATaBOxmOA) (only 4 videos)
+- [abrar \- YouTube](https://www.youtube.com/channel/UCAjsH3UCJrd-xAfUBsB-dOg) Has mock coding interview sessions
+- Hackerrank
+  - [Data Structures \- YouTube](https://www.youtube.com/playlist?list=PLI1t_8YX-Apv-UiRlnZwqqrRT8D1RhriX)
+  - [Algorithms \- YouTube](https://www.youtube.com/playlist?list=PLI1t_8YX-ApvMthLj56t1Rf-Buio5Y8KL)
 
 ## Paid
 - https://www.algoexpert.io/
@@ -49,10 +60,6 @@ Computer Science
 
 * https://www.firecode.io/
 * https://leetcode.com/
-  * https://leetcode.com/problemset/all/?search=facebook
-  * Easy
-    * [Flipping an Image \- LeetCode](https://leetcode.com/problems/flipping-an-image/) `reversed` returns generator
-    * [Peak Index in a Mountain Array \- LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) binary search to find peak instead of a search value.
 * [IDeserve \- Unique learning platform to enhance algorithmic skills\.](https://www.ideserve.co.in/)
 * https://www.interviewcake.com
   * [Facebook Interview Questions \| Interview Cake](https://www.interviewcake.com/facebook-interview-questions)
