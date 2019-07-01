@@ -86,3 +86,4 @@ list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 # Misc
 * [Reddit - CS Career Questions](https://www.reddit.com/r/cscareerquestions/)
 * [Reddit - Discuss interview prep](https://www.reddit.com/r/leetcode)
+* [Sief Khafagi's answer to How did you crack the software engineering interview at Google, Facebook, or Amazon? \- Quora](https://www.quora.com/How-did-you-crack-the-software-engineering-interview-at-Google-Facebook-or-Amazon/answer/Sief-Khafagi)
