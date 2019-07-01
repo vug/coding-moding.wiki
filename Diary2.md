@@ -1,3 +1,6 @@
+# 2019-06-30
+- Problem (medium): [Bulb Switcher \- LeetCode](https://leetcode.com/problems/bulb-switcher/submissions/)
+
 # 2019-06-29
 - Problem (medium): [Word Search \- LeetCode](https://leetcode.com/problems/word-search/submissions/)
   - Solved, but, actually failed. Did so many tries. Should figure out the exact "seen/visiting" logic before coding.
