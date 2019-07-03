@@ -1,19 +1,24 @@
-# Books, Courses
-Problems, Programming
+# Books
+## Problems
 - [Elements of Programming Interviews in Python: The Insiders' Guide: Adnan Aziz, Tsung\-Hsien Lee, Amit Prakash: 9781537713946: Amazon\.com: Books](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
   - https://elementsofprogramminginterviews.com
   - [adnanaziz/EPIJudge: EPI Judge \- Preview Release](https://github.com/adnanaziz/EPIJudge) (problems and solutions)
-- [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
+- [Algorithms with Implementations in C: A Quantitative Approach: 9781793147424: Computer Science Books @ Amazon\.com](https://www.amazon.com/Algorithms-Implementations-C-Quantitative-Approach/dp/1793147426)
 - Classic: "Cracking the Coding Interview"
+- [Grokking Algorithms: An illustrated guide for programmers and other curious people: Aditya Bhargava: 4708364241294: Amazon\.com: Books](https://www.amazon.com/dp/1617292230/ref=rdr_ext_sb_ti_sims_3)
 - [50\+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
 - https://github.com/krishabhishek/test/blob/master/Dynamic_Programming_for_Interviews.pdf
 - [Algorithms and Programming: Problems and Solutions: Amazon\.com: Books](https://www.amazon.com/Algorithms-Programming-Solutions-Alexander-Shen/dp/0817638474)
+- .
+- Algorithms Illuminated
+  - [Amazon\.com: Algorithms Illuminated: Part 1: The Basics eBook: Tim Roughgarden: Kindle Store](https://www.amazon.com/dp/B075YQP38X/)
+  - [Amazon\.com: Algorithms Illuminated \(Part 2\): Graph Algorithms and Data Structures eBook: Tim Roughgarden: Kindle Store](https://www.amazon.com/gp/product/B07G6X2XMG/)
+  - [Algorithms Illuminated \(Part 3\): Greedy Algorithms and Dynamic Programming: 9780999282946: Computer Science Books @ Amazon\.com](https://www.amazon.com/Algorithms-Illuminated-Part-Dynamic-Programming/dp/0999282948/#)
+- [Daily Coding Problem: Get exceptionally good at coding interviews by solving one problem every day: 9781793296634: Computer Science Books @ Amazon\.com](https://www.amazon.com/Daily-Coding-Problem-exceptionally-interviews/dp/1793296634/)
 
-Computer Science
+## Computer Science, Software Engineering
 - Book - [Structure and Interpretation of Computer Programs, MIT](https://mitpress.mit.edu/sites/default/files/sicp/full-text/book/book.html) (Schema)
-  - MIT OpenCourseWare 2005 - [Structure and Interpretation of Computer Programs \| Electrical Engineering and Computer Science \| MIT OpenCourseWare](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
-  - [CS61A: The Structure and Interpretation of Computer Programs, Berkeley](http://inst.eecs.berkeley.edu/~cs61a/archives.html) (Python)
-  - https://composingprograms.com/ (Python) "In the tradition of SICP, this text focuses on methods for abstraction, programming paradigms, and techniques for managing the complexity of large programs."
+- https://composingprograms.com/ (Python) "In the tradition of SICP, this text focuses on methods for abstraction, programming paradigms, and techniques for managing the complexity of large programs."
 - [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Algorithms: Sanjoy Dasgupta Algorithms, Christos H\. Papadimitriou Algorithms, Umesh Vazirani Algorithms: 9780073523408: Amazon\.com: Books](https://www.amazon.com/Algorithms-Sanjoy-Dasgupta/dp/0073523402)
   - http://algorithmics.lsi.upc.edu/docs/Dasgupta-Papadimitriou-Vazirani.pdf
@@ -22,6 +27,11 @@ Computer Science
 - "The Algorithm Design Manual" by Steve S. Skiena
 - [Donald Knuth - The Art of Computer Programming, Volumes 1\-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon\.com](https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043) :-)
 - [The Algorithm Design Manual: Steven S S\. Skiena: 9788184898651: Amazon\.com: Books](https://www.amazon.com/Algorithm-Design-Manual-Steven-Skiena/dp/1849967202)
+- [Programming Pearls \(2nd Edition\): Jon Bentley: 0785342657883: Amazon\.com: Books](https://www.amazon.com/Programming-Pearls-2nd-Jon-Bentley/dp/0201657880)
+
+# Courses
+- MIT OpenCourseWare 2005 - [Structure and Interpretation of Computer Programs \| Electrical Engineering and Computer Science \| MIT OpenCourseWare](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/)
+- [CS61A: The Structure and Interpretation of Computer Programs, Berkeley](http://inst.eecs.berkeley.edu/~cs61a/archives.html) (Python)
 - .
 - [CS 61B: Data Structures \- Shewchuk \- UC Berkeley](https://people.eecs.berkeley.edu/~jrs/61b/)
 - [CS161L: Implementation of Algorithms](http://graphics.stanford.edu/courses/cs161l-14-spring/) - Stanford
@@ -87,3 +97,4 @@ list=PLBZBJbE_rGRVnpitdvpdY9952IsKMDuev)
 * [Reddit - CS Career Questions](https://www.reddit.com/r/cscareerquestions/)
 * [Reddit - Discuss interview prep](https://www.reddit.com/r/leetcode)
 * [Sief Khafagi's answer to How did you crack the software engineering interview at Google, Facebook, or Amazon? \- Quora](https://www.quora.com/How-did-you-crack-the-software-engineering-interview-at-Google-Facebook-or-Amazon/answer/Sief-Khafagi)
+* [yangshun/tech\-interview\-handbook: 💯 Algorithms study materials, behavioral content and tips for rocking your coding interview](https://github.com/yangshun/tech-interview-handbook)
