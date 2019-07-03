@@ -39,6 +39,7 @@
 
 ## Problems, Interview
 - [CS9: Problem\-Solving for the CS Technical Interview](https://web.stanford.edu/class/cs9/)
+- [Intro to Data Structures and Algorithms \| Udacity](https://www.udacity.com/course/data-structures-and-algorithms-in-python--ud513)
 
 # Videos
 
