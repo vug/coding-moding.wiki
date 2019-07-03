@@ -1,5 +1,5 @@
 # Books
-## Problems
+## Problems, Interview
 - [Elements of Programming Interviews in Python: The Insiders' Guide: Adnan Aziz, Tsung\-Hsien Lee, Amit Prakash: 9781537713946: Amazon\.com: Books](https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/)
   - https://elementsofprogramminginterviews.com
   - [adnanaziz/EPIJudge: EPI Judge \- Preview Release](https://github.com/adnanaziz/EPIJudge) (problems and solutions)
@@ -36,6 +36,9 @@
 - [CS 61B: Data Structures \- Shewchuk \- UC Berkeley](https://people.eecs.berkeley.edu/~jrs/61b/)
 - [CS161L: Implementation of Algorithms](http://graphics.stanford.edu/courses/cs161l-14-spring/) - Stanford
 - [CIT 594](http://www.cis.upenn.edu/~matuszek/cit594-2003/) - UPenn
+
+## Problems, Interview
+- [CS9: Problem\-Solving for the CS Technical Interview](https://web.stanford.edu/class/cs9/)
 
 # Videos
 
