@@ -1,3 +1,7 @@
+# 2019-07-01
+- [Compute The Next Permutation of A Numeric Sequence \- Case Analysis \("Next Permutation" on Leetcode\) \- YouTube](https://www.youtube.com/watch?v=quAS1iydq7U)
+- [System Design Interview \- Top K Problem \(Heavy Hitters\) \- YouTube](https://www.youtube.com/watch?v=kx-XDoPjoHw)
+
 # 2019-06-30
 - Problem (medium): [Bulb Switcher \- LeetCode](https://leetcode.com/problems/bulb-switcher/submissions/)
 
