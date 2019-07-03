@@ -8,5 +8,5 @@
 * [[Interview Script]]
 * [[Problems]]
 * [[Python Knowledge]]
-* [[Resources]]
-* [[System Design]]
+* Coding - [[Resources]]
+* [[System Design]] - Resources
