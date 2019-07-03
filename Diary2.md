@@ -1,3 +1,7 @@
+# 2019-07-02
+- [Why I studied full\-time for 8 months for a Google interview](https://www.freecodecamp.org/news/why-i-studied-full-time-for-8-months-for-a-google-interview-cc662ce9bb13/)
+- [Stanford CS9: Problem\-Solving for the CS Technical Interview \| Hacker News](https://news.ycombinator.com/item?id=16147356)
+
 # 2019-07-01
 - [Compute The Next Permutation of A Numeric Sequence \- Case Analysis \("Next Permutation" on Leetcode\) \- YouTube](https://www.youtube.com/watch?v=quAS1iydq7U)
 - [System Design Interview \- Top K Problem \(Heavy Hitters\) \- YouTube](https://www.youtube.com/watch?v=kx-XDoPjoHw)
