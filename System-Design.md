@@ -13,6 +13,7 @@
 
 ## Paid
 * [Grokking the System Design Interview](https://www.educative.io/collection/5668639101419520/5649050225344512) (Paid classes)
+* [Mock System Design Interview](https://expertmitra.com/product/system-design-mock-interview-60-mins)
 
 ## Courses
 * [MIT 6\.033 Computer System Engineering, Spring 2005 \- YouTube](https://www.youtube.com/playlist?list=PL6535748F59DCA484)
